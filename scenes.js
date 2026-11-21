@@ -17,7 +17,7 @@ const scenes = [
   {
     id: "start",
     speaker: "",
-    text: "Hello everybody my name is '' '' . This is day 4 of recording my daily life for our school project. And of course, here’s my assistant … . ",
+    text: "Hello everybody my name is Percy. This is day 4 of recording my daily life for our school project. And of course, here’s my assistant … . ",
     bg: "#1b2236"
   },
   {
@@ -47,7 +47,7 @@ const scenes = [
   //Choice 1
   {
     id: "iEat",
-    speaker: "",
+    speaker: "PERCY",
     text: "I'm hungry. I think I should eat."
   },
   {
@@ -57,12 +57,12 @@ const scenes = [
   },
   {
     id: "iEat_03",
-    speaker: "",
+    speaker: "PERCY",
     text: "That sounds good. Thank you."
   },
   {
     id: "iEat_04",
-    speaker: "",
+    speaker: "PERCY",
     text: "Good morning ma, what's for breakfast?"
   },
   {
@@ -72,7 +72,7 @@ const scenes = [
   },
   {
     id: "iEat_06",
-    speaker: "",
+    speaker: "PERCY",
     text: "Thanks ma, a perfect meal to start the 2nd day of the week."
   },
   {
@@ -92,7 +92,7 @@ const scenes = [
   },
   {
     id: "iEat_08",
-    speaker: "",
+    speaker: "PERCY",
     text: "Don't worry, Ma. I still have a few minutes before I need to leave.",
     goto: "trainScene"
   },
@@ -100,7 +100,7 @@ const scenes = [
   //Choice 2
   {
     id: "readySchool",
-    speaker: "",
+    speaker: "PERCY",
     text: "It's time to prepare for school."
   },
   {
@@ -110,7 +110,7 @@ const scenes = [
   },
   {
     id: "readySchool_03",
-    speaker: "",
+    speaker: "PERCY",
     text: "I should be ready. You've already set my schedule and all."
   },
   {
@@ -157,7 +157,7 @@ const scenes = [
   },
   {
     id: "trainScene_08",
-    speaker: "",
+    speaker: "Percy",
     text: "(''Sad that the neighboorhood basketball court is closing down.'')" 
   },
   {
@@ -172,12 +172,227 @@ const scenes = [
   },
   {
     id: "trainScene_11",
-    speaker: "",
+    speaker: "Percy",
     text: "Hey! I'm doing quite well, thank you. How about yourself?" 
   },
   {
     id: "trainScene_12",
-    speaker: "",
+    speaker: "FRIEND 1",
     text: "I'm doing great, actually! Just heading to school. The train seems a little more crowded than usual today, doesn't it?" 
+  },
+  {
+    id: "trainScene_13",
+    speaker: "Percy",
+    text: "Indeed. I suppose more people are commuting around this time." 
+  },
+  {
+    id: "trainScene_14",
+    speaker: "FRIEND 1",
+    text: "That's true. At least the train arrived on schedule. Have you finished your assignments for today" 
+  },
+  {
+    id: "trainScene_15",
+    speaker: "Percy",
+    text: "Yes, I managed to complete them last night. I wouldn't want to fall behind on my coursework." 
+  },
+  {
+    id: "trainScene_16",
+    speaker: "FRIEND 1",
+    text: "That's very responsible of you! I should probably start doing the same. I've been putting off a few tasks lately." 
+  },
+  {
+    id: "trainScene_17",
+    speaker: "Percy",
+    text: "I'm sure you'll manage. There's still times to catch up." 
+  },
+  {
+    id: "trainScene_18",
+    speaker: "FRIEND 1",
+    text: "Well, I will be off now. I will see you after classes so that we can help fill out your project." 
+  },
+  {
+    id: "trainScene_19",
+    speaker: "Percy",
+    text: "See you soon." 
+  },
+
+  //SCENE 03 - SCHOOL LOBBY
+  {
+    id: "schoolLOBBY",
+    speaker: "Percy",
+    text: "Hello friend 2, how’s your project going? A virtual novel was it?" 
+  },
+  {
+    id: "schoolLOBBY_02",
+    speaker: "FRIEND 2",
+    text: "Oh hello little bro, yes, you are correct. At the moment I’m still working on the script for my story. How’s yours doing?" 
+  },
+  {
+    id: "schoolLOBBY_03",
+    speaker: "Percy",
+    text: "Quite well, actually. I am managing, as you can see." 
+  },
+  {
+    id: "schoolLOBBY_04",
+    speaker: "FRIEND 2",
+    text: "Yes, I do see indeed. Consistency certainly makes for projects to be managed easier." 
+  },
+  {
+    id: "schoolLOBBY_05",
+    speaker: "Percy",
+    text: "Have you seen [girlfriend]? I look forward to seeing her today. Matter of fact, everyday. She isn’t where I’d usually meet her at this time though." 
+  },
+  {
+    id: "schoolLOBBY_06",
+    speaker: "FRIEND 2",
+    text: "I’m not sure. However, I do remember from a recording that she’s busy at this time, little bro." 
+  },
+  {
+    id: "schoolLOBBY_07",
+    speaker: "Percy",
+    text: "Oh, I see. I hope everything is going well for her." 
+  },
+  {
+    id: "schoolLOBBY_08",
+    speaker: "FRIEND 2",
+    text: "I'm certain it is. There's probably no reason to be concerned." 
+  },
+  {
+    id: "schoolLOBBY_09",
+    speaker: "Percy",
+    text: "[SCHOOL BELL RINGS]" 
+  },
+  {
+    id: "schoolLOBBY_10",
+    speaker: "FRIEND 2",
+    text: "Well, we should probably head inside. We wouldn't want to be late for class. Big Brother would find it undesirable." 
+  },
+  {
+    id: "schoolLOBBY_11",
+    speaker: "Percy",
+    text: "Amen." 
+  },
+
+  //SCENE 04 - CAFETERIA
+
+  {
+    id: "CAFETERIA",
+    speaker: "GIRLFRIEND",
+    text: "Hello there, dear. I had records to submit to the office. I know you're wondering where I had been. I had something to attend to with my mother." 
+  },
+  {
+    id: "CAFETERIA_02",
+    speaker: "Percy",
+    text: "Hi dear, you understand me so well. Is everything all right? You seem to be quite busy recently." 
+  },
+  {
+    id: "CAFETERIA_03",
+    speaker: "GIRLFRIEND",
+    text: "Of course. There's nothing to worry about." 
+  },
+  {
+    id: "CAFETERIA_04",
+    speaker: "FRIEND 2",
+    text: "Good afternoon, little bro. We were just discussing our assignments." 
+  },
+  {
+    id: "CAFETERIA_05",
+    speaker: "Percy",
+    text: "Oh, I see. Have you already eaten?" 
+  },
+  {
+    id: "CAFETERIA_06",
+    speaker: "FRIEND 2",
+    text: "Yes, I have. Thank you for asking." 
+  },
+  {
+    id: "CAFETERIA_07",
+    speaker: "GIRLFRIEND",
+    text: "I saved you a seat. Come, sit with us." 
+  },
+  {
+    id: "CAFETERIA_08",
+    speaker: "GIRLFRIEND",
+    text: "How's your recording going?" 
+  },
+  {
+    id: "CAFETERIA_09",
+    speaker: "Percy",
+    text: "Quite well, actually. I've managed to document most of my morning." 
+  },
+  {
+    id: "CAFETERIA_10",
+    speaker: "GIRLFRIEND",
+    text: "That's good. You seem rather consistent with your work." 
+  },
+  {
+    id: "CAFETERIA_11",
+    speaker: "Percy",
+    text: "I try to be. My guide has been helping me organize everything." 
+  },
+  {
+    id: "CAFETERIA_12",
+    speaker: "GIRLFRIEND",
+    text: "That's nice." 
+  },
+  {
+    id: "CAFETERIA_13",
+    speaker: "Percy",
+    text: "By the way, you mentioned having something to attend to with your mother. Was everything okay?" 
+  },
+  {
+    id: "CAFETERIA_14",
+    speaker: "GIRLFRIEND",
+    text: "Ah, yes. It was a family appointment." 
+  },
+  {
+    id: "CAFETERIA_15",
+    speaker: "Percy",
+    text: "Oh? Is someone unwell?" 
+  },
+  {
+    id: "CAFETERIA_16",
+    speaker: "GIRLFRIEND",
+    text: "No. Not exactly." 
+  },
+  {
+    id: "CAFETERIA_17",
+    speaker: "Percy",
+    text: "Then what was it about?" 
+  },
+  {
+    id: "CAFETERIA_18",
+    speaker: "GIRLFRIEND",
+    text: "It was about my little brother." 
+  },
+  {
+    id: "CAFETERIA_19",
+    speaker: "Percy",
+    text: "Your little brother?" 
+  },
+  {
+    id: "CAFETERIA_20",
+    speaker: "GIRLFRIEND",
+    text: "Yes. You remember I told you about him, don't you?" 
+  },
+  {
+    id: "CAFETERIA_21",
+    speaker: "Percy",
+    text: "Of course. I remember." 
+  },
+  {
+    id: "CAFETERIA_22",
+    speaker: "GIRLFRIEND",
+    text: "Well, my mother had to attend another assessment. It was originally scheduled for next week, but they moved it forward." 
+  },
+  {
+    id: "CAFETERIA_23",
+    speaker: "Percy",
+    text: "Is something wrong?" 
+  },
+  {
+    id: "CAFETERIA_24",
+    speaker: "GIRLFRIEND",
+    text: "That's what I asked." 
   },
 ];

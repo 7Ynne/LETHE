@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Visual Novel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Title screen -->
+  <main id="title-screen">
+    <h1>My Visual Novel</h1>
+    <div class="menu">
+      <button id="btn-continue" hidden>Continue</button>
+      <button id="btn-new">New game</button>
+      <button id="btn-load">Load game</button>
+    </div>
+  </main>
+
+  <!-- Game screen -->
+  <div id="game" hidden>
+    <div id="stage"></div>
+
+    <div id="topbar">
+      <button id="btn-back">Back</button>
+      <button id="btn-save">Save / Load</button>
+      <button id="btn-menu">Menu</button>
+    </div>
+
+    <div id="choices"></div>
+
+    <div id="textbox" aria-live="polite">
+      <div id="speaker"></div>
+      <p id="text"></p>
+      <span id="hint" aria-hidden="true">▸</span>
+    </div>
+  </div>
+
+  <!-- Save / load panel -->
+  <div id="panel" hidden>
+    <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="panel-title">
+      <h2 id="panel-title">Save / Load</h2>
+
+      <section id="save-section">
+        <label for="save-code">Your save code</label>
+        <textarea id="save-code" readonly rows="4"></textarea>
+        <button id="btn-copy">Copy code</button>
+      </section>
+
+      <section>
+        <label for="load-code">Load a save code</label>
+        <textarea id="load-code" rows="4" placeholder="Paste a save code here"></textarea>
+        <button id="btn-do-load">Load</button>
+      </section>
+
+      <p id="panel-msg" role="status"></p>
+      <button id="btn-close">Close</button>
+    </div>
+  </div>
+
+  <script src="scenes.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

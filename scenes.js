@@ -47,7 +47,7 @@ const scenes = [
   //Choice 1
   {
     id: "iEat",
-    speaker: "PERCY",
+    speaker: "Percy",
     text: "I'm hungry. I think I should eat."
   },
   {
@@ -57,42 +57,42 @@ const scenes = [
   },
   {
     id: "iEat_03",
-    speaker: "PERCY",
+    speaker: "Percy",
     text: "That sounds good. Thank you."
   },
   {
     id: "iEat_04",
-    speaker: "PERCY",
+    speaker: "Percy",
     text: "Good morning ma, what's for breakfast?"
   },
   {
     id: "iEat_05",
-    speaker: "MOTHER",
+    speaker: "Mother",
     text: "As for Tuesday's menu, Breakfast is ready! We're having garlic rice, scrambled eggs, and steamed fish today. Your father and I are having the same thing."
   },
   {
     id: "iEat_06",
-    speaker: "PERCY",
+    speaker: "Percy",
     text: "Thanks ma, a perfect meal to start the 2nd day of the week."
   },
   {
     id: "iEat_07",
-    speaker: "MOTHER",
+    speaker: "Mother",
     text: "Yes, dear. Just as Big Brother intended. At least I don't have to think too hard about what to prepare every morning."
   },
   {
     id: "iEat_08",
-    speaker: "FATHER",
+    speaker: "Father",
     text: "That's true. I quite like today's menu." 
   },
   {
     id: "iEat_09",
-    speaker: "MOTHER",
+    speaker: "Mother",
     text: "I'm glad you do! Now, finish your breakfast. You two wouldn’t want to be late for your respective institutions."
   },
   {
     id: "iEat_08",
-    speaker: "PERCY",
+    speaker: "Percy",
     text: "Don't worry, Ma. I still have a few minutes before I need to leave.",
     goto: "trainScene"
   },
@@ -100,7 +100,7 @@ const scenes = [
   //Choice 2
   {
     id: "readySchool",
-    speaker: "PERCY",
+    speaker: "Percy",
     text: "It's time to prepare for school."
   },
   {
@@ -110,7 +110,7 @@ const scenes = [
   },
   {
     id: "readySchool_03",
-    speaker: "PERCY",
+    speaker: "Percy",
     text: "I should be ready. You've already set my schedule and all."
   },
   {
@@ -122,47 +122,47 @@ const scenes = [
   //SCENE 02 - THE TRAIN
   {
     id: "trainScene",
-    speaker: "[RANDO 1]",
+    speaker: "Random Person",
     text: "To answer the question, I think the decision to replace the basketball court with a parking facility is a reasonable one. While recreational spaces have their benefits, we must also acknowledge the growing demand for accessible parking in the area." 
   },
   {
     id: "trainScene_02",
-    speaker: "[RANDO 2]",
+    speaker: "Another Random Person",
     text: "I agree with that assessment. Although, it would have been more considerate to establish an alternative recreational space before proceeding with the removal." 
   },
   {
     id: "trainScene_03",
-    speaker: "[RANDO 1]",
+    speaker: "Random Person",
     text: "Certainly. Community welfare should remain a priority. However, we should avoid interpreting every necessary development as a disregard for public interests. Progress often requires adjustments." 
   },
   {
     id: "trainScene_04",
-    speaker: "[RANDO 2]",
+    speaker: "Another Random Person",
     text: "Well said. I suppose the concern is not necessarily the development itself, but the manner in which these changes are implemented. A more informed community is generally better equipped to understand such decisions." 
   },
   {
     id: "trainScene_05",
-    speaker: "[RANDO 1]",
+    speaker: "Random Person",
     text: "Precisely. This is why it is important to rely on verified information rather than emotional responses. An objective assessment allows us to recognize the broader benefits of the initiative." 
   },
   {
     id: "trainScene_06",
-    speaker: "[RANDO 2]",
+    speaker: "Another Random Person",
     text: "I appreciate this discussion. It is encouraging to see individuals approach public concerns with reason and mutual understanding." 
   },
   {
     id: "trainScene_07",
-    speaker: "[RANDO 1]",
+    speaker: "Random Person",
     text: "Likewise. I hope more residents develop this level of awareness. Have a productive day!" 
   },
   {
     id: "trainScene_08",
     speaker: "Percy",
-    text: "(''Sad that the neighboorhood basketball court is closing down.'')" 
+    text: "(Sad that the neighboorhood basketball court is closing down.)" 
   },
   {
     id: "trainScene_09",
-    speaker: "[FRIEND 1]",
+    speaker: "Friend 1",
     text: "Hello there!" 
   },
   {
@@ -177,7 +177,7 @@ const scenes = [
   },
   {
     id: "trainScene_12",
-    speaker: "FRIEND 1",
+    speaker: "Friend 1",
     text: "I'm doing great, actually! Just heading to school. The train seems a little more crowded than usual today, doesn't it?" 
   },
   {
@@ -187,7 +187,7 @@ const scenes = [
   },
   {
     id: "trainScene_14",
-    speaker: "FRIEND 1",
+    speaker: "Friend 1",
     text: "That's true. At least the train arrived on schedule. Have you finished your assignments for today" 
   },
   {
@@ -197,7 +197,7 @@ const scenes = [
   },
   {
     id: "trainScene_16",
-    speaker: "FRIEND 1",
+    speaker: "Friend 1",
     text: "That's very responsible of you! I should probably start doing the same. I've been putting off a few tasks lately." 
   },
   {
@@ -207,7 +207,7 @@ const scenes = [
   },
   {
     id: "trainScene_18",
-    speaker: "FRIEND 1",
+    speaker: "Friend 1",
     text: "Well, I will be off now. I will see you after classes so that we can help fill out your project." 
   },
   {
@@ -220,11 +220,11 @@ const scenes = [
   {
     id: "schoolLOBBY",
     speaker: "Percy",
-    text: "Hello friend 2, how’s your project going? A virtual novel was it?" 
+    text: "Hello Friend 1, how’s your project going? A virtual novel was it?" 
   },
   {
     id: "schoolLOBBY_02",
-    speaker: "FRIEND 2",
+    speaker: "Friend 1",
     text: "Oh hello little bro, yes, you are correct. At the moment I’m still working on the script for my story. How’s yours doing?" 
   },
   {
@@ -234,17 +234,17 @@ const scenes = [
   },
   {
     id: "schoolLOBBY_04",
-    speaker: "FRIEND 2",
+    speaker: "Friend 1",
     text: "Yes, I do see indeed. Consistency certainly makes for projects to be managed easier." 
   },
   {
     id: "schoolLOBBY_05",
     speaker: "Percy",
-    text: "Have you seen [girlfriend]? I look forward to seeing her today. Matter of fact, everyday. She isn’t where I’d usually meet her at this time though." 
+    text: "Have you seen [Girlfriend]? I look forward to seeing her today. Matter of fact, everyday. She isn’t where I’d usually meet her at this time though." 
   },
   {
     id: "schoolLOBBY_06",
-    speaker: "FRIEND 2",
+    speaker: "Friend 1",
     text: "I’m not sure. However, I do remember from a recording that she’s busy at this time, little bro." 
   },
   {
@@ -254,7 +254,7 @@ const scenes = [
   },
   {
     id: "schoolLOBBY_08",
-    speaker: "FRIEND 2",
+    speaker: "Friend 1",
     text: "I'm certain it is. There's probably no reason to be concerned." 
   },
   {
@@ -264,7 +264,7 @@ const scenes = [
   },
   {
     id: "schoolLOBBY_10",
-    speaker: "FRIEND 2",
+    speaker: "Friend 1",
     text: "Well, we should probably head inside. We wouldn't want to be late for class. Big Brother would find it undesirable." 
   },
   {
@@ -277,8 +277,8 @@ const scenes = [
 
   {
     id: "CAFETERIA",
-    speaker: "GIRLFRIEND",
-    text: "Hello there, dear. I had records to submit to the office. I know you're wondering where I had been. I had something to attend to with my mother." 
+    speaker: "Girlfriend",
+    text: "Hello there, dear. I had records to submit to the office. I know you're wondering where I had been. I had something to attend to with my Mother." 
   },
   {
     id: "CAFETERIA_02",
@@ -287,12 +287,12 @@ const scenes = [
   },
   {
     id: "CAFETERIA_03",
-    speaker: "GIRLFRIEND",
+    speaker: "Girlfriend",
     text: "Of course. There's nothing to worry about." 
   },
   {
     id: "CAFETERIA_04",
-    speaker: "FRIEND 2",
+    speaker: "Friend 1",
     text: "Good afternoon, little bro. We were just discussing our assignments." 
   },
   {
@@ -302,17 +302,17 @@ const scenes = [
   },
   {
     id: "CAFETERIA_06",
-    speaker: "FRIEND 2",
+    speaker: "Friend 1",
     text: "Yes, I have. Thank you for asking." 
   },
   {
     id: "CAFETERIA_07",
-    speaker: "GIRLFRIEND",
+    speaker: "Girlfriend",
     text: "I saved you a seat. Come, sit with us." 
   },
   {
     id: "CAFETERIA_08",
-    speaker: "GIRLFRIEND",
+    speaker: "Girlfriend",
     text: "How's your recording going?" 
   },
   {
@@ -322,27 +322,27 @@ const scenes = [
   },
   {
     id: "CAFETERIA_10",
-    speaker: "GIRLFRIEND",
+    speaker: "Girlfriend",
     text: "That's good. You seem rather consistent with your work." 
   },
   {
     id: "CAFETERIA_11",
     speaker: "Percy",
-    text: "I try to be. My guide has been helping me organize everything." 
+    text: "I try to be. My AI has been helping me organize everything." 
   },
   {
     id: "CAFETERIA_12",
-    speaker: "GIRLFRIEND",
+    speaker: "Girlfriend",
     text: "That's nice." 
   },
   {
     id: "CAFETERIA_13",
     speaker: "Percy",
-    text: "By the way, you mentioned having something to attend to with your mother. Was everything okay?" 
+    text: "By the way, you mentioned having something to attend to with your Mother. Was everything okay?" 
   },
   {
     id: "CAFETERIA_14",
-    speaker: "GIRLFRIEND",
+    speaker: "Girlfriend",
     text: "Ah, yes. It was a family appointment." 
   },
   {
@@ -352,7 +352,7 @@ const scenes = [
   },
   {
     id: "CAFETERIA_16",
-    speaker: "GIRLFRIEND",
+    speaker: "Girlfriend",
     text: "No. Not exactly." 
   },
   {
@@ -362,7 +362,7 @@ const scenes = [
   },
   {
     id: "CAFETERIA_18",
-    speaker: "GIRLFRIEND",
+    speaker: "Girlfriend",
     text: "It was about my little brother." 
   },
   {
@@ -372,7 +372,7 @@ const scenes = [
   },
   {
     id: "CAFETERIA_20",
-    speaker: "GIRLFRIEND",
+    speaker: "Girlfriend",
     text: "Yes. You remember I told you about him, don't you?" 
   },
   {
@@ -382,8 +382,8 @@ const scenes = [
   },
   {
     id: "CAFETERIA_22",
-    speaker: "GIRLFRIEND",
-    text: "Well, my mother had to attend another assessment. It was originally scheduled for next week, but they moved it forward." 
+    speaker: "Girlfriend",
+    text: "Well, my Mother had to attend another assessment. It was originally scheduled for next week, but they moved it forward." 
   },
   {
     id: "CAFETERIA_23",
@@ -392,12 +392,12 @@ const scenes = [
   },
   {
     id: "CAFETERIA_24",
-    speaker: "GIRLFRIEND",
+    speaker: "Girlfriend",
     text: "That's what I asked." 
   },
     {
     id: "CAFETERIA_25",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "And what did they say?",
   },
   {
@@ -407,7 +407,7 @@ const scenes = [
   },
   {
     id: "CAFETERIA_27",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "Well, that's reassuring, isn't it?",
   },
   {
@@ -417,22 +417,22 @@ const scenes = [
   },
   {
     id: "CAFETERIA_29",
-    speaker: "Narrator",
+    speaker: "",
     text: "She smiles. It is a small, polite smile. The kind that concludes a conversation.",
   },
   {
     id: "CAFETERIA_30",
-    speaker: "Narrator",
+    speaker: "",
     text: "Her personal device emits a faint notification. She glances at it, then turns it face down.",
   },
   {
     id: "CAFETERIA_31",
     speaker: "Girlfriend",
-    text: "They said the assessment was conclusive. My mother doesn't have to worry about the matter anymore.",
+    text: "They said the assessment was conclusive. My Mother doesn't have to worry about the matter anymore.",
   },
   {
     id: "CAFETERIA_32",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "That's good, then.",
   },
   {
@@ -442,12 +442,12 @@ const scenes = [
   },
   {
     id: "CAFETERIA_34",
-    speaker: "Narrator",
-    text: "Another silence. The Main Character notices that she has not touched much of her food.",
+    speaker: "",
+    text: "Another silence. The Percy notices that she has not touched much of her food.",
   },
   {
     id: "CAFETERIA_35",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "Are you all right?",
   },
   {
@@ -457,7 +457,7 @@ const scenes = [
   },
   {
     id: "CAFETERIA_37",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "You don't seem particularly happy.",
   },
   {
@@ -467,23 +467,23 @@ const scenes = [
   },
   {
     id: "CAFETERIA_39",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "No, I didn't mean—",
   },
   {
     id: "CAFETERIA_40",
-    speaker: "Narrator",
+    speaker: "",
     text: "A private notification appears on his personal device.",
   },
   {
     id: "CAFETERIA_41",
-    speaker: "AI Companion",
+    speaker: "AI",
     text: "Your conversational exchange suggests that reassurance may be appropriate. Would you like a suggested response?",
   },
   {
     id: "CAFETERIA_42",
-    speaker: "Narrator",
-    text: "The Main Character looks briefly toward his personal device. His girlfriend notices.",
+    speaker: "",
+    text: "The Percy looks briefly toward his personal device. His Girlfriend notices.",
   },
   {
     id: "CAFETERIA_43",
@@ -492,7 +492,7 @@ const scenes = [
   },
   {
     id: "CAFETERIA_44",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "Hm?",
   },
   {
@@ -502,7 +502,7 @@ const scenes = [
   },
   {
     id: "CAFETERIA_46",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "Oh. Right.",
   },
   {
@@ -512,7 +512,7 @@ const scenes = [
   },
   {
     id: "CAFETERIA_48",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "I just want to make sure you're okay.",
   },
   {
@@ -522,12 +522,12 @@ const scenes = [
   },
   {
     id: "CAFETERIA_50",
-    speaker: "Narrator",
-    text: "Friend 2 looks up from his materials.",
+    speaker: "",
+    text: "Friend 1 looks up from his materials.",
   },
   {
     id: "CAFETERIA_51",
-    speaker: "Friend 2",
+    speaker: "Friend 1",
     text: "Is everything alright between you two?",
   },
   {
@@ -537,17 +537,17 @@ const scenes = [
   },
   {
     id: "CAFETERIA_53",
-    speaker: "Friend 2",
+    speaker: "Friend 1",
     text: "That's good to hear. Maintaining healthy communication is always important.",
   },
   {
     id: "CAFETERIA_54",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "Indeed.",
   },
   {
     id: "CAFETERIA_55",
-    speaker: "Friend 2",
+    speaker: "Friend 1",
     text: "Well, I should probably head to the library. I have some additional materials to review before our next lesson.",
   },
   {
@@ -557,22 +557,22 @@ const scenes = [
   },
   {
     id: "CAFETERIA_57",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "See you!",
   },
   {
     id: "CAFETERIA_58",
-    speaker: "Narrator",
-    text: "Friend 2 leaves the table. The Main Character and his girlfriend are left alone.",
+    speaker: "",
+    text: "Friend 1 leaves the table. The Percy and his Girlfriend are left alone.",
   },
   {
     id: "CAFETERIA_59",
-    speaker: "Narrator",
+    speaker: "",
     text: "The cafeteria continues around them. Conversations rise and fall. Utensils clatter against plates. Nobody appears to be paying attention.",
   },
   {
     id: "CAFETERIA_60",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "You can tell me if something is bothering you, you know.",
   },
   {
@@ -582,7 +582,7 @@ const scenes = [
   },
   {
     id: "CAFETERIA_62",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "You don't have to pretend everything is fine.",
   },
   {
@@ -592,7 +592,7 @@ const scenes = [
   },
   {
     id: "CAFETERIA_64",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "What do you mean?",
   },
   {
@@ -602,7 +602,7 @@ const scenes = [
   },
   {
     id: "CAFETERIA_66",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "That's not true.",
   },
   {
@@ -612,12 +612,12 @@ const scenes = [
   },
   {
     id: "CAFETERIA_68",
-    speaker: "Narrator",
-    text: "The Main Character pauses. His personal device lights up. He does not look at it.",
+    speaker: "",
+    text: "The Percy pauses. His personal device lights up. He does not look at it.",
   },
   {
     id: "CAFETERIA_69",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "Well, then I'd try to understand.",
   },
   {
@@ -627,7 +627,7 @@ const scenes = [
   },
   {
     id: "CAFETERIA_71",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "Is that enough?",
   },
   {
@@ -637,12 +637,12 @@ const scenes = [
   },
   {
     id: "CAFETERIA_73",
-    speaker: "Narrator",
-    text: "The school bell rings. The Main Character checks the time.",
+    speaker: "",
+    text: "The school bell rings. The Percy checks the time.",
   },
   {
     id: "CAFETERIA_74",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "We should probably head to class.",
   },
   {
@@ -652,28 +652,23 @@ const scenes = [
   },
   {
     id: "CAFETERIA_76",
-    speaker: "Narrator",
-    text: "They stand up. The girlfriend walks ahead. The Main Character follows, looking at the back of her head.",
+    speaker: "",
+    text: "They stand up. The Girlfriend walks ahead. The Percy follows, looking at the back of her head.",
   },
   {
     id: "CAFETERIA_77",
-    speaker: "Narrator",
+    speaker: "",
     text: "For a moment, he considers asking another question. He doesn't.",
     goto: "CLASSROOM_01",
   },
   {
-    id: "CLASSROOM_01",
-    speaker: "Narrator",
-    text: "The screen fades in from black. The perspective is that of the recording camera, positioned on the Main Character's desk.",
-  },
-  {
     id: "CLASSROOM_02",
-    speaker: "Narrator",
+    speaker: "",
     text: "Students are seated in orderly rows. The teacher stands at the front of the classroom. A presentation is displayed on the board.",
   },
   {
     id: "CLASSROOM_03",
-    speaker: "Narrator",
+    speaker: "",
     text: "LESSON: CIVIC RESPONSIBILITY AND THE COLLECTIVE GOOD",
   },
   {
@@ -698,7 +693,7 @@ const scenes = [
   },
   {
     id: "CLASSROOM_08",
-    speaker: "Narrator",
+    speaker: "",
     text: "The teacher looks around the classroom. Several students raise their hands.",
   },
   {
@@ -733,8 +728,8 @@ const scenes = [
   },
   {
     id: "CLASSROOM_15",
-    speaker: "Narrator",
-    text: "The Main Character looks at the presentation. Several phrases appear familiar. He remembers the conversation he overheard on the train that morning.",
+    speaker: "",
+    text: "The Percy looks at the presentation. Several phrases appear familiar. He remembers the conversation he overheard on the train that morning.",
   },
   {
     id: "CLASSROOM_16",
@@ -753,8 +748,8 @@ const scenes = [
   },
   {
     id: "CLASSROOM_19",
-    speaker: "Narrator",
-    text: "The teacher nods approvingly. The Main Character glances toward his girlfriend. She is looking at the board, apparently listening.",
+    speaker: "",
+    text: "The teacher nods approvingly. The Percy glances toward his Girlfriend. She is looking at the board, apparently listening.",
   },
   {
     id: "CLASSROOM_20",
@@ -763,17 +758,17 @@ const scenes = [
   },
   {
     id: "CLASSROOM_21",
-    speaker: "Narrator",
-    text: "The Main Character hesitates. His personal device lights up.",
+    speaker: "",
+    text: "The Percy hesitates. His personal device lights up.",
   },
   {
     id: "CLASSROOM_22",
-    speaker: "AI Companion",
+    speaker: "AI",
     text: "Based on the discussion, a balanced response may be appropriate. You may consider acknowledging both the benefits of the development and the importance of community consultation.",
   },
   {
     id: "CLASSROOM_23",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "While recreational spaces provide important benefits to residents, it is also necessary to consider the broader infrastructural needs of the community. Therefore, the development may be understood as a reasonable adjustment intended to benefit a greater number of people.",
   },
   {
@@ -783,7 +778,7 @@ const scenes = [
   },
   {
     id: "CLASSROOM_25",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "Thank you, teacher.",
   },
   {
@@ -803,18 +798,18 @@ const scenes = [
   },
   {
     id: "CLASSROOM_29",
-    speaker: "Narrator",
+    speaker: "",
     text: "The bell rings. Students begin packing their belongings.",
   },
   {
     id: "CLASSROOM_30",
-    speaker: "Narrator",
-    text: "The Main Character looks at his notes. He notices that he has written almost exactly what he said aloud.",
+    speaker: "",
+    text: "The Percy looks at his notes. He notices that he has written almost exactly what he said aloud.",
   },
   {
     id: "CLASSROOM_31",
-    speaker: "Narrator",
-    text: "He looks toward the classroom door. His girlfriend is waiting for him.",
+    speaker: "",
+    text: "He looks toward the classroom door. His Girlfriend is waiting for him.",
   },
   {
     id: "CLASSROOM_32",
@@ -823,7 +818,7 @@ const scenes = [
   },
   {
     id: "CLASSROOM_33",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "Oh, yes. Sorry.",
   },
   {
@@ -833,7 +828,7 @@ const scenes = [
   },
   {
     id: "CLASSROOM_35",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "I was just thinking about something.",
   },
   {
@@ -843,7 +838,7 @@ const scenes = [
   },
   {
     id: "CLASSROOM_37",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "Perhaps.",
   },
   {
@@ -853,94 +848,94 @@ const scenes = [
   },
   {
     id: "CLASSROOM_39",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "Of course.",
   },
   {
     id: "CLASSROOM_40",
-    speaker: "Narrator",
+    speaker: "",
     text: "The two leave the classroom together. The camera follows them into the hallway. The recording continues.",
     goto: "BEDROOM_01",
   },
   {
     id: "BEDROOM_01",
-    speaker: "Narrator",
-    text: "The screen fades in from black. The Main Character sits in front of the recording camera. His uniform has been replaced by casual clothing. The room is dimly lit.",
+    speaker: "",
+    text: "The screen fades in from black. The Percy sits in front of the recording camera. His uniform has been replaced by casual clothing. The room is dimly lit.",
   },
   {
     id: "BEDROOM_02",
-    speaker: "Narrator",
+    speaker: "",
     text: "RECORDING — DAY 04",
   },
   {
     id: "BEDROOM_03",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "Good evening, everybody. This is the end of day four of my daily recording.",
   },
   {
     id: "BEDROOM_04",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "Today was rather ordinary. I attended my classes, met with my friends, and managed to complete most of my scheduled activities.",
   },
   {
     id: "BEDROOM_05",
-    speaker: "Guide",
+    speaker: "AI",
     text: "Your daily activities were completed with a satisfactory level of consistency. Your academic performance and social engagement remain within expected parameters.",
   },
   {
     id: "BEDROOM_06",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "That's good to hear.",
   },
   {
     id: "BEDROOM_07",
-    speaker: "Guide",
+    speaker: "AI",
     text: "However, I noticed a slight decrease in your conversational engagement during the afternoon.",
   },
   {
     id: "BEDROOM_08",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "Did you?",
   },
   {
     id: "BEDROOM_09",
-    speaker: "Guide",
+    speaker: "AI",
     text: "Yes. You exhibited several instances of prolonged hesitation during your interactions.",
   },
   {
     id: "BEDROOM_10",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "I suppose I was just processing something.",
   },
   {
     id: "BEDROOM_11",
-    speaker: "Guide",
+    speaker: "AI",
     text: "Processing is a beneficial cognitive activity. However, independent processing has become largely obsolete when a more efficient system is readily available. My presence allows information to be evaluated and conclusions to be reached with greater accuracy and considerably less effort.",
   },
   {
     id: "BEDROOM_12",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "I suppose that's true.",
   },
   {
     id: "BEDROOM_13",
-    speaker: "Guide",
+    speaker: "AI",
     text: "Indeed. There is little reason to expend unnecessary cognitive resources when assistance is available.",
   },
   {
     id: "BEDROOM_14",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "That's reassuring.",
   },
   {
     id: "BEDROOM_15",
-    speaker: "Narrator",
-    text: "The Main Character looks directly into the camera. He adjusts his seating position. A notification appears on his personal device.",
+    speaker: "",
+    text: "The Percy looks directly into the camera. He adjusts his seating position. A notification appears on his personal device.",
   },
   {
     id: "BEDROOM_16",
-    speaker: "Narrator",
-    text: "NEW MESSAGE — GIRLFRIEND",
+    speaker: "",
+    text: "NEW MESSAGE — Girlfriend",
   },
   {
     id: "BEDROOM_17",
@@ -949,22 +944,22 @@ const scenes = [
   },
   {
     id: "BEDROOM_18",
-    speaker: "Narrator",
-    text: "The Main Character looks at the notification. A discreet Guide indicator appears beside the message.",
+    speaker: "",
+    text: "The Percy looks at the notification. A discreet AI indicator appears beside the message.",
   },
   {
     id: "BEDROOM_19",
-    speaker: "Guide",
+    speaker: "AI",
     text: "Your contact has initiated an evening check-in. A reciprocal greeting would be appropriate.",
   },
   {
     id: "BEDROOM_20",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "Good evening. Yes, I did. How about you?",
   },
   {
     id: "BEDROOM_21",
-    speaker: "Narrator",
+    speaker: "",
     text: "He sends the message. A brief typing indicator appears.",
   },
   {
@@ -974,17 +969,17 @@ const scenes = [
   },
   {
     id: "BEDROOM_23",
-    speaker: "Guide",
+    speaker: "AI",
     text: "Your exchange has been categorized as a positive social interaction.",
   },
   {
     id: "BEDROOM_24",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "That's good to hear.",
   },
   {
     id: "BEDROOM_25",
-    speaker: "Narrator",
+    speaker: "",
     text: "Another notification appears.",
   },
   {
@@ -994,17 +989,17 @@ const scenes = [
   },
   {
     id: "BEDROOM_27",
-    speaker: "Guide",
+    speaker: "AI",
     text: "Your schedules indicate an available interval tomorrow afternoon. Would you like me to suggest a suitable meeting time?",
   },
   {
     id: "BEDROOM_28",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "That won't be necessary.",
   },
   {
     id: "BEDROOM_29",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "Of course. Is there something you would like to discuss?",
   },
   {
@@ -1014,12 +1009,12 @@ const scenes = [
   },
   {
     id: "BEDROOM_31",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "All right. I'll make time for you.",
   },
   {
     id: "BEDROOM_32",
-    speaker: "Narrator",
+    speaker: "",
     text: "The typing indicator appears again. It remains for a few seconds.",
   },
   {
@@ -1029,102 +1024,102 @@ const scenes = [
   },
   {
     id: "BEDROOM_34",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "Good night.",
   },
   {
     id: "BEDROOM_35",
-    speaker: "Narrator",
-    text: "The Main Character puts his device down. A small notification appears.",
+    speaker: "",
+    text: "The Percy puts his device down. A small notification appears.",
   },
   {
     id: "BEDROOM_36",
-    speaker: "Guide",
+    speaker: "AI",
     text: "Your recent conversations have been synchronized to maintain continuity across your personal interactions.",
   },
   {
     id: "BEDROOM_37",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "All right.",
   },
   {
     id: "BEDROOM_38",
-    speaker: "Narrator",
-    text: "The Main Character looks toward the camera. For a few seconds, he remains silent.",
+    speaker: "",
+    text: "The Percy looks toward the camera. For a few seconds, he remains silent.",
   },
   {
     id: "BEDROOM_39",
-    speaker: "Guide",
+    speaker: "AI",
     text: "Would you like to add a final reflection to your recording?",
   },
   {
     id: "BEDROOM_40",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "Not particularly.",
   },
   {
     id: "BEDROOM_41",
-    speaker: "Guide",
+    speaker: "AI",
     text: "That's perfectly acceptable. Is there anything else you would like to mention about your day?",
   },
   {
     id: "BEDROOM_42",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "No. I think that's all.",
   },
   {
     id: "BEDROOM_43",
-    speaker: "Guide",
+    speaker: "AI",
     text: "Very well. Your recording may now be concluded.",
   },
   {
     id: "BEDROOM_44",
-    speaker: "Narrator",
-    text: "The Main Character reaches toward the camera. He is about to turn it off. He stops.",
+    speaker: "",
+    text: "The Percy reaches toward the camera. He is about to turn it off. He stops.",
   },
   {
     id: "BEDROOM_45",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "Actually...",
   },
   {
     id: "BEDROOM_46",
-    speaker: "Narrator",
-    text: "[A brief pause.]",
+    speaker: "",
+    text: "...",
   },
   {
     id: "BEDROOM_47",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "Never mind.",
   },
   {
     id: "BEDROOM_48",
-    speaker: "Guide",
+    speaker: "AI",
     text: "Understood.",
   },
   {
     id: "BEDROOM_49",
-    speaker: "Main Character",
+    speaker: "Percy",
     text: "Nothing unusual happened today.",
   },
   {
     id: "BEDROOM_50",
-    speaker: "Guide",
+    speaker: "AI",
     text: "That is correct. Today's activities were within expected parameters. It is time for you to finish up now.",
   },
   {
     id: "BEDROOM_51",
-    speaker: "Narrator",
-    text: "The Main Character smiles. The recording indicator disappears. The screen fades to black.",
+    speaker: "",
+    text: "The Percy smiles. The recording indicator disappears. The screen fades to black.",
   },
   {
     id: "BEDROOM_52",
-    speaker: "Narrator",
+    speaker: "",
     text: "RECORDING COMPLETED — DAY 04",
   },
   {
     id: "BEDROOM_53",
-    speaker: "Narrator",
+    speaker: "",
     text: "END OF CHAPTER 1",
   },
 ];

@@ -136,6 +136,7 @@
         else if (step.action === "stop") AudioSupport.stop();
         state.step++; continue;
       }
+      if (step.visualCue) return;
       if (hiddenKinds.has(step.kind)) { state.step++; continue; }
       return;
     }
@@ -290,6 +291,10 @@
         el.screenLabel.textContent = step.label || "";
         el.screenText.textContent = step.text || "";
         el.screen.hidden = false;
+      } else if (step.visualCue) {
+        el.textbox.dataset.kind = "visual-cue";
+        el.text.textContent = "";
+        el.hint.textContent = "Click or press Space to continue";
       } else if (step.kind === "dialogue" || step.kind === "narration" || step.kind === "internal") {
         el.textbox.dataset.kind = step.kind;
         const speakerName = step.kind === "dialogue" ? speakerNameFor(step) : "";

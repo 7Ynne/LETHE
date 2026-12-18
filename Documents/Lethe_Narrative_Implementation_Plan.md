@@ -22,7 +22,7 @@
 
 ## 1. Complete scene inventory by Act
 
-Scene IDs use source order within each Act and a title slug; original source headings are preserved. DOCX paragraph spans and supplement line ranges remain distinct anchors.
+Scene IDs use source order within each Act and a title slug; original source headings are preserved. DOCX paragraph spans and supplement line ranges remain distinct anchors. In the source inventory below, `(asset TBD)` means the DOCX supplies no filename; see the Asset Mapping for current assignments and certainty.
 
 ### Act 1 - ACT 1 · INTRODUCTION
 
@@ -67,7 +67,7 @@ Background labels are source metadata only. Confirmed background filenames for r
 
 ## 2. Characters and dialogue occurrences
 
-This section's counts are from the original DOCX only. Recovered supplement speaker mappings and counts are in section 10. This combines (a) names/groups explicitly listed
+All counts and paragraph anchors in this section refer to speaker-label occurrences in the original DOCX only; cast metadata is not counted as dialogue. Recovered supplement speaker mappings and counts are in section 10.
 
 ### Adrian - 709 dialogue-label anchor(s)
 **Source status:** listed in source Characters metadata.
@@ -98,12 +98,11 @@ This section's counts are from the original DOCX only. Recovered supplement spea
 - `ACT03_SCENE03_THE_GUIDE`: p.2626, p.2630, p.2632, p.2634, p.2638, p.2640, p.2642, p.2649, p.2653, p.2660
 - `ACT04_SCENE03_THE_RETURN`: p.4097, p.4103, p.4107, p.4111, p.4121, p.4130, p.4134, p.4138, p.4145, p.4204, p.4211, p.4230, p.4240, p.4244, p.4288, p.4292, p.4321
 
-### Mother - 113 dialogue-label anchor(s)
+### Mother - 112 dialogue-label anchor(s)
 **Source status:** listed in source Characters metadata.
 - `ACT01_SCENE02_BREAKFAST`: p.57, p.62, p.68
 - `ACT02_SCENE03_THE_UNANSWERED`: p.1122, p.1126, p.1130, p.1136, p.1140, p.1144
 - `ACT02_SCENE04_THE_MONTHLY_ALLOCATION`: p.1243, p.1247, p.1257, p.1261, p.1264, p.1268, p.1272, p.1276, p.1280, p.1284, p.1288, p.1294, p.1306, p.1318, p.1322, p.1326, p.1334, p.1338, p.1342, p.1348, p.1358, p.1362, p.1366, p.1370, p.1380, p.1386, p.1405, p.1429, p.1437, p.1441, p.1458, p.1494, p.1509, p.1530, p.1540, p.1550, p.1566, p.1596, p.1600
-- `ACT03_SCENE04_THE_DESCENT`: p.2869
 - `ACT03_SCENE05_THE_HOUSEHOLD`: p.3060, p.3063, p.3068, p.3071, p.3075, p.3077, p.3081, p.3085, p.3087, p.3091, p.3093, p.3095, p.3099, p.3109, p.3111, p.3117, p.3123, p.3126, p.3141, p.3152, p.3165, p.3172, p.3176, p.3185, p.3196, p.3201, p.3203, p.3216, p.3221, p.3238, p.3259, p.3265, p.3271, p.3273, p.3286, p.3288, p.3305, p.3326
 - `ACT04_SCENE01_THE_WARD`: p.3553, p.3556, p.3560, p.3563, p.3565, p.3567, p.3569, p.3579, p.3581, p.3585, p.3588, p.3592, p.3594, p.3603, p.3607, p.3611, p.3614, p.3616, p.3618, p.3772, p.3776, p.3782, p.3788, p.3790, p.3796, p.3798
 
@@ -155,23 +154,21 @@ This section's counts are from the original DOCX only. Recovered supplement spea
 **Source status:** listed in source Characters metadata.
 - No explicit matching speaker-label anchor found.
 
-### Xyra - 305 dialogue-label anchor(s)
+### Xyra - 304 dialogue-label anchor(s)
 **Source status:** listed in source Characters metadata.
 - `ACT02_SCENE01_THE_COMMUNITY_COURTYARD`: p.238, p.242, p.246, p.251, p.257, p.261, p.265, p.270, p.277, p.281, p.285, p.289, p.293, p.297, p.301, p.305, p.313, p.317, p.321, p.328, p.336, p.340, p.344, p.348, p.355, p.359, p.363, p.367, p.371, p.375, p.379, p.387, p.391, p.396, p.400, p.407, p.411, p.415, p.423, p.427, p.431, p.435, p.439, p.443, p.448, p.452, p.462, p.469, p.473, p.477, p.485, p.489, p.498, p.502, p.511, p.515, p.518, p.525, p.528, p.536, p.540, p.549, p.553
 - `ACT02_SCENE02_THE_TRAIN`: p.848, p.853, p.857, p.861, p.864, p.868, p.872, p.876, p.880, p.885, p.891, p.896, p.900, p.904, p.908, p.911, p.915, p.920, p.925, p.929, p.937, p.941, p.945, p.952, p.956
 - `ACT03_SCENE02_THE_SCHOOL_PARK`: p.2353, p.2355, p.2357, p.2359, p.2362, p.2364, p.2366, p.2370, p.2372, p.2374, p.2378, p.2381, p.2383, p.2385, p.2389, p.2391, p.2393, p.2397, p.2399, p.2401, p.2403, p.2405, p.2410, p.2412, p.2416, p.2418, p.2420, p.2422, p.2424, p.2428, p.2430, p.2432, p.2436, p.2438, p.2442, p.2444, p.2446, p.2451, p.2453, p.2455, p.2457, p.2461, p.2463, p.2465, p.2467, p.2471, p.2473, p.2477, p.2479, p.2481, p.2484, p.2486, p.2488, p.2491, p.2493, p.2495, p.2498, p.2500, p.2504, p.2506, p.2508, p.2511, p.2513, p.2515, p.2518, p.2520, p.2523, p.2525, p.2529, p.2532, p.2540, p.2544, p.2548, p.2550, p.2554, p.2556, p.2558, p.2560, p.2562, p.2566, p.2568, p.2571, p.2573, p.2577, p.2580, p.2582, p.2585, p.2587, p.2589, p.2591, p.2593
 - `ACT04_SCENE01_THE_WARD`: p.3359, p.3362, p.3364, p.3366, p.3370, p.3372, p.3376, p.3378, p.3380, p.3382, p.3386, p.3388, p.3392, p.3394, p.3396, p.3398, p.3402, p.3404, p.3408, p.3410, p.3412, p.3416, p.3418, p.3420, p.3422, p.3426, p.3428, p.3430, p.3434, p.3436, p.3439, p.3441, p.3444, p.3448, p.3453, p.3455, p.3459, p.3461, p.3463, p.3465, p.3469, p.3471, p.3476, p.3478, p.3480, p.3485, p.3487, p.3489, p.3492, p.3494, p.3496, p.3498, p.3502, p.3506, p.3508, p.3514, p.3516, p.3518, p.3522, p.3526, p.3528, p.3530, p.3532, p.3535, p.3537, p.3540, p.3542, p.3544, p.3615, p.3715, p.3717, p.3719, p.3721, p.3725, p.3747, p.3749, p.3751, p.3754, p.3756, p.3802, p.3804, p.3808, p.3810, p.3812, p.3816, p.3818, p.3820, p.3826, p.3828, p.3834, p.3838, p.3840, p.3874, p.3876, p.3878
 - `ACT04_SCENE02_THE_COAST`: p.3904, p.3911, p.3915, p.3919, p.3923, p.3931, p.3938, p.3942, p.3948, p.3958, p.3962, p.3968, p.3974, p.3978, p.3986, p.3990, p.3997, p.4001, p.4006, p.4010, p.4014, p.4018, p.4022, p.4027, p.4031, p.4035, p.4039, p.4052, p.4056, p.4060
-- `ACT04_SCENE03_THE_RETURN`: p.4304
 
 ### Passengers - 0 dialogue-label anchor(s)
 **Source status:** listed in source Characters metadata.
 - No explicit matching speaker-label anchor found.
 
-### Dr. Navarro - 124 dialogue-label anchor(s)
+### Dr. Navarro - 123 dialogue-label anchor(s)
 **Source status:** listed in source Characters metadata.
 - `ACT03_SCENE01_DR_NAVARRO`: p.1636, p.1640, p.1647, p.1653, p.1659, p.1663, p.1673, p.1677, p.1681, p.1685, p.1691, p.1695, p.1701, p.1715, p.1719, p.1723, p.1727, p.1731, p.1737, p.1741, p.1745, p.1751, p.1765, p.1769, p.1773, p.1777, p.1781, p.1787, p.1791, p.1795, p.1799, p.1803, p.1807, p.1811, p.1815, p.1827, p.1831, p.1835, p.1839, p.1843, p.1847, p.1855, p.1859, p.1863, p.1867, p.1871, p.1875, p.1879, p.1895, p.1899, p.1903, p.1907, p.1911, p.1915, p.1927, p.1931, p.1937, p.1941, p.1947, p.1961, p.1965, p.1969, p.1973, p.1977, p.1981, p.1985, p.1995, p.1999, p.2003, p.2007, p.2017, p.2021, p.2025, p.2029, p.2033, p.2040, p.2044, p.2048, p.2055, p.2059, p.2063, p.2069, p.2076, p.2084, p.2090, p.2096, p.2100, p.2104, p.2110, p.2114, p.2122, p.2128, p.2135, p.2139, p.2143, p.2149, p.2153, p.2157, p.2161, p.2165, p.2169, p.2177, p.2181, p.2185, p.2189, p.2197, p.2201, p.2205, p.2209, p.2213, p.2229, p.2233, p.2237, p.2241, p.2247, p.2254, p.2258, p.2262, p.2282, p.2286, p.2290, p.2296, p.2300
-- `ACT04_SCENE03_THE_RETURN`: p.4165
 
 ### Dr. Navarro's Guide - 1 dialogue-label anchor(s)
 **Source status:** listed in source Characters metadata.
@@ -249,12 +246,12 @@ Choice wording below is copied from the source paragraphs following each option 
 - Descent routes: p.2806, p.2894, p.2895, and p.3034 explicitly label Hide/Route A and Escape/Route B sections/endings.
 - Household route continuations: p.3048 and p.3052 explicitly mark route-dependent sections; p.3058 says routes converged. Route callbacks at p.3243 and p.3248 are followed by p.3254 `[BOTH ROUTES CONTINUE]`.
 - Recovered Act 1 transitions: supplement L376 `[TRANSITION TO SCENE 05]` targets Classroom; L578 `[TRANSITION TO SCENE 06]` targets Last Entry; L840 `[END OF CHAPTER 1]` is followed by the task-specified Act 2 Community Courtyard.
-- All route and continuation markers in the original DOCX:
+- All route and continuation markers in the original DOCX (convergence markers do not identify an outgoing scene unless the source names one):
   - p.47 `THIS SCENE ONLY OCCURS IF YOU CHOOSE OPTION 1` - ACT01_SCENE02_BREAKFAST
-  - p.445 `[ALL ROUTES RECONVERGE]` - ACT02_SCENE01_THE_COMMUNITY_COURTYARD
-  - p.692 `[ALL ROUTES RECONVERGE]` - ACT02_SCENE02_THE_TRAIN
-  - p.1484 `[ALL ROUTES RECONVERGE]` - ACT02_SCENE04_THE_MONTHLY_ALLOCATION
-  - p.1618 `TRANSITION TO SCENE 3` - ACT02_SCENE04_THE_MONTHLY_ALLOCATION
+  - p.445 `[ALL ROUTES RECONVERGE]` - outgoing destination not named
+  - p.692 `[ALL ROUTES RECONVERGE]` - outgoing destination not named
+  - p.1484 `[ALL ROUTES RECONVERGE]` - outgoing destination not named
+  - p.1618 `TRANSITION TO SCENE 3` - outgoing target unresolved; the wording conflicts with the next printed heading
   - p.2344 `[TRANSITION TO SCENE 02]` - ACT03_SCENE01_DR_NAVARRO
   - p.2806 `[ROUTE A — HIDE]` - ACT03_SCENE04_THE_DESCENT
   - p.2894 `**[END ROUTE A]**` - ACT03_SCENE04_THE_DESCENT
@@ -274,8 +271,8 @@ Choice wording below is copied from the source paragraphs following each option 
 
 | Source | Source evidence | Documented destination/result | Status |
 |---|---|---|---|
-| Recording Option 1 | p.47 conditional marker | `ACT01_SCENE02_BREAKFAST` (Breakfast) | Explicit conditional destination by scene heading. |
-| Recording Option 2 | Option marker p.29; no destination marker | None stated | Unresolved. |
+| Recording Option 1 | p.47 conditional marker | `ACT01_SCENE02_BREAKFAST` (Breakfast) | Source explicitly makes Breakfast conditional on Option 1; current implementation continues from Breakfast to Train. |
+| Recording Option 2 | Option marker p.29; no destination marker | Source: none stated | Source destination remains unresolved. Current implementation sends Option 2 to `ACT01_SCENE03_THE_TRAIN`, bypassing Breakfast. |
 | Community Courtyard A/B/C | Choice p.419-p.437; convergence p.445 | Routes converge at source marker; no destination scene ID | Convergence explicit; outgoing destination unresolved. |
 | Act 2 Train A/B/C | Choice p.666-p.684; convergence p.692 | Routes converge at source marker; no destination scene ID | Convergence explicit; outgoing destination unresolved. |
 | Monthly Allocation A/B/C | Choice p.1463-p.1478; convergence p.1484 | Routes converge at source marker; no destination scene ID | Convergence explicit; outgoing destination unresolved. |
@@ -298,7 +295,7 @@ Document order is confirmed; it is not by itself evidence of a branch target. Ad
 - `ACT02_SCENE01_THE_COMMUNITY_COURTYARD` to `ACT02_SCENE02_THE_TRAIN`: Sequence only; no explicit transition marker found. Source headings at p.182 and p.560.
 - `ACT02_SCENE02_THE_TRAIN` to `ACT02_SCENE03_THE_UNANSWERED`: Sequence only; no explicit transition marker found. Source headings at p.560 and p.993.
 - `ACT02_SCENE03_THE_UNANSWERED` to `ACT02_SCENE04_THE_MONTHLY_ALLOCATION`: Sequence only; no explicit transition marker found. Source headings at p.993 and p.1221.
-- `ACT02_SCENE04_THE_MONTHLY_ALLOCATION` to `ACT03_SCENE01_DR_NAVARRO`: Explicit ?Scene 3? target conflicts with next heading ?Scene 01 - Dr. Navarro.? Source headings at p.1221 and p.1620.
+- `ACT02_SCENE04_THE_MONTHLY_ALLOCATION` to `ACT03_SCENE01_DR_NAVARRO`: Explicit `Scene 3` target conflicts with next heading `Scene 01 - Dr. Navarro`. Source headings at p.1221 and p.1620; transition target unresolved.
 - `ACT03_SCENE01_DR_NAVARRO` to `ACT03_SCENE02_THE_SCHOOL_PARK`: Explicit transition to Scene 02 agrees with next heading. Source headings at p.1620 and p.2345.
 - `ACT03_SCENE02_THE_SCHOOL_PARK` to `ACT03_SCENE03_THE_GUIDE`: Sequence only; no explicit transition marker found. Source headings at p.2345 and p.2602.
 - `ACT03_SCENE03_THE_GUIDE` to `ACT03_SCENE04_THE_DESCENT`: Sequence only; no explicit transition marker found. Source headings at p.2602 and p.2670.
@@ -459,7 +456,7 @@ The source distinguishes some types with explicit labels, but has no dedicated n
 - p.4319: `RECORDING SAVED`
 - p.4320: `[FINAL AUDIO]`
 - **Internal monologue:** p.1204 `[INTERNAL MONOLOGUE — UNRECORDED]`; p.4254 `[INTERNAL MONOLOGUE — UNRECORDED]` Keep this separate from spoken dialogue.
-- **Choice prompt vs stage direction:** at p.19, the camera-look action and ?What should he say?? prompt are not player options; only the option markers and their source text are choices.
+- **Choice prompt vs stage direction:** at p.19, the camera-look action and the “What should he say?” prompt are not player options; only the option markers and their source text are choices.
 
 ## 7. Missing or potentially incomplete scenes / metadata
 
@@ -508,12 +505,10 @@ The Act 1 IDs above are used in `scenes.js`. Act 2, Act 3, and Act 4 IDs remain 
 ## Remaining source and architecture review items
 
 1. Verify the missing name and ellipsis in p.12 against Google Docs.
-2. The DOCX's Cafeteria metadata-only span is supplemented by the recovered scene body; the distinction is retained in the source references.
-3. Resolve the `TRANSITION TO SCENE 3` target at p.1618 against the next Act 3 heading.
-4. Confirm the Recording Option 2 destination and whether Breakfast is the only Option 1 branch destination.
-5. Approve destination IDs for source-confirmed convergence points; convergence is stated, but implementation IDs are not.
-6. The current implementation uses the globally unique ID convention in section 9; the pre-existing Cafeteria ID was preserved.
-7. Review speaker anchors and classifications where source formatting is inconsistent.
+2. **Recording Option 2:** the DOCX does not specify a destination. The current implementation routes Option 2 to `ACT01_SCENE03_THE_TRAIN` and skips Breakfast; this is an implementation decision, not a source-confirmed destination. Option 1 enters Breakfast, then the current implementation proceeds to Train.
+3. **Unresolved convergence destinations:** the source marks routes as converged at p.445, p.692, and p.1484 but does not name outgoing scene destinations. Preserve those destinations as unresolved; do not infer them from document order.
+4. **Unresolved transition at p.1618:** `TRANSITION TO SCENE 3` conflicts with the next printed scene heading. Its target remains unresolved pending source review.
+5. Review remaining speaker associations and classifications where source formatting is inconsistent.
 
 ## 10. Recovered Act 1 scenes - implementation addendum
 

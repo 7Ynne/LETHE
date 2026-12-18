@@ -1,8 +1,10 @@
-# Lethe ? Structured Script Review Draft
+# Lethe — Structured Script Review Draft
 
 > Source: `Lethe_Formatted_Final.docx`. This review retains every nonempty DOCX paragraph verbatim and in source order. Recovery addendum: `Documents/Lethe_Act1_Recovered_Scenes_04-06.md` supplies three Act 1 scene bodies; it does not alter the DOCX record below. Editorial labels are metadata. Speaker or content-role ambiguity is flagged rather than resolved by rewriting.
 
 ## Structural audit
+
+> **Superseded historical audit snapshot:** The findings in this section record the initial audit and do not describe current implementation or asset status. For current scene structure and IDs, see `Lethe_Narrative_Implementation_Plan.md`; for current background assignments and asset availability, see `Lethe_Asset_Mapping_Draft.md`.
 
 - One narrative document was present: `Documents/Lethe_Formatted_Final.docx`. It contains four Acts and 17 scene headings, not four separate documents.
 - Scene numbering restarts across Acts and repeats within Act 1; globally unique implementation IDs are TBD.
@@ -28,12 +30,16 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 **Transitions:** supplement L376 `[TRANSITION TO SCENE 05]` and L578 `[TRANSITION TO SCENE 06]` target Classroom and Last Entry. Supplement L840 `[END OF CHAPTER 1]` is followed by the existing Act 2 opening as requested.
 
 **Background assignments:** `Cafeteria_.jpg`, `Classroom_.jpg`, and `Bedroom_.jpg` are used from `Assets/Backgrounds/` based on recovered background labels and the existing preview inventory.
+
+## Scope of the original DOCX audit below
+
+The structured scene records below document only the original DOCX and its paragraph content. Their `Scene ID: TBD` fields mean the DOCX itself does not supply globally unique implementation IDs; they do not indicate that current implementation IDs are unknown. Likewise, `Background asset reference: TBD` means the DOCX does not specify a filename, not that the current asset mapping has no assignment. Consult the Implementation Plan for implemented scene IDs and transitions, and the Asset Mapping for current background assignments and their certainty.
 ## Formatting key
 
-- **Dialogue ? [speaker]**: source paragraph follows a source speaker label; text remains verbatim.
+- **Dialogue — [speaker]**: source paragraph follows a source speaker label; text remains verbatim.
 - **Narration / monologue**: only when explicitly labeled as such in the source.
 - **Stage direction / visual direction**: explicit source direction or cue.
-- **Source passage ? review**: category or speaker is not explicit enough to assign safely.
+- **Source passage — review**: category or speaker is not explicit enough to assign safely.
 - **Expression cue**: explicit expression/action wording in source directions; cue is referenced without changing its source wording.
 - **Choice / branch**: choice text and route markers remain in order; destinations are recorded only when explicitly stated.
 
@@ -61,35 +67,35 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction (verbatim):** The screen fades in from black. The perspective is that of a recording camera. Adrian adjusts the camera before sitting in front of it.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Hello everybody my name is . This is day 4 of recording my daily life for our school project. And of course, here’s my daimon … . "
+- **Dialogue — ADRIAN (verbatim):** "Hello everybody my name is . This is day 4 of recording my daily life for our school project. And of course, here’s my daimon … . "
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Good morning. Your recording has been initiated. What are we thinking about today?"
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Good morning. Your recording has been initiated. What are we thinking about today?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "No, I think I'm fine."
+- **Dialogue — ADRIAN (verbatim):** "No, I think I'm fine."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Of course. Although, historically, your ability to organize your thoughts has been inconsistent."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Of course. Although, historically, your ability to organize your thoughts has been inconsistent."
 - **Choice / branch marker (verbatim):** [PLAYER CHOICE]
 - **Choice / branch content (verbatim):** Adrian looks directly into the camera.
 - **Choice / branch content (verbatim):** What should he say?
 - **Choice / branch marker (verbatim):** [Choice 1]
 - **Choice / branch content (verbatim):** "I’m hungry. I think I should eat."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "A healthy diet for Tuesday consists of a balanced meal with sufficient carbohydrates, protein, and essential nutrients. Based on your nutritional requirements, I recommend—"
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "A healthy diet for Tuesday consists of a balanced meal with sufficient carbohydrates, protein, and essential nutrients. Based on your nutritional requirements, I recommend—"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "That sounds good. Thank you."
+- **Dialogue — ADRIAN (verbatim):** "That sounds good. Thank you."
 - **Choice / branch marker (verbatim):** [Choice 2]
 - **Choice / branch content (verbatim):** "It's time to prepare for school."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Just a reminder, you have an assignment to submit for APMath and Physics today. I have set additional exercises for you to use in preparation for your upcoming exam too."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Just a reminder, you have an assignment to submit for APMath and Physics today. I have set additional exercises for you to use in preparation for your upcoming exam too."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I should be ready. You've already set my schedule and all."
+- **Dialogue — ADRIAN (verbatim):** "I should be ready. You've already set my schedule and all."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Indeed. Your schedule has been carefully arranged to accommodate your academic obligations and personal needs. Following it should ensure a productive day."
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Would you like me to review your morning routine? I noticed that your preparation time has been slightly shorter than usual."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Indeed. Your schedule has been carefully arranged to accommodate your academic obligations and personal needs. Following it should ensure a productive day."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Would you like me to review your morning routine? I noticed that your preparation time has been slightly shorter than usual."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Of course. I would appreciate that."
+- **Dialogue — ADRIAN (verbatim):** "Of course. I would appreciate that."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Certainly. There is no need to concern yourself with such details. Your well-being and performance remain my priority. I am here to ensure that everything proceeds accordingly."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Certainly. There is no need to concern yourself with such details. Your well-being and performance remain my priority. I am here to ensure that everything proceeds accordingly."
 
 ### SCENE 01.B — BREAKFAST
 
@@ -104,7 +110,7 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 
 **Source content in original order:**
 - **Source metadata (verbatim):** ACT 1 · INTRODUCTION
-- **Source passage ? speaker/category needs human review (verbatim):** THIS SCENE ONLY OCCURS IF YOU CHOOSE OPTION 1
+- **Source passage — speaker/category needs human review (verbatim):** THIS SCENE ONLY OCCURS IF YOU CHOOSE OPTION 1
 - **Location label:** Adrian's Dining room
 - **Source metadata (verbatim):** Time: Early in the morning
 - **Source metadata (verbatim):** Characters: Adrian, Mother, Father, Adrian's Guide, Mother's Guide, Father's Guide
@@ -113,21 +119,21 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** The screen fades in from black. The perspective is that of a recording camera, towards parents.
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** “Good morning ma, what’s for breakfast?” (Ma, anong ulam?)
+- **Dialogue — ADRIAN (verbatim):** “Good morning ma, what’s for breakfast?” (Ma, anong ulam?)
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** “As for Tuesday's menu, Breakfast is ready! We're having garlic rice, scrambled eggs, and steamed fish today. Your father and I are having the same thing." 
+- **Dialogue — MOTHER (verbatim):** “As for Tuesday's menu, Breakfast is ready! We're having garlic rice, scrambled eggs, and steamed fish today. Your father and I are having the same thing." 
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** “Thanks ma, a perfect meal to start the 2nd day of the week.”
+- **Dialogue — ADRIAN (verbatim):** “Thanks ma, a perfect meal to start the 2nd day of the week.”
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Yes, dear. Just as Big Brother intended. At least I don't have to think too hard about what to prepare every morning."
+- **Dialogue — MOTHER (verbatim):** "Yes, dear. Just as Big Brother intended. At least I don't have to think too hard about what to prepare every morning."
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "That's true. I quite like today's menu."
+- **Dialogue — FATHER (verbatim):** "That's true. I quite like today's menu."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "I'm glad you do! Now, finish your breakfast. You two wouldn’t want to be late for your respective institutions."
+- **Dialogue — MOTHER (verbatim):** "I'm glad you do! Now, finish your breakfast. You two wouldn’t want to be late for your respective institutions."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** The perspective is set solely on Adrian as he converses with his parents
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Don't worry, Ma. I still have a few minutes before I need to leave."
+- **Dialogue — ADRIAN (verbatim):** "Don't worry, Ma. I still have a few minutes before I need to leave."
 
 ### SCENE 02 — THE TRAIN
 
@@ -150,60 +156,60 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** The screen fades in from black. The perspective is that of a recording camera towards 2 strangers.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
-- **Source passage ? speaker/category needs human review (verbatim):** RANDO 1:
-- **Source passage ? speaker/category needs human review (verbatim):** To answer the question, I think the decision to replace the basketball court with a parking facility is a reasonable one. While recreational spaces have their benefits, we must also acknowledge the growing demand for accessible parking in the area.
-- **Source passage ? speaker/category needs human review (verbatim):** RANDO 2:
+- **Source passage — speaker/category needs human review (verbatim):** RANDO 1:
+- **Source passage — speaker/category needs human review (verbatim):** To answer the question, I think the decision to replace the basketball court with a parking facility is a reasonable one. While recreational spaces have their benefits, we must also acknowledge the growing demand for accessible parking in the area.
+- **Source passage — speaker/category needs human review (verbatim):** RANDO 2:
 - **Stage direction / production cue (verbatim):** [MIC RECORDING]
 - **Stage direction / production cue (verbatim):** [PROCESSING…]
-- **Source passage ? speaker/category needs human review (verbatim):** I understand your perspective. However, I believe it is equally important to consider the residents who regularly use the facility. Not every public space needs to serve an immediate economic or infrastructural purpose.
-- **Source passage ? speaker/category needs human review (verbatim):** RANDO 1:
+- **Source passage — speaker/category needs human review (verbatim):** I understand your perspective. However, I believe it is equally important to consider the residents who regularly use the facility. Not every public space needs to serve an immediate economic or infrastructural purpose.
+- **Source passage — speaker/category needs human review (verbatim):** RANDO 1:
 - **Stage direction / production cue (verbatim):** [MIC RECORDING]
 - **Stage direction / production cue (verbatim):** [PROCESSING…]
-- **Source passage ? speaker/category needs human review (verbatim):** That is a valid observation. Nevertheless, we must distinguish between individual preferences and the collective needs of the community. The development is intended to benefit a greater number of residents.
-- **Source passage ? speaker/category needs human review (verbatim):** RANDO 2:
-- **Source passage ? speaker/category needs human review (verbatim):** I agree with that assessment. Although, it would have been more considerate to establish an alternative recreational space before proceeding with the removal.
-- **Source passage ? speaker/category needs human review (verbatim):** RANDO 1:
-- **Source passage ? speaker/category needs human review (verbatim):** Certainly. Community welfare should remain a priority. However, we should avoid interpreting every necessary development as a disregard for public interests. Progress often requires adjustments.
-- **Source passage ? speaker/category needs human review (verbatim):** RANDO 2:
-- **Source passage ? speaker/category needs human review (verbatim):** Well said. I suppose the concern is not necessarily the development itself, but the manner in which these changes are implemented. A more informed community is generally better equipped to understand such decisions.
-- **Source passage ? speaker/category needs human review (verbatim):** RANDO 1:
-- **Source passage ? speaker/category needs human review (verbatim):** Precisely. This is why it is important to rely on verified information rather than emotional responses. An objective assessment allows us to recognize the broader benefits of the initiative.
-- **Source passage ? speaker/category needs human review (verbatim):** RANDO 2:
-- **Source passage ? speaker/category needs human review (verbatim):** I appreciate this discussion. It is encouraging to see individuals approach public concerns with reason and mutual understanding.
-- **Source passage ? speaker/category needs human review (verbatim):** RANDO 1:
-- **Source passage ? speaker/category needs human review (verbatim):** “Likewise. I hope more residents develop this level of awareness. Have a productive day!”
+- **Source passage — speaker/category needs human review (verbatim):** That is a valid observation. Nevertheless, we must distinguish between individual preferences and the collective needs of the community. The development is intended to benefit a greater number of residents.
+- **Source passage — speaker/category needs human review (verbatim):** RANDO 2:
+- **Source passage — speaker/category needs human review (verbatim):** I agree with that assessment. Although, it would have been more considerate to establish an alternative recreational space before proceeding with the removal.
+- **Source passage — speaker/category needs human review (verbatim):** RANDO 1:
+- **Source passage — speaker/category needs human review (verbatim):** Certainly. Community welfare should remain a priority. However, we should avoid interpreting every necessary development as a disregard for public interests. Progress often requires adjustments.
+- **Source passage — speaker/category needs human review (verbatim):** RANDO 2:
+- **Source passage — speaker/category needs human review (verbatim):** Well said. I suppose the concern is not necessarily the development itself, but the manner in which these changes are implemented. A more informed community is generally better equipped to understand such decisions.
+- **Source passage — speaker/category needs human review (verbatim):** RANDO 1:
+- **Source passage — speaker/category needs human review (verbatim):** Precisely. This is why it is important to rely on verified information rather than emotional responses. An objective assessment allows us to recognize the broader benefits of the initiative.
+- **Source passage — speaker/category needs human review (verbatim):** RANDO 2:
+- **Source passage — speaker/category needs human review (verbatim):** I appreciate this discussion. It is encouraging to see individuals approach public concerns with reason and mutual understanding.
+- **Source passage — speaker/category needs human review (verbatim):** RANDO 1:
+- **Source passage — speaker/category needs human review (verbatim):** “Likewise. I hope more residents develop this level of awareness. Have a productive day!”
 - **Speaker label (source, verbatim):** ADRIAN
 - **Stage direction / production cue (verbatim):** [“SAD THAT THE NEIGHBORHOOD BASKETBALL COURT IS CLOSING DOWN”, he says to himself]
 - **Speaker label (source, verbatim):** Nico
-- **Dialogue ? Nico (verbatim):** “Hello there!”
+- **Dialogue — Nico (verbatim):** “Hello there!”
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** The screen fades in from black. The perspective is that of a recording camera towards 2 strangers.
 - **Speaker label (source, verbatim):** Nico
-- **Dialogue ? Nico (verbatim):** “how are you doing?”
+- **Dialogue — Nico (verbatim):** “how are you doing?”
 - **Speaker label (source, verbatim):** ADRIAN
 - **Stage direction / production cue (verbatim):** [MIC RECORDING]
 - **Stage direction / production cue (verbatim):** [PROCESSING...]
 - **Stage direction / production cue (verbatim):** [ADRIAN'S GUIDE: "A friendly greeting would be appropriate. Maintain a positive tone and reciprocate the inquiry. Here’s a suggested response: …"]
-- **Dialogue ? ADRIAN (verbatim):** "Hey! I'm doing quite well, thank you. How about yourself?"
+- **Dialogue — ADRIAN (verbatim):** "Hey! I'm doing quite well, thank you. How about yourself?"
 - **Speaker label (source, verbatim):** NICO
 - **Stage direction / production cue (verbatim):** [MIC RECORDING]
 - **Stage direction / production cue (verbatim):** [PROCESSING...]
-- **Dialogue ? NICO (verbatim):** "I'm doing great, actually! Just heading to school. The train seems a little more crowded than usual today, doesn't it?"
+- **Dialogue — NICO (verbatim):** "I'm doing great, actually! Just heading to school. The train seems a little more crowded than usual today, doesn't it?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Indeed. I suppose more people are commuting around this time."
+- **Dialogue — ADRIAN (verbatim):** "Indeed. I suppose more people are commuting around this time."
 - **Speaker label (source, verbatim):** NICO
-- **Dialogue ? NICO (verbatim):** "That's true. At least the train arrived on schedule. Have you finished your assignments for today?"
+- **Dialogue — NICO (verbatim):** "That's true. At least the train arrived on schedule. Have you finished your assignments for today?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Yes, I managed to complete them last night. I wouldn't want to fall behind on my coursework."
+- **Dialogue — ADRIAN (verbatim):** "Yes, I managed to complete them last night. I wouldn't want to fall behind on my coursework."
 - **Speaker label (source, verbatim):** NICO
-- **Dialogue ? NICO (verbatim):** "That's very responsible of you! I should probably start doing the same. I've been putting off a few tasks lately."
+- **Dialogue — NICO (verbatim):** "That's very responsible of you! I should probably start doing the same. I've been putting off a few tasks lately."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I'm sure you'll manage. There's still time to catch up."
+- **Dialogue — ADRIAN (verbatim):** "I'm sure you'll manage. There's still time to catch up."
 - **Stage direction / production cue (verbatim):** [TRAIN STOPS]
 - **Speaker label (source, verbatim):** NICO
-- **Dialogue ? NICO (verbatim):** “Well, I will be off now. I will see you after classes so that we can help fill out your project.”
+- **Dialogue — NICO (verbatim):** “Well, I will be off now. I will see you after classes so that we can help fill out your project.”
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** “See you soon.”
+- **Dialogue — ADRIAN (verbatim):** “See you soon.”
 
 ### SCENE 03 — SCHOOL LOBBY
 
@@ -225,26 +231,26 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Audio label:** School ambience, car noises (asset: TBD)
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** Adrian
-- **Dialogue ? Adrian (verbatim):** “Hello Raph, how’s your project going? A virtual novel was it?”
+- **Dialogue — Adrian (verbatim):** “Hello Raph, how’s your project going? A virtual novel was it?”
 - **Speaker label (source, verbatim):** Raph
-- **Dialogue ? Raph (verbatim):** “Oh hello little bro, yes, you are correct. At the moment I’m still working on the script for my story. How’s yours doing?”
+- **Dialogue — Raph (verbatim):** “Oh hello little bro, yes, you are correct. At the moment I’m still working on the script for my story. How’s yours doing?”
 - **Speaker label (source, verbatim):** Adrian
-- **Dialogue ? Adrian (verbatim):** “Quite well, actually. I am managing, as you can see.”
+- **Dialogue — Adrian (verbatim):** “Quite well, actually. I am managing, as you can see.”
 - **Speaker label (source, verbatim):** Raph
-- **Dialogue ? Raph (verbatim):** “Yes, I do see indeed. Consistency certainly makes for projects to be managed easier.”
+- **Dialogue — Raph (verbatim):** “Yes, I do see indeed. Consistency certainly makes for projects to be managed easier.”
 - **Speaker label (source, verbatim):** Adrian
-- **Dialogue ? Adrian (verbatim):** “Have you seen Xyra? I look forward to seeing her today. Matter of fact, everyday. She isn’t where I’d usually meet her at this time though.”
+- **Dialogue — Adrian (verbatim):** “Have you seen Xyra? I look forward to seeing her today. Matter of fact, everyday. She isn’t where I’d usually meet her at this time though.”
 - **Speaker label (source, verbatim):** Raph
-- **Dialogue ? Raph (verbatim):** “I’m not sure. However, I do remember from a recording that she’s busy at this time, little bro.” (she’s busy rn lil bro)
+- **Dialogue — Raph (verbatim):** “I’m not sure. However, I do remember from a recording that she’s busy at this time, little bro.” (she’s busy rn lil bro)
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Oh, I see. I hope everything is going well for her."
+- **Dialogue — ADRIAN (verbatim):** "Oh, I see. I hope everything is going well for her."
 - **Speaker label (source, verbatim):** RAPH
-- **Dialogue ? RAPH (verbatim):** "I'm certain it is. There's probably no reason to be concerned."
+- **Dialogue — RAPH (verbatim):** "I'm certain it is. There's probably no reason to be concerned."
 - **Stage direction / production cue (verbatim):** [SCHOOL BELL RINGS]
 - **Speaker label (source, verbatim):** RAPH
-- **Dialogue ? RAPH (verbatim):** "Well, we should probably head inside. We wouldn't want to be late for class. Big Brother would find it undesirable."
+- **Dialogue — RAPH (verbatim):** "Well, we should probably head inside. We wouldn't want to be late for class. Big Brother would find it undesirable."
 - **Speaker label (source, verbatim):** Adrian
-- **Dialogue ? Adrian (verbatim):** “Amen.”
+- **Dialogue — Adrian (verbatim):** “Amen.”
 
 ### SCENE 04 — CAFETERIA
 
@@ -281,52 +287,52 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Source metadata (verbatim):** ACT 2 · DAY 07
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Good morning! I didn't expect to see you here this early."
+- **Dialogue — ADRIAN (verbatim):** "Good morning! I didn't expect to see you here this early."
 - **Speaker label (source, verbatim):** NICO
-- **Dialogue ? NICO (verbatim):** "Oh, good morning! I could say the same about you. You're usually cutting it a little closer to the scheduled departure time, aren't you?"
+- **Dialogue — NICO (verbatim):** "Oh, good morning! I could say the same about you. You're usually cutting it a little closer to the scheduled departure time, aren't you?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Well, I've been making an effort to improve my morning routine."
+- **Dialogue — ADRIAN (verbatim):** "Well, I've been making an effort to improve my morning routine."
 - **Speaker label (source, verbatim):** NICO
-- **Dialogue ? NICO (verbatim):** "Ah, I see. Adrian's Guide must be rather pleased."
+- **Dialogue — NICO (verbatim):** "Ah, I see. Adrian's Guide must be rather pleased."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Indeed. It recommended adjusting my departure time to avoid unnecessary delays."
+- **Dialogue — ADRIAN (verbatim):** "Indeed. It recommended adjusting my departure time to avoid unnecessary delays."
 - **Speaker label (source, verbatim):** NICO
-- **Dialogue ? NICO (verbatim):** "Mine suggested the same thing! I suppose there's little room for error when everything is already accounted for."
+- **Dialogue — NICO (verbatim):** "Mine suggested the same thing! I suppose there's little room for error when everything is already accounted for."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "That's certainly one way to put it."
+- **Dialogue — ADRIAN (verbatim):** "That's certainly one way to put it."
 - **Speaker label (source, verbatim):** NICO
-- **Dialogue ? NICO (verbatim):** "Anyway, how have you been? Have you finished your school project?"
+- **Dialogue — NICO (verbatim):** "Anyway, how have you been? Have you finished your school project?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "More or less. I still have a few things to revise, but I should be able to finish everything on schedule."
+- **Dialogue — ADRIAN (verbatim):** "More or less. I still have a few things to revise, but I should be able to finish everything on schedule."
 - **Speaker label (source, verbatim):** NICO
-- **Dialogue ? NICO (verbatim):** "That's good to hear. I've been having a little difficulty with mine, actually. I keep finding myself revising things that are already perfectly acceptable."
+- **Dialogue — NICO (verbatim):** "That's good to hear. I've been having a little difficulty with mine, actually. I keep finding myself revising things that are already perfectly acceptable."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Perhaps you're being a little too particular."
+- **Dialogue — ADRIAN (verbatim):** "Perhaps you're being a little too particular."
 - **Speaker label (source, verbatim):** NICO
-- **Dialogue ? NICO (verbatim):** "Perhaps! Although, I suppose there's nothing wrong with striving for improvement."
+- **Dialogue — NICO (verbatim):** "Perhaps! Although, I suppose there's nothing wrong with striving for improvement."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Of course. Provided it doesn't interfere with your other responsibilities."
+- **Dialogue — ADRIAN (verbatim):** "Of course. Provided it doesn't interfere with your other responsibilities."
 - **Speaker label (source, verbatim):** NICO
-- **Dialogue ? NICO (verbatim):** "Precisely."
+- **Dialogue — NICO (verbatim):** "Precisely."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian briefly looks across the courtyard.
   - **Expression/action cue supported by this direction:** source wording above
 - **Stage direction (verbatim):** He notices Xyra standing near one of the benches.
 - **Stage direction (verbatim):** He turns back toward Nico.
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Oh, excuse me. I just noticed someone."
+- **Dialogue — ADRIAN (verbatim):** "Oh, excuse me. I just noticed someone."
 - **Speaker label (source, verbatim):** NICO
-- **Dialogue ? NICO (verbatim):** "Ah, I see. Is that Xyra?"
+- **Dialogue — NICO (verbatim):** "Ah, I see. Is that Xyra?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Yes. I was actually hoping to see her today."
+- **Dialogue — ADRIAN (verbatim):** "Yes. I was actually hoping to see her today."
 - **Speaker label (source, verbatim):** NICO
-- **Dialogue ? NICO (verbatim):** "Well, I wouldn't want to keep you. We can always continue our conversation another time."
+- **Dialogue — NICO (verbatim):** "Well, I wouldn't want to keep you. We can always continue our conversation another time."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Certainly. I'll see you after classes?"
+- **Dialogue — ADRIAN (verbatim):** "Certainly. I'll see you after classes?"
 - **Speaker label (source, verbatim):** NICO
-- **Dialogue ? NICO (verbatim):** "Of course! Have a productive day!"
+- **Dialogue — NICO (verbatim):** "Of course! Have a productive day!"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "You too!"
+- **Dialogue — ADRIAN (verbatim):** "You too!"
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Nico walks toward the courtyard entrance.
 - **Stage direction (verbatim):** Adrian approaches Xyra.
@@ -335,276 +341,276 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction (verbatim):** The children eventually exchange the ball and resume playing.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "There you are."
+- **Dialogue — XYRA (verbatim):** "There you are."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Sorry. He wouldn't stop talking."
+- **Dialogue — ADRIAN (verbatim):** "Sorry. He wouldn't stop talking."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "That's a rather unkind thing to say about your friend."
+- **Dialogue — XYRA (verbatim):** "That's a rather unkind thing to say about your friend."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "You should have heard him. I nearly had to schedule another appointment just to finish our conversation."
+- **Dialogue — ADRIAN (verbatim):** "You should have heard him. I nearly had to schedule another appointment just to finish our conversation."
 - **Speaker label (source, verbatim):** XYRA
 - **Stage direction / production cue (verbatim):** [Laughs.]
-- **Dialogue ? XYRA (verbatim):** "You're terrible."
+- **Dialogue — XYRA (verbatim):** "You're terrible."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Well, say good morning to the camera too."
+- **Dialogue — ADRIAN (verbatim):** "Well, say good morning to the camera too."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Good morning."
+- **Dialogue — XYRA (verbatim):** "Good morning."
 - **Stage direction / production cue (verbatim):** [She reaches for his hand.]
-- **Dialogue ? XYRA (verbatim):** "How are you?"
+- **Dialogue — XYRA (verbatim):** "How are you?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Better now."
+- **Dialogue — ADRIAN (verbatim):** "Better now."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Oh, really?"
+- **Dialogue — XYRA (verbatim):** "Oh, really?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Of course. I've been deprived of your company for almost an entire day."
+- **Dialogue — ADRIAN (verbatim):** "Of course. I've been deprived of your company for almost an entire day."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "An entire day? How ever did you manage?"
+- **Dialogue — XYRA (verbatim):** "An entire day? How ever did you manage?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "With considerable difficulty, actually."
+- **Dialogue — ADRIAN (verbatim):** "With considerable difficulty, actually."
 - **Speaker label (source, verbatim):** XYRA
 - **Stage direction / production cue (verbatim):** [Laughs again.]
-- **Dialogue ? XYRA (verbatim):** "You're such a nuisance."
+- **Dialogue — XYRA (verbatim):** "You're such a nuisance."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "And yet, here you are."
+- **Dialogue — ADRIAN (verbatim):** "And yet, here you are."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Unfortunately."
+- **Dialogue — XYRA (verbatim):** "Unfortunately."
 - **Stage direction / production cue (verbatim):** [They exchange smiles.]
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** The two remain seated beside each other. Xyra rests her head against his shoulder.
 - **Stage direction (verbatim):** A brief moment passes before she speaks.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Did you remember what I told you yesterday?"
+- **Dialogue — XYRA (verbatim):** "Did you remember what I told you yesterday?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "About wanting to talk?"
+- **Dialogue — ADRIAN (verbatim):** "About wanting to talk?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Mhm."
+- **Dialogue — XYRA (verbatim):** "Mhm."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Of course. I've been wondering about it, actually. Is everything okay?"
+- **Dialogue — ADRIAN (verbatim):** "Of course. I've been wondering about it, actually. Is everything okay?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Well, it's about my little brother."
+- **Dialogue — XYRA (verbatim):** "Well, it's about my little brother."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Oh! How is he?"
+- **Dialogue — ADRIAN (verbatim):** "Oh! How is he?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "That's actually what I wanted to tell you."
+- **Dialogue — XYRA (verbatim):** "That's actually what I wanted to tell you."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "What's happened?"
+- **Dialogue — ADRIAN (verbatim):** "What's happened?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Mother had the assessment yesterday. They finally confirmed the results."
+- **Dialogue — XYRA (verbatim):** "Mother had the assessment yesterday. They finally confirmed the results."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "The prenatal assessment?"
+- **Dialogue — ADRIAN (verbatim):** "The prenatal assessment?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Yes. They found an additional chromosome."
+- **Dialogue — XYRA (verbatim):** "Yes. They found an additional chromosome."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "What?"
+- **Dialogue — ADRIAN (verbatim):** "What?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Apparently, there was a genetic irregularity. They determined that his development would be considerably affected."
+- **Dialogue — XYRA (verbatim):** "Apparently, there was a genetic irregularity. They determined that his development would be considerably affected."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Wait. Does that mean he's sick?"
+- **Dialogue — ADRIAN (verbatim):** "Wait. Does that mean he's sick?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Not exactly. The specialists explained that there could be several complications."
-- **Dialogue ? XYRA (verbatim):** "They also discussed the possibility of significant developmental difficulties and the medical support he might require throughout his life."
+- **Dialogue — XYRA (verbatim):** "Not exactly. The specialists explained that there could be several complications."
+- **Dialogue — XYRA (verbatim):** "They also discussed the possibility of significant developmental difficulties and the medical support he might require throughout his life."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Oh..."
+- **Dialogue — ADRIAN (verbatim):** "Oh..."
 - **Stage direction / production cue (verbatim):** [He looks at her, waiting for her to continue.]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Is there anything they can do?"
+- **Dialogue — ADRIAN (verbatim):** "Is there anything they can do?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Well, they gave Mother their recommendation."
+- **Dialogue — XYRA (verbatim):** "Well, they gave Mother their recommendation."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "What was it?"
+- **Dialogue — ADRIAN (verbatim):** "What was it?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "The preventive prenatal intervention."
+- **Dialogue — XYRA (verbatim):** "The preventive prenatal intervention."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "And what is that?"
+- **Dialogue — ADRIAN (verbatim):** "And what is that?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "They recommended proceeding with the intervention rather than continuing the pregnancy. It was determined to be the most appropriate course of action."
+- **Dialogue — XYRA (verbatim):** "They recommended proceeding with the intervention rather than continuing the pregnancy. It was determined to be the most appropriate course of action."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian's expression changes.
 - **Stage direction (verbatim):** He looks at her, seemingly unsure whether he understood correctly.
   - **Expression/action cue supported by this direction:** source wording above
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "What?"
+- **Dialogue — ADRIAN (verbatim):** "What?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "The pregnancy was concluded yesterday. The procedure was completed successfully."
+- **Dialogue — XYRA (verbatim):** "The pregnancy was concluded yesterday. The procedure was completed successfully."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Silence.
 - **Stage direction (verbatim):** Adrian slowly releases her hand.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Yesterday?"
+- **Dialogue — ADRIAN (verbatim):** "Yesterday?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Yes."
+- **Dialogue — XYRA (verbatim):** "Yes."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Just like that?"
+- **Dialogue — ADRIAN (verbatim):** "Just like that?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "It wasn't an arbitrary decision. Mother and Father had been informed of the possibility beforehand. The assessment was simply the final confirmation."
+- **Dialogue — XYRA (verbatim):** "It wasn't an arbitrary decision. Mother and Father had been informed of the possibility beforehand. The assessment was simply the final confirmation."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "But... he was your brother."
+- **Dialogue — ADRIAN (verbatim):** "But... he was your brother."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "I know."
+- **Dialogue — XYRA (verbatim):** "I know."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "And he's just... gone?"
+- **Dialogue — ADRIAN (verbatim):** "And he's just... gone?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "The procedure was completed successfully. Mother is recovering now. My parents have both expressed relief that the matter was resolved before further complications could arise."
+- **Dialogue — XYRA (verbatim):** "The procedure was completed successfully. Mother is recovering now. My parents have both expressed relief that the matter was resolved before further complications could arise."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I'm sorry. I just—"
+- **Dialogue — ADRIAN (verbatim):** "I'm sorry. I just—"
 - **Stage direction / production cue (verbatim):** [He pauses.]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I didn't expect that."
+- **Dialogue — ADRIAN (verbatim):** "I didn't expect that."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "That's understandable. These matters can be difficult to comprehend without knowing the circumstances."
+- **Dialogue — XYRA (verbatim):** "That's understandable. These matters can be difficult to comprehend without knowing the circumstances."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Did your mother want to go through with it?"
+- **Dialogue — ADRIAN (verbatim):** "Did your mother want to go through with it?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Both my parents agreed with the specialists' recommendation. They understood that the decision was ultimately about preventing foreseeable suffering and ensuring the well-being of everyone involved."
+- **Dialogue — XYRA (verbatim):** "Both my parents agreed with the specialists' recommendation. They understood that the decision was ultimately about preventing foreseeable suffering and ensuring the well-being of everyone involved."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "What implications?"
+- **Dialogue — ADRIAN (verbatim):** "What implications?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "They explained that the condition was classified as a genetic imperfection under the current developmental standards. Continuing the pregnancy would introduce considerable uncertainty, both medically and developmentally."
+- **Dialogue — XYRA (verbatim):** "They explained that the condition was classified as a genetic imperfection under the current developmental standards. Continuing the pregnancy would introduce considerable uncertainty, both medically and developmentally."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Imperfection?"
+- **Dialogue — ADRIAN (verbatim):** "Imperfection?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Yes. That's the classification they use."
+- **Dialogue — XYRA (verbatim):** "Yes. That's the classification they use."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "But it's a chromosome. It's not as though he chose to be born that way."
+- **Dialogue — ADRIAN (verbatim):** "But it's a chromosome. It's not as though he chose to be born that way."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Of course not. These conditions aren't anyone's fault. That's precisely why early assessment is important. The purpose of the intervention is to prevent unnecessary suffering, not to assign blame."
+- **Dialogue — XYRA (verbatim):** "Of course not. These conditions aren't anyone's fault. That's precisely why early assessment is important. The purpose of the intervention is to prevent unnecessary suffering, not to assign blame."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "But how do they know he'll suffer?"
+- **Dialogue — ADRIAN (verbatim):** "But how do they know he'll suffer?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "The assessment considers documented outcomes associated with the condition. The specialists are trained to evaluate these circumstances and determine the most appropriate course of action."
+- **Dialogue — XYRA (verbatim):** "The assessment considers documented outcomes associated with the condition. The specialists are trained to evaluate these circumstances and determine the most appropriate course of action."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Yes, but those are possibilities, aren't they? What if he had been alright? What if he had grown up differently?"
+- **Dialogue — ADRIAN (verbatim):** "Yes, but those are possibilities, aren't they? What if he had been alright? What if he had grown up differently?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "There's no guarantee that he would have. The recommendation was based on available medical evidence, not speculation."
+- **Dialogue — XYRA (verbatim):** "There's no guarantee that he would have. The recommendation was based on available medical evidence, not speculation."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "But there's no guarantee that he wouldn't have been happy either."
+- **Dialogue — ADRIAN (verbatim):** "But there's no guarantee that he wouldn't have been happy either."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Xyra looks at him.
   - **Expression/action cue supported by this direction:** source wording above
 - **Stage direction (verbatim):** Her expression remains composed.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "That's true. But we cannot determine the quality of a person's life solely through hypothetical possibilities."
+- **Dialogue — XYRA (verbatim):** "That's true. But we cannot determine the quality of a person's life solely through hypothetical possibilities."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Then how can they determine that his life wouldn't have been worth living?"
+- **Dialogue — ADRIAN (verbatim):** "Then how can they determine that his life wouldn't have been worth living?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "That's not what the assessment determines. It evaluates developmental compatibility and the likelihood of significant complications."
-- **Dialogue ? XYRA (verbatim):** "The decision is made with consideration for the child's welfare and the family's capacity to provide the necessary care."
+- **Dialogue — XYRA (verbatim):** "That's not what the assessment determines. It evaluates developmental compatibility and the likelihood of significant complications."
+- **Dialogue — XYRA (verbatim):** "The decision is made with consideration for the child's welfare and the family's capacity to provide the necessary care."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "But he hadn't even been born."
+- **Dialogue — ADRIAN (verbatim):** "But he hadn't even been born."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Which is precisely why the assessment had to be conducted beforehand."
+- **Dialogue — XYRA (verbatim):** "Which is precisely why the assessment had to be conducted beforehand."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "That's what I mean. He hadn't even been given a chance."
+- **Dialogue — ADRIAN (verbatim):** "That's what I mean. He hadn't even been given a chance."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "And why should we wait for suffering to occur before taking measures to prevent it?"
+- **Dialogue — XYRA (verbatim):** "And why should we wait for suffering to occur before taking measures to prevent it?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I'm not saying we should. I'm just saying..."
+- **Dialogue — ADRIAN (verbatim):** "I'm not saying we should. I'm just saying..."
 - **Stage direction / production cue (verbatim):** [He struggles to find the words.]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I don't know. It just feels wrong."
+- **Dialogue — ADRIAN (verbatim):** "I don't know. It just feels wrong."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Emotional responses are understandable, but they shouldn't be the sole basis for evaluating medical decisions."
+- **Dialogue — XYRA (verbatim):** "Emotional responses are understandable, but they shouldn't be the sole basis for evaluating medical decisions."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I'm not trying to make an evaluation. I'm asking about your brother."
+- **Dialogue — ADRIAN (verbatim):** "I'm not trying to make an evaluation. I'm asking about your brother."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "I understand. But the distinction is important."
+- **Dialogue — XYRA (verbatim):** "I understand. But the distinction is important."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Did you ever think about what he would have been like?"
+- **Dialogue — ADRIAN (verbatim):** "Did you ever think about what he would have been like?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "The specialists already explained the expected developmental outcomes."
+- **Dialogue — XYRA (verbatim):** "The specialists already explained the expected developmental outcomes."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "No, I mean... what he would have been like as a person."
+- **Dialogue — ADRIAN (verbatim):** "No, I mean... what he would have been like as a person."
 - **Choice / branch marker (verbatim):** [INTERACTIVE CHOICE]
 - **Choice / branch content (verbatim):** ADRIAN — SELECT A RESPONSE
 - **Player choice label (verbatim):** OPTION A
 - **Choice / branch content (verbatim):** "Would he have looked like your mother? Would he have had your eyes?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Those details could not have been established through a prenatal assessment. There was no reliable way to determine such things beforehand."
+- **Dialogue — XYRA (verbatim):** "Those details could not have been established through a prenatal assessment. There was no reliable way to determine such things beforehand."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I suppose I was just trying to picture him."
+- **Dialogue — ADRIAN (verbatim):** "I suppose I was just trying to picture him."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "There's little value in speculating about things that cannot be established."
+- **Dialogue — XYRA (verbatim):** "There's little value in speculating about things that cannot be established."
 - **Player choice label (verbatim):** OPTION B
 - **Choice / branch content (verbatim):** "Do you think he would have liked the same things you do?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "There's no way to know that. His developmental outcomes would have been considerably different from what we would ordinarily expect."
+- **Dialogue — XYRA (verbatim):** "There's no way to know that. His developmental outcomes would have been considerably different from what we would ordinarily expect."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Right. I suppose you're correct."
+- **Dialogue — ADRIAN (verbatim):** "Right. I suppose you're correct."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Naturally. We shouldn't establish expectations based on circumstances that were never going to develop."
+- **Dialogue — XYRA (verbatim):** "Naturally. We shouldn't establish expectations based on circumstances that were never going to develop."
 - **Player choice label (verbatim):** OPTION C
 - **Choice / branch content (verbatim):** "Did you ever imagine what it would be like to have him around?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "We understood that there was a possibility of a younger sibling. However, we were advised against making personal preparations before the assessment was complete."
+- **Dialogue — XYRA (verbatim):** "We understood that there was a possibility of a younger sibling. However, we were advised against making personal preparations before the assessment was complete."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Even something as simple as imagining him?"
+- **Dialogue — ADRIAN (verbatim):** "Even something as simple as imagining him?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "I don't see why we would need to entertain possibilities that could only complicate an already difficult situation."
+- **Dialogue — XYRA (verbatim):** "I don't see why we would need to entertain possibilities that could only complicate an already difficult situation."
 - **Choice / branch marker (verbatim):** [ALL ROUTES RECONVERGE]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Did you ever think about giving him a name?"
+- **Dialogue — ADRIAN (verbatim):** "Did you ever think about giving him a name?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "No. We agreed to wait until the assessment was finished before making any further arrangements."
+- **Dialogue — XYRA (verbatim):** "No. We agreed to wait until the assessment was finished before making any further arrangements."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "But you were expecting him, weren't you?"
+- **Dialogue — ADRIAN (verbatim):** "But you were expecting him, weren't you?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "We understood that a pregnancy was taking place. Naturally, we waited for the results before making any further arrangements. It would have been premature to become attached to an outcome that had not yet been medically established."
+- **Dialogue — XYRA (verbatim):** "We understood that a pregnancy was taking place. Naturally, we waited for the results before making any further arrangements. It would have been premature to become attached to an outcome that had not yet been medically established."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "That's not what I'm asking."
+- **Dialogue — ADRIAN (verbatim):** "That's not what I'm asking."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Xyra looks toward the courtyard.
   - **Expression/action cue supported by this direction:** source wording above
 - **Stage direction (verbatim):** A group of children runs past them, laughing.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Do you not feel anything about it?"
+- **Dialogue — ADRIAN (verbatim):** "Do you not feel anything about it?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "I understand that the situation is unfortunate. However, it would be inappropriate to regard a medically recommended procedure as an unnecessary loss when it was undertaken to prevent foreseeable complications."
+- **Dialogue — XYRA (verbatim):** "I understand that the situation is unfortunate. However, it would be inappropriate to regard a medically recommended procedure as an unnecessary loss when it was undertaken to prevent foreseeable complications."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "An unnecessary loss?"
+- **Dialogue — ADRIAN (verbatim):** "An unnecessary loss?"
 - **Stage direction / production cue (verbatim):** [He looks at her.]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "You're talking about him like he was some sort of problem."
+- **Dialogue — ADRIAN (verbatim):** "You're talking about him like he was some sort of problem."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "That's not what I mean. The assessment identified a developmental incompatibility, and the intervention addressed the associated risks. We shouldn't mistake medical necessity for a judgment of personal worth."
+- **Dialogue — XYRA (verbatim):** "That's not what I mean. The assessment identified a developmental incompatibility, and the intervention addressed the associated risks. We shouldn't mistake medical necessity for a judgment of personal worth."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Then what do you mean?"
+- **Dialogue — ADRIAN (verbatim):** "Then what do you mean?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "The procedure was recommended according to established medical standards." "My parents were provided with the necessary information, and the decision was made in accordance with the assessed interests of the family and the child." "There's no reason to interpret it as anything other than a responsible medical decision."
+- **Dialogue — XYRA (verbatim):** "The procedure was recommended according to established medical standards." "My parents were provided with the necessary information, and the decision was made in accordance with the assessed interests of the family and the child." "There's no reason to interpret it as anything other than a responsible medical decision."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "But he was still your brother."
+- **Dialogue — ADRIAN (verbatim):** "But he was still your brother."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "I understand that."
+- **Dialogue — XYRA (verbatim):** "I understand that."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Do you?"
+- **Dialogue — ADRIAN (verbatim):** "Do you?"
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Xyra turns toward him.
 - **Stage direction (verbatim):** Her expression softens slightly, though her conviction remains unchanged.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Look. I know you're trying to understand. But there's really nothing more to discuss." "Mother and Father made the decision with the guidance of people qualified to make these assessments. I think it's best that we respect that."
+- **Dialogue — XYRA (verbatim):** "Look. I know you're trying to understand. But there's really nothing more to discuss." "Mother and Father made the decision with the guidance of people qualified to make these assessments. I think it's best that we respect that."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I'm not saying they did anything wrong."
+- **Dialogue — ADRIAN (verbatim):** "I'm not saying they did anything wrong."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Then what are you saying?"
+- **Dialogue — XYRA (verbatim):** "Then what are you saying?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I don't know."
+- **Dialogue — ADRIAN (verbatim):** "I don't know."
 - **Stage direction / production cue (verbatim):** [He pauses, visibly frustrated with himself.]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "It just sounds so wrong. About how everyone talks about it as though it were something ordinary. As though there was nothing else to consider."
+- **Dialogue — ADRIAN (verbatim):** "It just sounds so wrong. About how everyone talks about it as though it were something ordinary. As though there was nothing else to consider."
 - **Stage direction / production cue (verbatim):** [A private notification.]
-- **Dialogue ? ADRIAN (verbatim):** "Your conversational exchange suggests that reviewing your responses may be appropriate. Would you like a suggestion?"
+- **Dialogue — ADRIAN (verbatim):** "Your conversational exchange suggests that reviewing your responses may be appropriate. Would you like a suggestion?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Because it was handled properly. These procedures exist to prevent suffering and ensure that families aren't placed in unnecessarily difficult circumstances. We have the knowledge and resources to prevent such outcomes. It would be irresponsible not to make use of them."
+- **Dialogue — XYRA (verbatim):** "Because it was handled properly. These procedures exist to prevent suffering and ensure that families aren't placed in unnecessarily difficult circumstances. We have the knowledge and resources to prevent such outcomes. It would be irresponsible not to make use of them."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "But what about him?"
+- **Dialogue — ADRIAN (verbatim):** "But what about him?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "His condition was evaluated. The recommendation was made, and the procedure was completed." "We should be grateful that the assessment was available early enough for my family to avoid greater difficulties."
+- **Dialogue — XYRA (verbatim):** "His condition was evaluated. The recommendation was made, and the procedure was completed." "We should be grateful that the assessment was available early enough for my family to avoid greater difficulties."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "How can you say that so easily?"
+- **Dialogue — ADRIAN (verbatim):** "How can you say that so easily?"
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** A notification briefly appears on Xyra's personal device.
 - **Stage direction (verbatim):** She glances at it.
@@ -612,50 +618,50 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction (verbatim):** She turns the device over and places it back on the bench.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Because I understand what happened. Mother and Father have already come to terms with the decision. They know it was the most responsible course of action, and I agree with them."
+- **Dialogue — XYRA (verbatim):** "Because I understand what happened. Mother and Father have already come to terms with the decision. They know it was the most responsible course of action, and I agree with them."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Have you?"
+- **Dialogue — ADRIAN (verbatim):** "Have you?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Yes. There's no benefit in questioning a decision that was made with the welfare of everyone involved in mind."
+- **Dialogue — XYRA (verbatim):** "Yes. There's no benefit in questioning a decision that was made with the welfare of everyone involved in mind."
 - **Stage direction / production cue (verbatim):** [A brief silence.]
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Besides, Mother is doing better now. I don't want to make things more difficult for her by dwelling on something that can no longer be changed."
+- **Dialogue — XYRA (verbatim):** "Besides, Mother is doing better now. I don't want to make things more difficult for her by dwelling on something that can no longer be changed."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I understand."
+- **Dialogue — ADRIAN (verbatim):** "I understand."
 - **Stage direction / production cue (verbatim):** [He looks down.]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I'm sorry. I didn't mean to upset you."
+- **Dialogue — ADRIAN (verbatim):** "I'm sorry. I didn't mean to upset you."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "I'm not, it's all right."
+- **Dialogue — XYRA (verbatim):** "I'm not, it's all right."
 - **Stage direction / production cue (verbatim):** [She reaches for his hand again.]
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "You seem unwell, though."
+- **Dialogue — XYRA (verbatim):** "You seem unwell, though."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** The two remain seated.
 - **Stage direction (verbatim):** The ambient sounds of the courtyard continue.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Do you think your mother ever imagined what he would have been like?"
+- **Dialogue — ADRIAN (verbatim):** "Do you think your mother ever imagined what he would have been like?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Mother understood the medical implications of the pregnancy." "She didn't see a reason to entertain possibilities that would only make the decision more difficult."
+- **Dialogue — XYRA (verbatim):** "Mother understood the medical implications of the pregnancy." "She didn't see a reason to entertain possibilities that would only make the decision more difficult."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Would you have wanted to meet him?"
+- **Dialogue — ADRIAN (verbatim):** "Would you have wanted to meet him?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "There's no point in assigning expectations to something that was never going to come to fruition." "My parents made the appropriate decision, and I'm grateful that they did."
+- **Dialogue — XYRA (verbatim):** "There's no point in assigning expectations to something that was never going to come to fruition." "My parents made the appropriate decision, and I'm grateful that they did."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian looks at her.
   - **Expression/action cue supported by this direction:** source wording above
 - **Stage direction (verbatim):** He doesn't respond.
 - **Stage direction (verbatim):** A public announcement sounds from the courtyard speakers.
 - **Speaker label (source, verbatim):** PUBLIC ANNOUNCEMENT
-- **Dialogue ? PUBLIC ANNOUNCEMENT (verbatim):** "Good morning, residents. The scheduled community activities will commence shortly. We encourage everyone to proceed with their respective daily obligations. Have a pleasant and productive day."
+- **Dialogue — PUBLIC ANNOUNCEMENT (verbatim):** "Good morning, residents. The scheduled community activities will commence shortly. We encourage everyone to proceed with their respective daily obligations. Have a pleasant and productive day."
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Oh, we should get going. We still have classes."
+- **Dialogue — XYRA (verbatim):** "Oh, we should get going. We still have classes."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Right."
+- **Dialogue — ADRIAN (verbatim):** "Right."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Come on."
+- **Dialogue — XYRA (verbatim):** "Come on."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** She stands and offers him her hand.
 - **Stage direction (verbatim):** He takes it.
@@ -693,125 +699,125 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction (verbatim):** RECORDING — DAY 07
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Well, that's another day."
+- **Dialogue — ADRIAN (verbatim):** "Well, that's another day."
 - **Stage direction / production cue (verbatim):** [He looks outside the window.]
-- **Dialogue ? ADRIAN (verbatim):** "Good afternoon, everybody. Classes have concluded, and I'm currently on my way home."
+- **Dialogue — ADRIAN (verbatim):** "Good afternoon, everybody. Classes have concluded, and I'm currently on my way home."
 - **Stage direction / production cue (verbatim):** [A brief pause.]
-- **Dialogue ? ADRIAN (verbatim):** "Nothing particularly interesting happened during the day."
+- **Dialogue — ADRIAN (verbatim):** "Nothing particularly interesting happened during the day."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Your scheduled activities were completed with satisfactory consistency. However, I noticed a slight deviation in your conversational engagement following your interaction with Xyra."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Your scheduled activities were completed with satisfactory consistency. However, I noticed a slight deviation in your conversational engagement following your interaction with Xyra."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Did you?"
+- **Dialogue — ADRIAN (verbatim):** "Did you?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Yes. You exhibited several instances of prolonged inactivity and reduced verbal engagement. Is there anything you would like to discuss?"
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Yes. You exhibited several instances of prolonged inactivity and reduced verbal engagement. Is there anything you would like to discuss?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Actually, yes."
+- **Dialogue — ADRIAN (verbatim):** "Actually, yes."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Certainly. What seems to be the matter?"
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Certainly. What seems to be the matter?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "It's about what we discussed earlier. The assessment. My friend's little brother."
+- **Dialogue — ADRIAN (verbatim):** "It's about what we discussed earlier. The assessment. My friend's little brother."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Understood. Would you like me to retrieve relevant information regarding prenatal genetic assessments?"
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Understood. Would you like me to retrieve relevant information regarding prenatal genetic assessments?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Not exactly. I think I understand what happened medically. I'm more interested in the decision itself."
+- **Dialogue — ADRIAN (verbatim):** "Not exactly. I think I understand what happened medically. I'm more interested in the decision itself."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Of course. What would you like to know?"
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Of course. What would you like to know?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "What exactly is a preventive prenatal intervention?"
+- **Dialogue — ADRIAN (verbatim):** "What exactly is a preventive prenatal intervention?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "A preventive prenatal intervention is a medically authorized procedure undertaken when prenatal assessments identify developmental conditions associated with significant anticipated complications. Its purpose is to prevent foreseeable suffering and ensure that reproductive decisions remain aligned with established health standards."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "A preventive prenatal intervention is a medically authorized procedure undertaken when prenatal assessments identify developmental conditions associated with significant anticipated complications. Its purpose is to prevent foreseeable suffering and ensure that reproductive decisions remain aligned with established health standards."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "So... it's essentially ending a pregnancy because the child might have complications?"
+- **Dialogue — ADRIAN (verbatim):** "So... it's essentially ending a pregnancy because the child might have complications?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "That is an oversimplification." "The intervention is not based on the mere possibility of complications." "It follows a comprehensive assessment of developmental indicators, projected medical requirements, and established quality-of-life standards."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "That is an oversimplification." "The intervention is not based on the mere possibility of complications." "It follows a comprehensive assessment of developmental indicators, projected medical requirements, and established quality-of-life standards."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Quality of life?"
+- **Dialogue — ADRIAN (verbatim):** "Quality of life?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Yes. These standards help specialists evaluate the likelihood of an individual experiencing considerable developmental difficulties and determine whether preventive measures would be in their best interests."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Yes. These standards help specialists evaluate the likelihood of an individual experiencing considerable developmental difficulties and determine whether preventive measures would be in their best interests."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "But how can you determine someone's quality of life before they've even lived it?"
+- **Dialogue — ADRIAN (verbatim):** "But how can you determine someone's quality of life before they've even lived it?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Medical assessments cannot determine an individual's entire future with absolute certainty." "However, they can establish reliable projections based on documented outcomes and accumulated clinical evidence."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Medical assessments cannot determine an individual's entire future with absolute certainty." "However, they can establish reliable projections based on documented outcomes and accumulated clinical evidence."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "So you're saying that even if there's a possibility that the child could have lived a perfectly good life, the assessment would still recommend the procedure?"
+- **Dialogue — ADRIAN (verbatim):** "So you're saying that even if there's a possibility that the child could have lived a perfectly good life, the assessment would still recommend the procedure?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Individual possibilities must be considered alongside statistical probabilities." "Decisions involving significant medical risks cannot reasonably depend on the most favorable possible outcome alone."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Individual possibilities must be considered alongside statistical probabilities." "Decisions involving significant medical risks cannot reasonably depend on the most favorable possible outcome alone."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "But isn't that the same as deciding that someone's life isn't worth the risk?"
+- **Dialogue — ADRIAN (verbatim):** "But isn't that the same as deciding that someone's life isn't worth the risk?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Not quite. The system does not determine an individual's inherent worth. It evaluates whether a projected developmental outcome meets the established standards necessary to ensure an acceptable quality of life."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Not quite. The system does not determine an individual's inherent worth. It evaluates whether a projected developmental outcome meets the established standards necessary to ensure an acceptable quality of life."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Then why call it an imperfection?"
+- **Dialogue — ADRIAN (verbatim):** "Then why call it an imperfection?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "The classification refers to a measurable deviation from established genetic and developmental standards. It is a medical designation, not a moral judgment."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "The classification refers to a measurable deviation from established genetic and developmental standards. It is a medical designation, not a moral judgment."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "But it's still a person, isn't it?"
+- **Dialogue — ADRIAN (verbatim):** "But it's still a person, isn't it?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "An additional chromosome is a genetic condition. Its presence does not diminish the biological significance of the individual. However, genetic uniformity and developmental compatibility remain important considerations in maintaining population health."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "An additional chromosome is a genetic condition. Its presence does not diminish the biological significance of the individual. However, genetic uniformity and developmental compatibility remain important considerations in maintaining population health."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Population health huh."
+- **Dialogue — ADRIAN (verbatim):** "Population health huh."
 - **Stage direction / production cue (verbatim):** [He repeats the words quietly.]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Why does that have anything to do with an individual child?"
+- **Dialogue — ADRIAN (verbatim):** "Why does that have anything to do with an individual child?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Individual health and collective welfare are not mutually exclusive. The allocation of medical resources, the availability of long-term support, and the prevention of foreseeable complications are all considerations in responsible public health management."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Individual health and collective welfare are not mutually exclusive. The allocation of medical resources, the availability of long-term support, and the prevention of foreseeable complications are all considerations in responsible public health management."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "So it isn't just about whether the child would suffer?"
+- **Dialogue — ADRIAN (verbatim):** "So it isn't just about whether the child would suffer?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "The assessment considers multiple factors. These include the anticipated medical needs of the child, the capacity of the family to provide appropriate care, and the broader availability of necessary resources."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "The assessment considers multiple factors. These include the anticipated medical needs of the child, the capacity of the family to provide appropriate care, and the broader availability of necessary resources."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Resources?"
+- **Dialogue — ADRIAN (verbatim):** "Resources?"
 - **Stage direction / production cue (verbatim):** [He looks away from the camera.]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "So what happens if someone needs more resources than everyone else?"
+- **Dialogue — ADRIAN (verbatim):** "So what happens if someone needs more resources than everyone else?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Additional medical requirements do not automatically constitute a developmental imperfection. Assessments are conducted according to established thresholds and the severity of anticipated complications."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Additional medical requirements do not automatically constitute a developmental imperfection. Assessments are conducted according to established thresholds and the severity of anticipated complications."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Then who decides where those thresholds are?"
+- **Dialogue — ADRIAN (verbatim):** "Then who decides where those thresholds are?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Developmental standards are established through qualified medical institutions, supported by comprehensive research, and reviewed through the appropriate civic procedures."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Developmental standards are established through qualified medical institutions, supported by comprehensive research, and reviewed through the appropriate civic procedures."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "And what if those standards are wrong?"
+- **Dialogue — ADRIAN (verbatim):** "And what if those standards are wrong?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Established standards are continuously evaluated and revised when sufficient evidence warrants adjustment. Their legitimacy is supported by accumulated research, professional review, and demonstrated benefits to collective welfare."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Established standards are continuously evaluated and revised when sufficient evidence warrants adjustment. Their legitimacy is supported by accumulated research, professional review, and demonstrated benefits to collective welfare."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "But that doesn't mean they're always right."
+- **Dialogue — ADRIAN (verbatim):** "But that doesn't mean they're always right."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "No assessment can guarantee absolute certainty. However, the possibility of error does not invalidate the reliability of an established process."
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** Replace Adrian's next response with the following.
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "No assessment can guarantee absolute certainty. However, the possibility of error does not invalidate the reliability of an established process."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** Replace Adrian's next response with the following.
 - **Choice / branch marker (verbatim):** [INTERACTIVE CHOICE]
 - **Choice / branch content (verbatim):** ADRIAN — SELECT A RESPONSE
 - **Player choice label (verbatim):** OPTION A
 - **Choice / branch content (verbatim):** "Who actually reviews these standards?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Developmental standards are periodically evaluated by relevant medical institutions and governing authorities. Their continued validity is determined through accumulated research and documented outcomes."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Developmental standards are periodically evaluated by relevant medical institutions and governing authorities. Their continued validity is determined through accumulated research and documented outcomes."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "And how do we know those reviews are sufficient?"
+- **Dialogue — ADRIAN (verbatim):** "And how do we know those reviews are sufficient?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Review procedures are designed to identify inconsistencies and ensure that established standards remain aligned with the objectives of collective welfare."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Review procedures are designed to identify inconsistencies and ensure that established standards remain aligned with the objectives of collective welfare."
 - **Player choice label (verbatim):** OPTION B
 - **Choice / branch content (verbatim):** "Can a family challenge the results of an assessment?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Families may request additional clarification and further evaluation through the appropriate medical channels. Such procedures ensure that recommendations are supported by sufficient evidence."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Families may request additional clarification and further evaluation through the appropriate medical channels. Such procedures ensure that recommendations are supported by sufficient evidence."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "And what happens if the results don't change?"
+- **Dialogue — ADRIAN (verbatim):** "And what happens if the results don't change?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "The recommendation remains applicable when subsequent evaluations continue to support the original findings."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "The recommendation remains applicable when subsequent evaluations continue to support the original findings."
 - **Player choice label (verbatim):** OPTION C
 - **Choice / branch content (verbatim):** "So people are expected to trust a process they cannot fully question?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Trust is not a substitute for evaluation. However, individuals must also recognize the distinction between questioning an established process and rejecting its conclusions without sufficient evidence."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Trust is not a substitute for evaluation. However, individuals must also recognize the distinction between questioning an established process and rejecting its conclusions without sufficient evidence."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "How would someone know the difference?"
+- **Dialogue — ADRIAN (verbatim):** "How would someone know the difference?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "By examining the evidence, the applicable standards, and the documented outcomes of the assessment."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "By examining the evidence, the applicable standards, and the documented outcomes of the assessment."
 - **Choice / branch marker (verbatim):** [ALL ROUTES RECONVERGE]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Then what happens to the people who fall outside those standards?"
+- **Dialogue — ADRIAN (verbatim):** "Then what happens to the people who fall outside those standards?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Appropriate interventions are recommended according to their assessed circumstances. The objective is to prevent avoidable suffering and maintain the health and stability of the community."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Appropriate interventions are recommended according to their assessed circumstances. The objective is to prevent avoidable suffering and maintain the health and stability of the community."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Right."
+- **Dialogue — ADRIAN (verbatim):** "Right."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian looks outside the window.
   - **Expression/action cue supported by this direction:** source wording above
@@ -820,115 +826,115 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction (verbatim):** The window briefly reflects his face.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Can I ask you something else?"
+- **Dialogue — ADRIAN (verbatim):** "Can I ask you something else?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Certainly. You may ask as many questions as you find necessary."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Certainly. You may ask as many questions as you find necessary."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "If the assessment isn't a judgment of someone's worth, then why does it determine whether they should be allowed to live in the first place?"
+- **Dialogue — ADRIAN (verbatim):** "If the assessment isn't a judgment of someone's worth, then why does it determine whether they should be allowed to live in the first place?"
 - **Stage direction / production cue (verbatim):** [A brief pause.]
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Your question appears to conflate two separate considerations. An individual's inherent worth and their projected developmental outcomes are not equivalent."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Your question appears to conflate two separate considerations. An individual's inherent worth and their projected developmental outcomes are not equivalent."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "But the outcome is the same, isn't it?"
+- **Dialogue — ADRIAN (verbatim):** "But the outcome is the same, isn't it?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Could you clarify?"
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Could you clarify?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Regardless of what you call it, the child doesn't get to be born."
+- **Dialogue — ADRIAN (verbatim):** "Regardless of what you call it, the child doesn't get to be born."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "The intervention was undertaken to prevent a medically unfavorable outcome. Its purpose was not to deny an individual the opportunity to live, but to avoid the foreseeable suffering associated with a condition identified through prenatal assessment."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "The intervention was undertaken to prevent a medically unfavorable outcome. Its purpose was not to deny an individual the opportunity to live, but to avoid the foreseeable suffering associated with a condition identified through prenatal assessment."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "But you just said that you can't know everything about someone's future."
+- **Dialogue — ADRIAN (verbatim):** "But you just said that you can't know everything about someone's future."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "That is correct."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "That is correct."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Then how can you be certain that preventing that future is the right thing to do?"
+- **Dialogue — ADRIAN (verbatim):** "Then how can you be certain that preventing that future is the right thing to do?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Decisions of this nature must be made using the most reliable information available at the time. Waiting for certainty may expose individuals and families to circumstances that could otherwise have been prevented."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Decisions of this nature must be made using the most reliable information available at the time. Waiting for certainty may expose individuals and families to circumstances that could otherwise have been prevented."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "So we decide beforehand."
+- **Dialogue — ADRIAN (verbatim):** "So we decide beforehand."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Precisely. Preventive measures are most effective when implemented before avoidable complications arise."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Precisely. Preventive measures are most effective when implemented before avoidable complications arise."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Even when we don't know what would have happened?"
+- **Dialogue — ADRIAN (verbatim):** "Even when we don't know what would have happened?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Yes. A responsible decision does not require knowledge of every possible outcome." "It requires the appropriate evaluation of foreseeable risks."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Yes. A responsible decision does not require knowledge of every possible outcome." "It requires the appropriate evaluation of foreseeable risks."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian lowers his head.
 - **Stage direction (verbatim):** He rubs his forehead with one hand.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I just keep thinking about what she told me."
+- **Dialogue — ADRIAN (verbatim):** "I just keep thinking about what she told me."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Would you like to discuss your friend's experience?"
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Would you like to discuss your friend's experience?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "She said her parents were relieved. That they were grateful the assessment had been conducted early enough."
+- **Dialogue — ADRIAN (verbatim):** "She said her parents were relieved. That they were grateful the assessment had been conducted early enough."
 - **Stage direction / production cue (verbatim):** [He pauses.]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "She even said there was no reason to dwell on it anymore."
+- **Dialogue — ADRIAN (verbatim):** "She even said there was no reason to dwell on it anymore."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "That is an understandable response. The completion of the intervention allows the family to proceed without the additional uncertainties associated with the identified condition."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "That is an understandable response. The completion of the intervention allows the family to proceed without the additional uncertainties associated with the identified condition."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "But how can someone just move on from something like that?"
+- **Dialogue — ADRIAN (verbatim):** "But how can someone just move on from something like that?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "People process significant experiences differently. In this particular circumstance, your friend's family has received appropriate guidance and has reached a medically supported resolution."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "People process significant experiences differently. In this particular circumstance, your friend's family has received appropriate guidance and has reached a medically supported resolution."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Resolution..."
+- **Dialogue — ADRIAN (verbatim):** "Resolution..."
 - **Stage direction / production cue (verbatim):** [He looks directly at the camera.]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "You keep calling it that."
+- **Dialogue — ADRIAN (verbatim):** "You keep calling it that."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Because that is the appropriate classification of the completed procedure."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Because that is the appropriate classification of the completed procedure."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "But what exactly was resolved?"
+- **Dialogue — ADRIAN (verbatim):** "But what exactly was resolved?"
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** There is a brief silence.
 - **Stage direction (verbatim):** the indicator on Adrian's Guide remains illuminated.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "The identified developmental incompatibility was addressed through the recommended intervention. The associated medical uncertainties were consequently eliminated."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "The identified developmental incompatibility was addressed through the recommended intervention. The associated medical uncertainties were consequently eliminated."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "But the child—"
+- **Dialogue — ADRIAN (verbatim):** "But the child—"
 - **Stage direction / production cue (verbatim):** [He stops himself.]
 - **Stage direction / production cue (verbatim):** [He continues to think.]
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Please continue. I am here to assist you."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Please continue. I am here to assist you."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I just don't understand how something can be considered compassionate when it means that someone never gets to exist."
+- **Dialogue — ADRIAN (verbatim):** "I just don't understand how something can be considered compassionate when it means that someone never gets to exist."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** A faint notification sounds.
 - **Stage direction / production cue (verbatim):** [The voice of Adrian's Guide remains steady, but its phrasing becomes noticeably more formal.]
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Compassion cannot be evaluated solely through the preservation of a potential life. It must also account for the prevention of foreseeable suffering and the responsible management of circumstances that affect collective welfare."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Compassion cannot be evaluated solely through the preservation of a potential life. It must also account for the prevention of foreseeable suffering and the responsible management of circumstances that affect collective welfare."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "But how can you prevent someone from suffering by making sure they never get to live?"
+- **Dialogue — ADRIAN (verbatim):** "But how can you prevent someone from suffering by making sure they never get to live?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "That question assumes that the continuation of a pregnancy is inherently preferable to a medically indicated intervention. Such an assumption does not account for the anticipated consequences established through the assessment."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "That question assumes that the continuation of a pregnancy is inherently preferable to a medically indicated intervention. Such an assumption does not account for the anticipated consequences established through the assessment."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I'm not saying that. I'm just asking—"
+- **Dialogue — ADRIAN (verbatim):** "I'm not saying that. I'm just asking—"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Your recent inquiries have repeatedly returned to the legitimacy of an intervention that was already evaluated, authorized, and completed."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Your recent inquiries have repeatedly returned to the legitimacy of an intervention that was already evaluated, authorized, and completed."
 - **Stage direction / production cue (verbatim):** [A brief pause.]
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "I would like to clarify something before we proceed further."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "I would like to clarify something before we proceed further."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian looks toward his recording device.
   - **Expression/action cue supported by this direction:** source wording above
 - **Stage direction (verbatim):** The ambient noise of the train seems more pronounced.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Are you seeking to understand the established medical standards, or are you questioning the legitimacy of the decision made by your friend's family under those standards?"
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Are you seeking to understand the established medical standards, or are you questioning the legitimacy of the decision made by your friend's family under those standards?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "What? No, I'm just asking questions."
+- **Dialogue — ADRIAN (verbatim):** "What? No, I'm just asking questions."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Of course. However, it is important to distinguish between genuine inquiry and the continued interpretation of verified medical decisions as matters of unresolved public concern."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Of course. However, it is important to distinguish between genuine inquiry and the continued interpretation of verified medical decisions as matters of unresolved public concern."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I'm not trying to make it a public concern."
+- **Dialogue — ADRIAN (verbatim):** "I'm not trying to make it a public concern."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Then perhaps you would consider the following."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Then perhaps you would consider the following."
 - **Stage direction / production cue (verbatim):** [A brief pause.]
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Would you consider it more ethical for a family to disregard the findings of qualified specialists, knowingly expose a child to foreseeable complications, and assume lifelong responsibilities without regard for the established consequences, simply to preserve an uncertain possibility?"
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Would you consider it more ethical for a family to disregard the findings of qualified specialists, knowingly expose a child to foreseeable complications, and assume lifelong responsibilities without regard for the established consequences, simply to preserve an uncertain possibility?"
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian goes quiet.
 - **Stage direction (verbatim):** He looks toward the window.
@@ -936,21 +942,21 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction (verbatim):** A reflection of the recording indicator is visible against the glass.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "...No."
+- **Dialogue — ADRIAN (verbatim):** "...No."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Then you understand the basis of the recommendation."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Then you understand the basis of the recommendation."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "That's not what I said."
+- **Dialogue — ADRIAN (verbatim):** "That's not what I said."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Your concern has been acknowledged. Nevertheless, responsible decisions must be based on verified evidence rather than hypothetical circumstances or emotional interpretations."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Your concern has been acknowledged. Nevertheless, responsible decisions must be based on verified evidence rather than hypothetical circumstances or emotional interpretations."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I understand."
+- **Dialogue — ADRIAN (verbatim):** "I understand."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Very good. Would you like to discuss something else?"
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Very good. Would you like to discuss something else?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "No. That's all."
+- **Dialogue — ADRIAN (verbatim):** "No. That's all."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Understood. I remain available should you require further assistance."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Understood. I remain available should you require further assistance."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian reaches toward his recording device and pauses the conversation.
 - **Stage direction (verbatim):** The screen remains on his face.
@@ -966,89 +972,89 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction (verbatim):** She approaches him.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Hey!"
+- **Dialogue — XYRA (verbatim):** "Hey!"
 - **Speaker label (source, verbatim):** ADRIAN
 - **Stage direction / production cue (verbatim):** [Turns toward her.]
-- **Dialogue ? ADRIAN (verbatim):** "Oh. Hello."
+- **Dialogue — ADRIAN (verbatim):** "Oh. Hello."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "There you are. I've been looking for you."
+- **Dialogue — XYRA (verbatim):** "There you are. I've been looking for you."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Really?"
+- **Dialogue — ADRIAN (verbatim):** "Really?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "I saw you walking toward the station earlier. I thought you were going home with Nico."
+- **Dialogue — XYRA (verbatim):** "I saw you walking toward the station earlier. I thought you were going home with Nico."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Oh, he had to leave early."
+- **Dialogue — ADRIAN (verbatim):** "Oh, he had to leave early."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "I see. I was wondering why you were alone."
+- **Dialogue — XYRA (verbatim):** "I see. I was wondering why you were alone."
 - **Stage direction / production cue (verbatim):** [She sits beside him.]
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Are you all right?"
+- **Dialogue — XYRA (verbatim):** "Are you all right?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Yes. Why?"
+- **Dialogue — ADRIAN (verbatim):** "Yes. Why?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "I don't know. You've been rather quiet today."
+- **Dialogue — XYRA (verbatim):** "I don't know. You've been rather quiet today."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Have I?"
+- **Dialogue — ADRIAN (verbatim):** "Have I?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Quite. Even during our conversation earlier, you seemed a little distracted."
+- **Dialogue — XYRA (verbatim):** "Quite. Even during our conversation earlier, you seemed a little distracted."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I'm just tired, I suppose."
+- **Dialogue — ADRIAN (verbatim):** "I'm just tired, I suppose."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Did you get enough sleep last night?"
+- **Dialogue — XYRA (verbatim):** "Did you get enough sleep last night?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Yes, I did."
+- **Dialogue — ADRIAN (verbatim):** "Yes, I did."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Are you sure? You look like you've been worrying about something all afternoon."
+- **Dialogue — XYRA (verbatim):** "Are you sure? You look like you've been worrying about something all afternoon."
 - **Speaker label (source, verbatim):** ADRIAN
 - **Stage direction / production cue (verbatim):** [He smiles faintly.]
-- **Dialogue ? ADRIAN (verbatim):** "I'm fine. Really."
+- **Dialogue — ADRIAN (verbatim):** "I'm fine. Really."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "All right. I won't interrogate you."
+- **Dialogue — XYRA (verbatim):** "All right. I won't interrogate you."
 - **Stage direction / production cue (verbatim):** [She gently nudges his shoulder.]
-- **Dialogue ? XYRA (verbatim):** "Although, you do know you can talk to me, right?"
+- **Dialogue — XYRA (verbatim):** "Although, you do know you can talk to me, right?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Of course."
+- **Dialogue — ADRIAN (verbatim):** "Of course."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "I mean it. You don't have to find the perfect words or anything. Just tell me what's on your mind."
+- **Dialogue — XYRA (verbatim):** "I mean it. You don't have to find the perfect words or anything. Just tell me what's on your mind."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I know."
+- **Dialogue — ADRIAN (verbatim):** "I know."
 - **Stage direction / production cue (verbatim):** [A brief pause.]
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Is it about what I told you this morning?"
+- **Dialogue — XYRA (verbatim):** "Is it about what I told you this morning?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Partly."
+- **Dialogue — ADRIAN (verbatim):** "Partly."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "I understand. It was quite a lot to take in."
+- **Dialogue — XYRA (verbatim):** "I understand. It was quite a lot to take in."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I'm sorry if I made things uncomfortable."
+- **Dialogue — ADRIAN (verbatim):** "I'm sorry if I made things uncomfortable."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Why are you apologizing?"
+- **Dialogue — XYRA (verbatim):** "Why are you apologizing?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I don't know. I suppose I kept asking questions."
+- **Dialogue — ADRIAN (verbatim):** "I don't know. I suppose I kept asking questions."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "That's all right. I know you weren't trying to upset me."
+- **Dialogue — XYRA (verbatim):** "That's all right. I know you weren't trying to upset me."
 - **Stage direction / production cue (verbatim):** [She takes his hand.]
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "I just don't want you worrying yourself over something that has already been settled. Mother and Father are doing well, and everything has been taken care of."
+- **Dialogue — XYRA (verbatim):** "I just don't want you worrying yourself over something that has already been settled. Mother and Father are doing well, and everything has been taken care of."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Right."
+- **Dialogue — ADRIAN (verbatim):** "Right."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Besides, I'd much rather spend the rest of our afternoon with you than have you staring out that window all day."
+- **Dialogue — XYRA (verbatim):** "Besides, I'd much rather spend the rest of our afternoon with you than have you staring out that window all day."
 - **Speaker label (source, verbatim):** ADRIAN
 - **Stage direction / production cue (verbatim):** [A small laugh.]
-- **Dialogue ? ADRIAN (verbatim):** "I'll try to be more interesting."
+- **Dialogue — ADRIAN (verbatim):** "I'll try to be more interesting."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Please do. I'm getting terribly bored."
+- **Dialogue — XYRA (verbatim):** "Please do. I'm getting terribly bored."
 - **Stage direction / production cue (verbatim):** [They exchange a smile.]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "You're impossible."
+- **Dialogue — ADRIAN (verbatim):** "You're impossible."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "And you like me anyway."
+- **Dialogue — XYRA (verbatim):** "And you like me anyway."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Unfortunately."
+- **Dialogue — ADRIAN (verbatim):** "Unfortunately."
 - **Speaker label (source, verbatim):** XYRA
 - **Stage direction / production cue (verbatim):** [Laughs.]
-- **Dialogue ? XYRA (verbatim):** "Idiot."
+- **Dialogue — XYRA (verbatim):** "Idiot."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Xyra rests her head against his shoulder.
 - **Stage direction (verbatim):** Adrian looks down at their hands.
@@ -1056,28 +1062,28 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction (verbatim):** After a moment, he gently squeezes hers.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Message me when you get home, okay?"
+- **Dialogue — XYRA (verbatim):** "Message me when you get home, okay?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Of course."
+- **Dialogue — ADRIAN (verbatim):** "Of course."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Good. And please get some rest tonight. You've been doing too much lately."
+- **Dialogue — XYRA (verbatim):** "Good. And please get some rest tonight. You've been doing too much lately."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I will."
+- **Dialogue — ADRIAN (verbatim):** "I will."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Promise?"
+- **Dialogue — XYRA (verbatim):** "Promise?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Promise."
+- **Dialogue — ADRIAN (verbatim):** "Promise."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** The train approaches the next station.
 - **Stage direction (verbatim):** Xyra prepares to leave.
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Well, this is my stop."
+- **Dialogue — XYRA (verbatim):** "Well, this is my stop."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "All right. I'll see you tomorrow?"
+- **Dialogue — ADRIAN (verbatim):** "All right. I'll see you tomorrow?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Of course. See you tomorrow!"
+- **Dialogue — XYRA (verbatim):** "Of course. See you tomorrow!"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "See you."
+- **Dialogue — ADRIAN (verbatim):** "See you."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** She gives him a quick kiss on the cheek before leaving.
 - **Stage direction (verbatim):** ADRIAN "How was I even able to convince her to dating me."
@@ -1090,17 +1096,17 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction (verbatim):** Then his personal device illuminates.
 - **Stage direction / production cue (verbatim):** [NOTIFICATION]
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "In light of today's discussion, I have prepared supplementary educational materials regarding prenatal genetic assessment, developmental standards, and preventive medical procedures."
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Your evening schedule has been adjusted to accommodate these materials."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "In light of today's discussion, I have prepared supplementary educational materials regarding prenatal genetic assessment, developmental standards, and preventive medical procedures."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Your evening schedule has been adjusted to accommodate these materials."
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Oh. Alright."
+- **Dialogue — ADRIAN (verbatim):** "Oh. Alright."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Would you like me to begin the first module when you arrive home?"
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Would you like me to begin the first module when you arrive home?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Sure."
+- **Dialogue — ADRIAN (verbatim):** "Sure."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Very good. Your schedule has been updated."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Very good. Your schedule has been updated."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian returns his attention to the window.
 - **Stage direction (verbatim):** The train continues moving.
@@ -1141,71 +1147,71 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction (verbatim):** RECORDING — DAY 07
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Your supplementary educational materials are ready. Shall we begin?"
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Your supplementary educational materials are ready. Shall we begin?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Yeah. Let's get this over with."
+- **Dialogue — ADRIAN (verbatim):** "Yeah. Let's get this over with."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Certainly. Today's materials will cover prenatal genetic assessment, developmental classifications, and the ethical foundations of preventive medical intervention."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Certainly. Today's materials will cover prenatal genetic assessment, developmental classifications, and the ethical foundations of preventive medical intervention."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Right."
+- **Dialogue — ADRIAN (verbatim):** "Right."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Let us begin with the first module."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Let us begin with the first module."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** A presentation appears on Adrian's screen.
 - **Stage direction (verbatim):** MODULE 01 — PRENATAL GENETIC ASSESSMENT
 - **Stage direction (verbatim):** Early identification and the prevention of developmental incompatibility.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Prenatal genetic assessment allows specialists to identify genetic variations that may significantly affect an individual's developmental outcomes. Early identification enables families and medical institutions to make informed decisions before complications arise."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Prenatal genetic assessment allows specialists to identify genetic variations that may significantly affect an individual's developmental outcomes. Early identification enables families and medical institutions to make informed decisions before complications arise."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Can I ask something?"
+- **Dialogue — ADRIAN (verbatim):** "Can I ask something?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Of course."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Of course."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Are all genetic variations considered imperfections?"
+- **Dialogue — ADRIAN (verbatim):** "Are all genetic variations considered imperfections?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "No. Genetic variation is a natural occurrence. However, certain deviations may be classified as developmental imperfections when they exceed established thresholds of genetic and functional compatibility."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "No. Genetic variation is a natural occurrence. However, certain deviations may be classified as developmental imperfections when they exceed established thresholds of genetic and functional compatibility."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "So it's not really about having an additional chromosome?"
+- **Dialogue — ADRIAN (verbatim):** "So it's not really about having an additional chromosome?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Not exclusively. The classification considers the anticipated developmental implications of the identified condition."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Not exclusively. The classification considers the anticipated developmental implications of the identified condition."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Then what makes one variation acceptable and another unacceptable?"
+- **Dialogue — ADRIAN (verbatim):** "Then what makes one variation acceptable and another unacceptable?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Established developmental standards provide the criteria for distinguishing ordinary genetic variation from conditions associated with significant anticipated complications."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Established developmental standards provide the criteria for distinguishing ordinary genetic variation from conditions associated with significant anticipated complications."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Who establishes those standards?"
+- **Dialogue — ADRIAN (verbatim):** "Who establishes those standards?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Qualified medical institutions, supported by accumulated research, population health data, and the recommendations of relevant governing authorities."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Qualified medical institutions, supported by accumulated research, population health data, and the recommendations of relevant governing authorities."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Right. The same standards we've been taught."
+- **Dialogue — ADRIAN (verbatim):** "Right. The same standards we've been taught."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Precisely. Their consistent application helps ensure that medical decisions remain objective and beneficial to the collective."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Precisely. Their consistent application helps ensure that medical decisions remain objective and beneficial to the collective."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian scrolls through the presentation.
 - **Stage direction (verbatim):** Several diagrams and statistical summaries appear on the screen.
 - **Stage direction (verbatim):** He studies them for a moment.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Another question."
+- **Dialogue — ADRIAN (verbatim):** "Another question."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Certainly. Please proceed."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Certainly. Please proceed."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "You said these assessments are based on anticipated outcomes. Does that mean the recommendation is made before the person actually experiences any of those complications?"
+- **Dialogue — ADRIAN (verbatim):** "You said these assessments are based on anticipated outcomes. Does that mean the recommendation is made before the person actually experiences any of those complications?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Yes. That is the purpose of preventive assessment. Medical intervention is most effective when foreseeable complications can be addressed before they occur."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Yes. That is the purpose of preventive assessment. Medical intervention is most effective when foreseeable complications can be addressed before they occur."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "But what if they never occur?"
+- **Dialogue — ADRIAN (verbatim):** "But what if they never occur?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Individual outcomes may vary. However, decisions are made according to the available evidence and the probability of significant complications, rather than relying on isolated favorable possibilities."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Individual outcomes may vary. However, decisions are made according to the available evidence and the probability of significant complications, rather than relying on isolated favorable possibilities."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "So we act on what might happen."
+- **Dialogue — ADRIAN (verbatim):** "So we act on what might happen."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "More accurately, we act on what available evidence indicates is sufficiently likely to warrant preventive measures."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "More accurately, we act on what available evidence indicates is sufficiently likely to warrant preventive measures."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "And if we're wrong?"
+- **Dialogue — ADRIAN (verbatim):** "And if we're wrong?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Assessment procedures are continuously evaluated to minimize errors. Nevertheless, responsible decision-making requires that we act on the most reliable information available rather than delay necessary intervention in pursuit of absolute certainty."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Assessment procedures are continuously evaluated to minimize errors. Nevertheless, responsible decision-making requires that we act on the most reliable information available rather than delay necessary intervention in pursuit of absolute certainty."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian leans back in his chair.
 - **Stage direction (verbatim):** He looks at the presentation.
@@ -1213,44 +1219,44 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction (verbatim):** MODULE 02 — THE ETHICS OF PREVENTION
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Can something be considered harmful if it never actually happens?"
+- **Dialogue — ADRIAN (verbatim):** "Can something be considered harmful if it never actually happens?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Could you elaborate?"
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Could you elaborate?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Let's say someone is expected to experience a difficult life. But they never get to experience it. Can we really say that we've prevented their suffering?"
+- **Dialogue — ADRIAN (verbatim):** "Let's say someone is expected to experience a difficult life. But they never get to experience it. Can we really say that we've prevented their suffering?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Yes. Preventive ethics recognizes that the avoidance of foreseeable harm does not require the harm to have already occurred."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Yes. Preventive ethics recognizes that the avoidance of foreseeable harm does not require the harm to have already occurred."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "But the person has to be there to experience the suffering, doesn't he?"
+- **Dialogue — ADRIAN (verbatim):** "But the person has to be there to experience the suffering, doesn't he?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Not necessarily. The ethical evaluation concerns the projected circumstances and the anticipated consequences of allowing those circumstances to develop."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Not necessarily. The ethical evaluation concerns the projected circumstances and the anticipated consequences of allowing those circumstances to develop."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Then what about the person?"
+- **Dialogue — ADRIAN (verbatim):** "Then what about the person?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Could you clarify your question?"
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Could you clarify your question?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I mean... what happens to the individual in all of this?"
+- **Dialogue — ADRIAN (verbatim):** "I mean... what happens to the individual in all of this?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "The individual's anticipated welfare remains a primary consideration throughout the assessment."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "The individual's anticipated welfare remains a primary consideration throughout the assessment."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "But what if the individual would have wanted to live?"
+- **Dialogue — ADRIAN (verbatim):** "But what if the individual would have wanted to live?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "An individual's hypothetical preferences cannot be established through prenatal assessment. Decisions must therefore rely on medically substantiated evidence and established ethical standards."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "An individual's hypothetical preferences cannot be established through prenatal assessment. Decisions must therefore rely on medically substantiated evidence and established ethical standards."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Right."
+- **Dialogue — ADRIAN (verbatim):** "Right."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian looks at the screen.
   - **Expression/action cue supported by this direction:** source wording above
 - **Stage direction (verbatim):** He slowly closes the presentation.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I think that's enough for now."
+- **Dialogue — ADRIAN (verbatim):** "I think that's enough for now."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Certainly. You have completed the first two modules. Would you like to proceed with the remaining materials tomorrow?"
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Certainly. You have completed the first two modules. Would you like to proceed with the remaining materials tomorrow?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Yes. Tomorrow."
+- **Dialogue — ADRIAN (verbatim):** "Yes. Tomorrow."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Understood. Your progress has been saved."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Understood. Your progress has been saved."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** A notification appears.
 - **Stage direction / production cue (verbatim):** [KNOCKING ON THE DOOR]
@@ -1258,55 +1264,55 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
   - **Expression/action cue supported by this direction:** source wording above
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Dear? Are you still studying?"
+- **Dialogue — MOTHER (verbatim):** "Dear? Are you still studying?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Oh, yes, Ma. I'm almost finished."
+- **Dialogue — ADRIAN (verbatim):** "Oh, yes, Ma. I'm almost finished."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Don't stay up too late, all right? You have classes tomorrow."
+- **Dialogue — MOTHER (verbatim):** "Don't stay up too late, all right? You have classes tomorrow."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I know. I was just reviewing something."
+- **Dialogue — ADRIAN (verbatim):** "I know. I was just reviewing something."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Good. It's always better to understand these things properly than to worry yourself over them."
+- **Dialogue — MOTHER (verbatim):** "Good. It's always better to understand these things properly than to worry yourself over them."
 - **Stage direction / production cue (verbatim):** [She looks toward his personal device.]
-- **Dialogue ? MOTHER (verbatim):** "I see Adrian's Guide has prepared some additional materials for you."
+- **Dialogue — MOTHER (verbatim):** "I see Adrian's Guide has prepared some additional materials for you."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Yeah. Just some supplementary lessons."
+- **Dialogue — ADRIAN (verbatim):** "Yeah. Just some supplementary lessons."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "That's wonderful. You really are fortunate to have these things readily available."
+- **Dialogue — MOTHER (verbatim):** "That's wonderful. You really are fortunate to have these things readily available."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Yes, Ma."
+- **Dialogue — ADRIAN (verbatim):** "Yes, Ma."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Anyway, there's still some food downstairs. Don't forget to eat before you sleep."
+- **Dialogue — MOTHER (verbatim):** "Anyway, there's still some food downstairs. Don't forget to eat before you sleep."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I will. Love you, Ma."
+- **Dialogue — ADRIAN (verbatim):** "I will. Love you, Ma."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "I love you too. Good night, dear."
+- **Dialogue — MOTHER (verbatim):** "I love you too. Good night, dear."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Good night."
+- **Dialogue — ADRIAN (verbatim):** "Good night."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** His mother closes the door.
 - **Stage direction (verbatim):** Adrian turns back toward his desk.
 - **Stage direction (verbatim):** Adrian's Guide remains active.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Your mother has expressed concern regarding your sleeping schedule. Would you like me to adjust your evening routine accordingly?"
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Your mother has expressed concern regarding your sleeping schedule. Would you like me to adjust your evening routine accordingly?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "No, that's all right."
+- **Dialogue — ADRIAN (verbatim):** "No, that's all right."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Understood."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Understood."
 - **Stage direction / production cue (verbatim):** [A brief pause.]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Guide?"
+- **Dialogue — ADRIAN (verbatim):** "Guide?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Yes?"
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Yes?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Do you think there's a difference between a life that is difficult to live and a life that isn't worth living?"
+- **Dialogue — ADRIAN (verbatim):** "Do you think there's a difference between a life that is difficult to live and a life that isn't worth living?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "An individual's developmental circumstances and their inherent worth are separate considerations. However, established standards exist to ensure that individuals are not subjected to avoidable suffering."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "An individual's developmental circumstances and their inherent worth are separate considerations. However, established standards exist to ensure that individuals are not subjected to avoidable suffering."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "That's not exactly what I asked."
+- **Dialogue — ADRIAN (verbatim):** "That's not exactly what I asked."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Could you clarify what distinction you would like me to examine?"
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Could you clarify what distinction you would like me to examine?"
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian opens his mouth.
 - **Stage direction (verbatim):** He looks at the indicator on Adrian's Guide.
@@ -1314,13 +1320,13 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction (verbatim):** He hesitates.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Never mind."
+- **Dialogue — ADRIAN (verbatim):** "Never mind."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Very well. Is there anything else?"
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Very well. Is there anything else?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "No. Good night."
+- **Dialogue — ADRIAN (verbatim):** "No. Good night."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Good night. Your remaining activities have been synchronized. Rest well."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Good night. Your remaining activities have been synchronized. Rest well."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian turns off the recording camera.
 - **Stage direction (verbatim):** The perspective changes to a third-person view of his bedroom.
@@ -1354,10 +1360,10 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction (verbatim):** The screen slowly fades to black.
 - **Stage direction / production cue (verbatim):** [FINAL AUDIO]
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Your scheduled resting period has commenced. Good night."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Your scheduled resting period has commenced. Good night."
 - **Stage direction / production cue (verbatim):** [FINAL VISUAL]
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** DAY 07 — COMPLETED
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** RECORDING SAVED — DAY 07
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** DAY 07 — COMPLETED
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** RECORDING SAVED — DAY 07
 
 ### SCENE 01 — THE MONTHLY ALLOCATION
 
@@ -1390,60 +1396,60 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction (verbatim):** Adrian enters the dining room, adjusting his school uniform.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Good morning, Ma."
+- **Dialogue — ADRIAN (verbatim):** "Good morning, Ma."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Good morning, dear! You're up rather early today."
+- **Dialogue — MOTHER (verbatim):** "Good morning, dear! You're up rather early today."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Well, I thought I'd get ready ahead of schedule."
+- **Dialogue — ADRIAN (verbatim):** "Well, I thought I'd get ready ahead of schedule."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "That's wonderful. Come, have your breakfast. I've already arranged everything."
+- **Dialogue — MOTHER (verbatim):** "That's wonderful. Come, have your breakfast. I've already arranged everything."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Thank you."
+- **Dialogue — ADRIAN (verbatim):** "Thank you."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian approaches the dining table.
 - **Stage direction (verbatim):** He notices several packages bearing his personal identification beside the household provisions.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Oh, the monthly allocation arrived?"
+- **Dialogue — ADRIAN (verbatim):** "Oh, the monthly allocation arrived?"
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Yes! It arrived yesterday afternoon. Your father helped me sort everything out."
+- **Dialogue — MOTHER (verbatim):** "Yes! It arrived yesterday afternoon. Your father helped me sort everything out."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I see. Everything seems like it came in good condition."
+- **Dialogue — ADRIAN (verbatim):** "I see. Everything seems like it came in good condition."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Everything seems to be in order. The usual household supplies, nutritional provisions, and our respective medical allocations."
+- **Dialogue — MOTHER (verbatim):** "Everything seems to be in order. The usual household supplies, nutritional provisions, and our respective medical allocations."
 - **Stage direction / production cue (verbatim):** [She picks up a smaller package bearing Adrian's identification.]
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Oh, and this one is yours."
+- **Dialogue — MOTHER (verbatim):** "Oh, and this one is yours."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "What is it?"
+- **Dialogue — ADRIAN (verbatim):** "What is it?"
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Your new medication. It came with your monthly provisions."
+- **Dialogue — MOTHER (verbatim):** "Your new medication. It came with your monthly provisions."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "My medication?"
+- **Dialogue — ADRIAN (verbatim):** "My medication?"
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Yes, dear. Adrian's Guide mentioned that you've been a little unfocused lately, so apparently, they've adjusted your cognitive support program."
+- **Dialogue — MOTHER (verbatim):** "Yes, dear. Adrian's Guide mentioned that you've been a little unfocused lately, so apparently, they've adjusted your cognitive support program."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Unfocused?"
+- **Dialogue — ADRIAN (verbatim):** "Unfocused?"
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Well, you've been spacing out quite a bit recently. Even during dinner last week, you hardly seemed to be paying attention to what your father and I were saying."
+- **Dialogue — MOTHER (verbatim):** "Well, you've been spacing out quite a bit recently. Even during dinner last week, you hardly seemed to be paying attention to what your father and I were saying."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Have I?"
+- **Dialogue — ADRIAN (verbatim):** "Have I?"
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Quite. And you've been spending rather long hours reviewing your schoolwork, too. I suppose it's good that they're addressing it early."
+- **Dialogue — MOTHER (verbatim):** "Quite. And you've been spending rather long hours reviewing your schoolwork, too. I suppose it's good that they're addressing it early."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I didn't realize it was that noticeable."
+- **Dialogue — ADRIAN (verbatim):** "I didn't realize it was that noticeable."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Oh, don't worry about it. It's nothing serious. These things are routinely assessed, and it's better to receive assistance before they start interfering with your daily activities."
+- **Dialogue — MOTHER (verbatim):** "Oh, don't worry about it. It's nothing serious. These things are routinely assessed, and it's better to receive assistance before they start interfering with your daily activities."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I suppose I've been a little preoccupied."
+- **Dialogue — ADRIAN (verbatim):** "I suppose I've been a little preoccupied."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Well, you've always been rather enthusiastic about your studies. Your father was exactly the same when he was your age."
+- **Dialogue — MOTHER (verbatim):** "Well, you've always been rather enthusiastic about your studies. Your father was exactly the same when he was your age."
 - **Stage direction / production cue (verbatim):** [She smiles.]
-- **Dialogue ? MOTHER (verbatim):** "Although, I don't remember him being quite as absent-minded."
+- **Dialogue — MOTHER (verbatim):** "Although, I don't remember him being quite as absent-minded."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Ma."
+- **Dialogue — ADRIAN (verbatim):** "Ma."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "What? It's true!"
+- **Dialogue — MOTHER (verbatim):** "What? It's true!"
 - **Stage direction / production cue (verbatim):** [She laughs softly.]
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian examines the package.
@@ -1453,308 +1459,308 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction (verbatim):** He turns it over.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Was this prescribed by someone?"
+- **Dialogue — ADRIAN (verbatim):** "Was this prescribed by someone?"
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Adrian's Guide coordinated the recommendation following your recent assessments. The appropriate medical personnel reviewed it before it was included."
+- **Dialogue — MOTHER (verbatim):** "Adrian's Guide coordinated the recommendation following your recent assessments. The appropriate medical personnel reviewed it before it was included."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "That is correct. Your recent activity patterns indicate a slight decrease in concentration consistency and an increase in prolonged cognitive processing intervals."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "That is correct. Your recent activity patterns indicate a slight decrease in concentration consistency and an increase in prolonged cognitive processing intervals."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Prolonged cognitive processing intervals?"
+- **Dialogue — ADRIAN (verbatim):** "Prolonged cognitive processing intervals?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Your recent patterns suggest that you have been allocating additional time to certain activities without a corresponding improvement in task completion efficiency."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Your recent patterns suggest that you have been allocating additional time to certain activities without a corresponding improvement in task completion efficiency."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Oh."
+- **Dialogue — ADRIAN (verbatim):** "Oh."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "The supplementary medication is intended to support cognitive regulation, improve concentration consistency, and maintain your established academic performance."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "The supplementary medication is intended to support cognitive regulation, improve concentration consistency, and maintain your established academic performance."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "See? Nothing to worry about."
+- **Dialogue — MOTHER (verbatim):** "See? Nothing to worry about."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Right. I was just wondering."
+- **Dialogue — ADRIAN (verbatim):** "Right. I was just wondering."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Well, make sure you follow the instructions, all right? We don't want you neglecting your health over schoolwork."
+- **Dialogue — MOTHER (verbatim):** "Well, make sure you follow the instructions, all right? We don't want you neglecting your health over schoolwork."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I won't, Ma."
+- **Dialogue — ADRIAN (verbatim):** "I won't, Ma."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Good."
+- **Dialogue — MOTHER (verbatim):** "Good."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian places the medication package beside his breakfast.
 - **Stage direction (verbatim):** His mother continues arranging the remaining provisions.
 - **Stage direction (verbatim):** A notification sounds from the household display.
 - **Speaker label (source, verbatim):** HOUSEHOLD GUIDE
-- **Dialogue ? HOUSEHOLD GUIDE (verbatim):** "Monthly allocation verification has been completed. All household provisions have been recorded and synchronized."
+- **Dialogue — HOUSEHOLD GUIDE (verbatim):** "Monthly allocation verification has been completed. All household provisions have been recorded and synchronized."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Oh, wonderful. At least that's one less thing to worry about this month."
+- **Dialogue — MOTHER (verbatim):** "Oh, wonderful. At least that's one less thing to worry about this month."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Does that mean everything has arrived?"
+- **Dialogue — ADRIAN (verbatim):** "Does that mean everything has arrived?"
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Yes, dear. Everything has been accounted for."
+- **Dialogue — MOTHER (verbatim):** "Yes, dear. Everything has been accounted for."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Must be nice having everything arranged beforehand."
+- **Dialogue — ADRIAN (verbatim):** "Must be nice having everything arranged beforehand."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Of course! I wouldn't know what I'd do without it."
+- **Dialogue — MOTHER (verbatim):** "Of course! I wouldn't know what I'd do without it."
 - **Stage direction / production cue (verbatim):** [She laughs.]
-- **Dialogue ? MOTHER (verbatim):** "Although, I suppose I could still manage a household without a little assistance."
+- **Dialogue — MOTHER (verbatim):** "Although, I suppose I could still manage a household without a little assistance."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I'm sure you could."
+- **Dialogue — ADRIAN (verbatim):** "I'm sure you could."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "I certainly could!"
+- **Dialogue — MOTHER (verbatim):** "I certainly could!"
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** The Father enters the dining room, holding his personal device.
 - **Stage direction (verbatim):** He takes his seat and looks toward the newly delivered provisions.
   - **Expression/action cue supported by this direction:** source wording above
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Good morning. I see you've already started."
+- **Dialogue — FATHER (verbatim):** "Good morning. I see you've already started."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Good morning, Father."
+- **Dialogue — ADRIAN (verbatim):** "Good morning, Father."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Your son has been looking through his new allocation."
+- **Dialogue — MOTHER (verbatim):** "Your son has been looking through his new allocation."
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Ah, yes. The monthly provisions. Everything arrived in good condition, I hope?"
+- **Dialogue — FATHER (verbatim):** "Ah, yes. The monthly provisions. Everything arrived in good condition, I hope?"
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Perfectly. We even received the additional household supplies we requested."
+- **Dialogue — MOTHER (verbatim):** "Perfectly. We even received the additional household supplies we requested."
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Excellent. The distribution system has become remarkably efficient."
+- **Dialogue — FATHER (verbatim):** "Excellent. The distribution system has become remarkably efficient."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "It certainly has. I remember when we used to spend entire afternoons checking every allocation."
+- **Dialogue — MOTHER (verbatim):** "It certainly has. I remember when we used to spend entire afternoons checking every allocation."
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Well, someone had to."
+- **Dialogue — FATHER (verbatim):** "Well, someone had to."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "You were always so particular about those things."
+- **Dialogue — MOTHER (verbatim):** "You were always so particular about those things."
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Only because I knew how frustrating an incorrectly recorded allocation could be."
+- **Dialogue — FATHER (verbatim):** "Only because I knew how frustrating an incorrectly recorded allocation could be."
 - **Stage direction / production cue (verbatim):** [He looks toward Adrian.]
-- **Dialogue ? FATHER (verbatim):** "Although, I suppose your generation won't have much reason to worry about that anymore."
+- **Dialogue — FATHER (verbatim):** "Although, I suppose your generation won't have much reason to worry about that anymore."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Why is that?"
+- **Dialogue — ADRIAN (verbatim):** "Why is that?"
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Because most of the coordination is already handled automatically. The system knows what each household needs, when it needs it, and how much should be made available. There's considerably less administrative work involved nowadays."
+- **Dialogue — FATHER (verbatim):** "Because most of the coordination is already handled automatically. The system knows what each household needs, when it needs it, and how much should be made available. There's considerably less administrative work involved nowadays."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Imagine having to coordinate everything ourselves!"
+- **Dialogue — MOTHER (verbatim):** "Imagine having to coordinate everything ourselves!"
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Well, it wasn't quite like that."
+- **Dialogue — FATHER (verbatim):** "Well, it wasn't quite like that."
 - **Stage direction / production cue (verbatim):** [He chuckles.]
-- **Dialogue ? FATHER (verbatim):** "People still had their Guides. We weren't carrying provisions from one household to another or calculating every allocation by hand. The system did most of the processing even back then. But we still had to inspect records, verify requests, coordinate local distribution points, and handle situations that required additional attention."
+- **Dialogue — FATHER (verbatim):** "People still had their Guides. We weren't carrying provisions from one household to another or calculating every allocation by hand. The system did most of the processing even back then. But we still had to inspect records, verify requests, coordinate local distribution points, and handle situations that required additional attention."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "I remember receiving so many adjustments toward the end of each month. There was always something to review."
+- **Dialogue — MOTHER (verbatim):** "I remember receiving so many adjustments toward the end of each month. There was always something to review."
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "And someone had to make sure the system was actually working as intended."
+- **Dialogue — FATHER (verbatim):** "And someone had to make sure the system was actually working as intended."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "So you were still doing quite a bit of work."
+- **Dialogue — ADRIAN (verbatim):** "So you were still doing quite a bit of work."
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Certainly. But it was manageable. There was nothing particularly difficult about it."
+- **Dialogue — FATHER (verbatim):** "Certainly. But it was manageable. There was nothing particularly difficult about it."
 - **Stage direction / production cue (verbatim):** [He smiles.]
-- **Dialogue ? FATHER (verbatim):** "Besides, I enjoyed knowing that my work contributed to something useful."
+- **Dialogue — FATHER (verbatim):** "Besides, I enjoyed knowing that my work contributed to something useful."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** The Father notices the medication package beside Adrian's breakfast.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Ah, I see they've included your supplementary medication."
+- **Dialogue — FATHER (verbatim):** "Ah, I see they've included your supplementary medication."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Yes. Apparently, I've been a little unfocused lately."
+- **Dialogue — ADRIAN (verbatim):** "Yes. Apparently, I've been a little unfocused lately."
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Well, that's nothing to be concerned about. You're at an important stage in your education. It's understandable that your workload might occasionally affect your concentration."
+- **Dialogue — FATHER (verbatim):** "Well, that's nothing to be concerned about. You're at an important stage in your education. It's understandable that your workload might occasionally affect your concentration."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "I was just telling him that. He's been rather absent-minded recently."
+- **Dialogue — MOTHER (verbatim):** "I was just telling him that. He's been rather absent-minded recently."
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Then it's good that the matter has been addressed."
+- **Dialogue — FATHER (verbatim):** "Then it's good that the matter has been addressed."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I suppose so."
+- **Dialogue — ADRIAN (verbatim):** "I suppose so."
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "You know, son, you shouldn't hesitate to make use of the resources available to you. There's no virtue in making things unnecessarily difficult when assistance is readily provided."
+- **Dialogue — FATHER (verbatim):** "You know, son, you shouldn't hesitate to make use of the resources available to you. There's no virtue in making things unnecessarily difficult when assistance is readily provided."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Right."
+- **Dialogue — ADRIAN (verbatim):** "Right."
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Your mother and I have always wanted you to have the best possible opportunities. We didn't have quite the same conveniences when we were your age."
+- **Dialogue — FATHER (verbatim):** "Your mother and I have always wanted you to have the best possible opportunities. We didn't have quite the same conveniences when we were your age."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "You've mentioned that before."
+- **Dialogue — ADRIAN (verbatim):** "You've mentioned that before."
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "And I'll keep mentioning it!"
+- **Dialogue — FATHER (verbatim):** "And I'll keep mentioning it!"
 - **Stage direction / production cue (verbatim):** [He laughs.]
-- **Dialogue ? FATHER (verbatim):** "Perhaps you'll understand better when you're older."
+- **Dialogue — FATHER (verbatim):** "Perhaps you'll understand better when you're older."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** The Father settles into his seat.
 - **Stage direction (verbatim):** He takes a moment to look at the dining room and the neatly arranged provisions.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "When your mother and I were young, things weren't nearly as integrated as they are now. Our Guides were useful, of course, but we still had to spend more time coordinating things ourselves."
+- **Dialogue — FATHER (verbatim):** "When your mother and I were young, things weren't nearly as integrated as they are now. Our Guides were useful, of course, but we still had to spend more time coordinating things ourselves."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Especially during the earlier years of the household distribution program."
+- **Dialogue — MOTHER (verbatim):** "Especially during the earlier years of the household distribution program."
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Exactly. I remember having to review several different allocation reports just to identify why a particular district was receiving an inconsistent supply."
+- **Dialogue — FATHER (verbatim):** "Exactly. I remember having to review several different allocation reports just to identify why a particular district was receiving an inconsistent supply."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Couldn't Adrian's Guide do that?"
+- **Dialogue — ADRIAN (verbatim):** "Couldn't Adrian's Guide do that?"
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Oh, it did. But you still needed someone to inspect the results and coordinate with the other offices."
+- **Dialogue — FATHER (verbatim):** "Oh, it did. But you still needed someone to inspect the results and coordinate with the other offices."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "I remember your father bringing home so many reports."
+- **Dialogue — MOTHER (verbatim):** "I remember your father bringing home so many reports."
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Not that many!"
+- **Dialogue — FATHER (verbatim):** "Not that many!"
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Enough to occupy the dining table."
+- **Dialogue — MOTHER (verbatim):** "Enough to occupy the dining table."
 - **Stage direction / production cue (verbatim):** [They both laugh.]
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Well, we weren't doing anything extraordinary. We simply maintained the systems that had been entrusted to us and improved them wherever necessary."
+- **Dialogue — FATHER (verbatim):** "Well, we weren't doing anything extraordinary. We simply maintained the systems that had been entrusted to us and improved them wherever necessary."
 - **Stage direction / production cue (verbatim):** [He looks around the dining room.]
-- **Dialogue ? FATHER (verbatim):** "And look where we are now."
+- **Dialogue — FATHER (verbatim):** "And look where we are now."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I understand."
+- **Dialogue — ADRIAN (verbatim):** "I understand."
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Do you?"
+- **Dialogue — FATHER (verbatim):** "Do you?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I think so."
+- **Dialogue — ADRIAN (verbatim):** "I think so."
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Listen, son. A comfortable life doesn't simply happen. People work to maintain it. They improve institutions, refine existing systems, and make sure that the next generation has more opportunities than the previous one."
+- **Dialogue — FATHER (verbatim):** "Listen, son. A comfortable life doesn't simply happen. People work to maintain it. They improve institutions, refine existing systems, and make sure that the next generation has more opportunities than the previous one."
 - **Stage direction / production cue (verbatim):** [He gestures toward the household provisions.]
-- **Dialogue ? FATHER (verbatim):** "Look at this. Your monthly needs are accounted for. Your education is provided. Your health is monitored, and your future is given every opportunity to develop."
+- **Dialogue — FATHER (verbatim):** "Look at this. Your monthly needs are accounted for. Your education is provided. Your health is monitored, and your future is given every opportunity to develop."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "And you don't even have to worry about preparing your own schedule anymore!"
+- **Dialogue — MOTHER (verbatim):** "And you don't even have to worry about preparing your own schedule anymore!"
 - **Stage direction / production cue (verbatim):** [She chuckles.]
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Exactly. We have given you the opportunity to do something meaningful with your time. You shouldn't waste it worrying about things that have already been properly addressed."
+- **Dialogue — FATHER (verbatim):** "Exactly. We have given you the opportunity to do something meaningful with your time. You shouldn't waste it worrying about things that have already been properly addressed."
 - **Choice / branch marker (verbatim):** [INTERACTIVE CHOICE]
 - **Choice / branch content (verbatim):** ADRIAN — SELECT A RESPONSE
 - **Player choice label (verbatim):** OPTION A
 - **Choice / branch content (verbatim):** "Of course. I wouldn't want to waste what you've worked for."
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "That's what I like to hear."
+- **Dialogue — FATHER (verbatim):** "That's what I like to hear."
 - **Stage direction / production cue (verbatim):** [He leans back slightly.]
 - **Player choice label (verbatim):** OPTION B
 - **Choice / branch content (verbatim):** "But isn't asking questions part of learning?"
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Of course it is! I would never discourage you from being curious."
+- **Dialogue — FATHER (verbatim):** "Of course it is! I would never discourage you from being curious."
 - **Stage direction / production cue (verbatim):** [He smiles.]
-- **Dialogue ? FATHER (verbatim):** "Just remember that curiosity should lead somewhere constructive. There's a difference between seeking an answer and making yourself unnecessarily uncertain about something."
+- **Dialogue — FATHER (verbatim):** "Just remember that curiosity should lead somewhere constructive. There's a difference between seeking an answer and making yourself unnecessarily uncertain about something."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I understand."
+- **Dialogue — ADRIAN (verbatim):** "I understand."
 - **Player choice label (verbatim):** OPTION C
 - **Choice / branch content (verbatim):** "What if something that's already been addressed still needs questioning?"
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Then it should be brought to the appropriate people. No system is beyond improvement, son. But that doesn't mean we should assume something is wrong simply because we don't understand every aspect of it."
+- **Dialogue — FATHER (verbatim):** "Then it should be brought to the appropriate people. No system is beyond improvement, son. But that doesn't mean we should assume something is wrong simply because we don't understand every aspect of it."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Right."
+- **Dialogue — ADRIAN (verbatim):** "Right."
 - **Choice / branch marker (verbatim):** [ALL ROUTES RECONVERGE]
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "But remember something. You must learn to trust yourself, son. You've received a good education, you've been raised in a healthy environment, and you've been given access to people and resources that can help you become the best version of yourself."
+- **Dialogue — FATHER (verbatim):** "But remember something. You must learn to trust yourself, son. You've received a good education, you've been raised in a healthy environment, and you've been given access to people and resources that can help you become the best version of yourself."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian takes a sip of water.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Thank you, Father."
+- **Dialogue — ADRIAN (verbatim):** "Thank you, Father."
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Trust the people who have dedicated their lives to building this society, too. You don't have to carry every uncertainty on your own."
+- **Dialogue — FATHER (verbatim):** "Trust the people who have dedicated their lives to building this society, too. You don't have to carry every uncertainty on your own."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Your father is right. You've always had people looking after you. There's no reason to make things harder than they need to be."
+- **Dialogue — MOTHER (verbatim):** "Your father is right. You've always had people looking after you. There's no reason to make things harder than they need to be."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I know, Ma."
+- **Dialogue — ADRIAN (verbatim):** "I know, Ma."
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "And don't misunderstand me. I'm not saying you shouldn't be curious. Quite the opposite. I want you to use that curiosity for something worthwhile."
+- **Dialogue — FATHER (verbatim):** "And don't misunderstand me. I'm not saying you shouldn't be curious. Quite the opposite. I want you to use that curiosity for something worthwhile."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** The Father notices Adrian's research materials displayed on his personal device.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Speaking of which, how is your research coming along?"
+- **Dialogue — FATHER (verbatim):** "Speaking of which, how is your research coming along?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "It's progressing rather well. I've been reviewing some of my previous work and considering a few additional approaches."
+- **Dialogue — ADRIAN (verbatim):** "It's progressing rather well. I've been reviewing some of my previous work and considering a few additional approaches."
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Wonderful! You know how pleased I am whenever you tell me about your research."
+- **Dialogue — FATHER (verbatim):** "Wonderful! You know how pleased I am whenever you tell me about your research."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Your father still tells everyone about that junior high project of yours."
+- **Dialogue — MOTHER (verbatim):** "Your father still tells everyone about that junior high project of yours."
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "And why wouldn't I? His work was recognized by several researchers. Not something every student gets to experience."
+- **Dialogue — FATHER (verbatim):** "And why wouldn't I? His work was recognized by several researchers. Not something every student gets to experience."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "It wasn't entirely my work, Father. My adviser helped me develop most of it."
+- **Dialogue — ADRIAN (verbatim):** "It wasn't entirely my work, Father. My adviser helped me develop most of it."
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Of course. But you were the one who came up with the initial idea."
+- **Dialogue — FATHER (verbatim):** "Of course. But you were the one who came up with the initial idea."
 - **Stage direction / production cue (verbatim):** [He smiles proudly.]
-- **Dialogue ? FATHER (verbatim):** "You've always been curious. Even when you were younger, you would spend hours asking questions about things that most children wouldn't even notice."
+- **Dialogue — FATHER (verbatim):** "You've always been curious. Even when you were younger, you would spend hours asking questions about things that most children wouldn't even notice."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Well, I suppose I haven't changed very much."
+- **Dialogue — ADRIAN (verbatim):** "Well, I suppose I haven't changed very much."
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Good! I hope you never lose that enthusiasm."
+- **Dialogue — FATHER (verbatim):** "Good! I hope you never lose that enthusiasm."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** The Father picks up his cup.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Tell me, have you considered what you want to pursue after graduation?"
+- **Dialogue — FATHER (verbatim):** "Tell me, have you considered what you want to pursue after graduation?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I've thought about it. I'd still like to become a scientist."
+- **Dialogue — ADRIAN (verbatim):** "I've thought about it. I'd still like to become a scientist."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Oh, that's wonderful, dear."
+- **Dialogue — MOTHER (verbatim):** "Oh, that's wonderful, dear."
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Excellent! I've always known you had the aptitude for it."
+- **Dialogue — FATHER (verbatim):** "Excellent! I've always known you had the aptitude for it."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I'd like to work on something that could benefit people. Perhaps contribute to one of the larger research initiatives someday."
+- **Dialogue — ADRIAN (verbatim):** "I'd like to work on something that could benefit people. Perhaps contribute to one of the larger research initiatives someday."
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "That's precisely the kind of ambition I want you to have."
+- **Dialogue — FATHER (verbatim):** "That's precisely the kind of ambition I want you to have."
 - **Stage direction / production cue (verbatim):** [He gives Adrian a proud look.]
-- **Dialogue ? FATHER (verbatim):** "Think about it. Your generation has the opportunity to take everything we've built and carry it even further. Imagine the discoveries you could make, the lives you could improve, and the contributions you could offer to the people."
+- **Dialogue — FATHER (verbatim):** "Think about it. Your generation has the opportunity to take everything we've built and carry it even further. Imagine the discoveries you could make, the lives you could improve, and the contributions you could offer to the people."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "You might even become one of the country's leading researchers!"
+- **Dialogue — MOTHER (verbatim):** "You might even become one of the country's leading researchers!"
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Indeed. And who knows? Perhaps one day you'll be recognized at a national scientific assembly."
+- **Dialogue — FATHER (verbatim):** "Indeed. And who knows? Perhaps one day you'll be recognized at a national scientific assembly."
 - **Stage direction / production cue (verbatim):** [He laughs softly.]
-- **Dialogue ? FATHER (verbatim):** "Perhaps you'll even have the opportunity to meet Big Brother himself."
+- **Dialogue — FATHER (verbatim):** "Perhaps you'll even have the opportunity to meet Big Brother himself."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Big Brother?"
+- **Dialogue — ADRIAN (verbatim):** "Big Brother?"
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Of course! Imagine presenting your work before the very person whose leadership helped establish the conditions that made your accomplishments possible."
+- **Dialogue — FATHER (verbatim):** "Of course! Imagine presenting your work before the very person whose leadership helped establish the conditions that made your accomplishments possible."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Your father would probably be more excited than you!"
+- **Dialogue — MOTHER (verbatim):** "Your father would probably be more excited than you!"
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Naturally! It would be an extraordinary honor."
+- **Dialogue — FATHER (verbatim):** "Naturally! It would be an extraordinary honor."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I'd like that."
+- **Dialogue — ADRIAN (verbatim):** "I'd like that."
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Then work toward it. You have the ability, son. Don't let yourself become distracted from what matters."
+- **Dialogue — FATHER (verbatim):** "Then work toward it. You have the ability, son. Don't let yourself become distracted from what matters."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I'll do my best."
+- **Dialogue — ADRIAN (verbatim):** "I'll do my best."
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "That's all we ask."
+- **Dialogue — FATHER (verbatim):** "That's all we ask."
 - **Stage direction / production cue (verbatim):** [He briefly places a hand on Adrian's shoulder.]
-- **Dialogue ? FATHER (verbatim):** "Your mother and I are proud of you. Just remember that the future belongs to those who are willing to build upon what came before them."
+- **Dialogue — FATHER (verbatim):** "Your mother and I are proud of you. Just remember that the future belongs to those who are willing to build upon what came before them."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Thank you, Father."
+- **Dialogue — ADRIAN (verbatim):** "Thank you, Father."
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Now, finish your breakfast. You'll be late if you keep talking."
+- **Dialogue — MOTHER (verbatim):** "Now, finish your breakfast. You'll be late if you keep talking."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Right. I should probably get going."
+- **Dialogue — ADRIAN (verbatim):** "Right. I should probably get going."
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Have a productive day, son."
+- **Dialogue — FATHER (verbatim):** "Have a productive day, son."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "You too, Father."
+- **Dialogue — ADRIAN (verbatim):** "You too, Father."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian finishes his breakfast.
 - **Stage direction (verbatim):** He picks up the new medication package and examines the instructions once more.
 - **Stage direction (verbatim):** A brief notification appears on his personal device.
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Your morning medication is scheduled. Would you like a reminder regarding its administration?"
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Your morning medication is scheduled. Would you like a reminder regarding its administration?"
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Yes, please."
+- **Dialogue — ADRIAN (verbatim):** "Yes, please."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Certainly. Your medication has been added to your daily routine."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Certainly. Your medication has been added to your daily routine."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Do I need to take it now?"
+- **Dialogue — ADRIAN (verbatim):** "Do I need to take it now?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Your assigned administration schedule recommends taking the first dose with your morning meal. Please follow the enclosed instructions."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Your assigned administration schedule recommends taking the first dose with your morning meal. Please follow the enclosed instructions."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "All right."
+- **Dialogue — ADRIAN (verbatim):** "All right."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian follows the enclosed administration instructions.
 - **Stage direction (verbatim):** He places the medication package into his personal storage compartment.
 - **Stage direction (verbatim):** He collects his school materials and prepares to leave.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Don't forget to message us when you arrive, dear!"
+- **Dialogue — MOTHER (verbatim):** "Don't forget to message us when you arrive, dear!"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I won't. Love you!"
+- **Dialogue — ADRIAN (verbatim):** "I won't. Love you!"
 - **Speaker label (source, verbatim):** MOTHER
-- **Dialogue ? MOTHER (verbatim):** "Love you too!"
+- **Dialogue — MOTHER (verbatim):** "Love you too!"
 - **Speaker label (source, verbatim):** FATHER
-- **Dialogue ? FATHER (verbatim):** "Make us proud!"
+- **Dialogue — FATHER (verbatim):** "Make us proud!"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Always."
+- **Dialogue — ADRIAN (verbatim):** "Always."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian leaves the residence.
 - **Stage direction (verbatim):** The camera remains inside the dining room for a few moments.
@@ -1797,34 +1803,34 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction (verbatim):** The man notices him.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Well, well, well. Look who finally decided to grace us with his presence!"
+- **Dialogue — DR. NAVARRO (verbatim):** "Well, well, well. Look who finally decided to grace us with his presence!"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Good morning, Sir!"
+- **Dialogue — ADRIAN (verbatim):** "Good morning, Sir!"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Ah! There's my beautiful boy!"
+- **Dialogue — DR. NAVARRO (verbatim):** "Ah! There's my beautiful boy!"
 - **Stage direction / production cue (verbatim):** [He approaches Adrian, smiling.]
-- **Dialogue ? DR. NAVARRO (verbatim):** "Come here. Let me have a look at you."
+- **Dialogue — DR. NAVARRO (verbatim):** "Come here. Let me have a look at you."
 - **Speaker label (source, verbatim):** ADRIAN
 - **Stage direction / production cue (verbatim):** [Laughs awkwardly.]
-- **Dialogue ? ADRIAN (verbatim):** "Good morning, Sir."
+- **Dialogue — ADRIAN (verbatim):** "Good morning, Sir."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Look at you! You've grown considerably since junior high. Your family really does have beautiful genes."
+- **Dialogue — DR. NAVARRO (verbatim):** "Look at you! You've grown considerably since junior high. Your family really does have beautiful genes."
 - **Stage direction / production cue (verbatim):** [He briefly examines Adrian's face.]
-- **Dialogue ? DR. NAVARRO (verbatim):** "Your mother must be particularly proud. Such a fine inheritance, both in appearance and intellect. An exceptionally promising combination!"
+- **Dialogue — DR. NAVARRO (verbatim):** "Your mother must be particularly proud. Such a fine inheritance, both in appearance and intellect. An exceptionally promising combination!"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Thank you, Sir. I'll be sure to tell them."
+- **Dialogue — ADRIAN (verbatim):** "Thank you, Sir. I'll be sure to tell them."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Do that! You should always appreciate your parents. Good foundations produce extraordinary results."
+- **Dialogue — DR. NAVARRO (verbatim):** "Do that! You should always appreciate your parents. Good foundations produce extraordinary results."
 - **Stage direction / production cue (verbatim):** [He gives Adrian a friendly pat on the shoulder.]
-- **Dialogue ? DR. NAVARRO (verbatim):** "Now, how has my favorite young researcher been?"
+- **Dialogue — DR. NAVARRO (verbatim):** "Now, how has my favorite young researcher been?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Quite well, Sir. I've been keeping up with my assignments."
+- **Dialogue — ADRIAN (verbatim):** "Quite well, Sir. I've been keeping up with my assignments."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Wonderful! Although I certainly hope you haven't forgotten about your research."
+- **Dialogue — DR. NAVARRO (verbatim):** "Wonderful! Although I certainly hope you haven't forgotten about your research."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Of course not."
+- **Dialogue — ADRIAN (verbatim):** "Of course not."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Excellent. Come, come. I have something to show you."
+- **Dialogue — DR. NAVARRO (verbatim):** "Excellent. Come, come. I have something to show you."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** The adviser gestures toward one of the laboratory displays.
 - **Stage direction (verbatim):** A scientific publication appears on the screen.
@@ -1833,283 +1839,283 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction (verbatim):** The adviser enlarges the relevant section.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Have you seen this?"
+- **Dialogue — DR. NAVARRO (verbatim):** "Have you seen this?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Oh! Is that the publication you mentioned last time?"
+- **Dialogue — ADRIAN (verbatim):** "Oh! Is that the publication you mentioned last time?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Precisely! The research group has continued developing the framework you proposed back in junior high. They've incorporated several of your initial observations into their latest predictive model."
+- **Dialogue — DR. NAVARRO (verbatim):** "Precisely! The research group has continued developing the framework you proposed back in junior high. They've incorporated several of your initial observations into their latest predictive model."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Really? I thought they had already moved on to another methodology."
+- **Dialogue — ADRIAN (verbatim):** "Really? I thought they had already moved on to another methodology."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "On the contrary! Your original framework remains a useful part of their ongoing investigations."
+- **Dialogue — DR. NAVARRO (verbatim):** "On the contrary! Your original framework remains a useful part of their ongoing investigations."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "That's wonderful. I didn't expect it to go that far."
+- **Dialogue — ADRIAN (verbatim):** "That's wonderful. I didn't expect it to go that far."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "And why shouldn't it? You gave them something worth investigating."
+- **Dialogue — DR. NAVARRO (verbatim):** "And why shouldn't it? You gave them something worth investigating."
 - **Stage direction / production cue (verbatim):** [He scrolls through the publication.]
-- **Dialogue ? DR. NAVARRO (verbatim):** "Look here. They even acknowledged your contribution in the preliminary development section."
+- **Dialogue — DR. NAVARRO (verbatim):** "Look here. They even acknowledged your contribution in the preliminary development section."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I see!"
+- **Dialogue — ADRIAN (verbatim):** "I see!"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Not bad for someone who hadn't even entered senior high school at the time, wouldn't you agree?"
+- **Dialogue — DR. NAVARRO (verbatim):** "Not bad for someone who hadn't even entered senior high school at the time, wouldn't you agree?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I suppose I was fortunate to have your guidance, Sir."
+- **Dialogue — ADRIAN (verbatim):** "I suppose I was fortunate to have your guidance, Sir."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Oh, don't be so modest. I merely helped you organize your thoughts. The intellectual contribution was yours."
+- **Dialogue — DR. NAVARRO (verbatim):** "Oh, don't be so modest. I merely helped you organize your thoughts. The intellectual contribution was yours."
 - **Stage direction / production cue (verbatim):** [He smiles.]
-- **Dialogue ? DR. NAVARRO (verbatim):** "Besides, I remember how excited you were when you first presented the idea. You practically refused to leave my office until I had reviewed every single page."
+- **Dialogue — DR. NAVARRO (verbatim):** "Besides, I remember how excited you were when you first presented the idea. You practically refused to leave my office until I had reviewed every single page."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I remember that. I was probably a little too enthusiastic."
+- **Dialogue — ADRIAN (verbatim):** "I remember that. I was probably a little too enthusiastic."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Perhaps!"
+- **Dialogue — DR. NAVARRO (verbatim):** "Perhaps!"
 - **Stage direction / production cue (verbatim):** [He laughs.]
-- **Dialogue ? DR. NAVARRO (verbatim):** "But that's what I liked about you. You weren't particularly concerned with whether something had already been established. You wanted to know whether there was something more to discover."
+- **Dialogue — DR. NAVARRO (verbatim):** "But that's what I liked about you. You weren't particularly concerned with whether something had already been established. You wanted to know whether there was something more to discover."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION — THE RESEARCH MODEL]
 - **Stage direction (verbatim):** The adviser opens the original research document.
 - **Stage direction (verbatim):** A simplified diagram appears on the display.
 - **Speaker label (source, verbatim):** ADAPTIVE RESOURCE DEMAND MODEL
-- **Dialogue ? ADAPTIVE RESOURCE DEMAND MODEL (verbatim):** INITIAL ESTIMATE → NEW OBSERVATIONS → UPDATED PREDICTION
-- **Dialogue ? ADAPTIVE RESOURCE DEMAND MODEL (verbatim):** The model uses historical consumption records, seasonal patterns, and updated measurements to estimate future resource requirements.
-- **Dialogue ? ADAPTIVE RESOURCE DEMAND MODEL (verbatim):** A secondary notation appears.
-- **Dialogue ? ADAPTIVE RESOURCE DEMAND MODEL (verbatim):** STATISTICAL FRAMEWORK: BAYESIAN UPDATING
+- **Dialogue — ADAPTIVE RESOURCE DEMAND MODEL (verbatim):** INITIAL ESTIMATE → NEW OBSERVATIONS → UPDATED PREDICTION
+- **Dialogue — ADAPTIVE RESOURCE DEMAND MODEL (verbatim):** The model uses historical consumption records, seasonal patterns, and updated measurements to estimate future resource requirements.
+- **Dialogue — ADAPTIVE RESOURCE DEMAND MODEL (verbatim):** A secondary notation appears.
+- **Dialogue — ADAPTIVE RESOURCE DEMAND MODEL (verbatim):** STATISTICAL FRAMEWORK: BAYESIAN UPDATING
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Do you remember this part?"
+- **Dialogue — DR. NAVARRO (verbatim):** "Do you remember this part?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Of course. That was the section I had the most difficulty with."
+- **Dialogue — ADRIAN (verbatim):** "Of course. That was the section I had the most difficulty with."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Really? I thought you rather enjoyed it."
+- **Dialogue — DR. NAVARRO (verbatim):** "Really? I thought you rather enjoyed it."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I did. I just couldn't get the predictions to respond properly whenever new observations were introduced."
+- **Dialogue — ADRIAN (verbatim):** "I did. I just couldn't get the predictions to respond properly whenever new observations were introduced."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Ah, yes. Your initial estimates were rather good, but you weren't satisfied with how the model adjusted itself afterward."
+- **Dialogue — DR. NAVARRO (verbatim):** "Ah, yes. Your initial estimates were rather good, but you weren't satisfied with how the model adjusted itself afterward."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Because it kept relying too heavily on the previous estimate."
+- **Dialogue — ADRIAN (verbatim):** "Because it kept relying too heavily on the previous estimate."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Exactly!"
+- **Dialogue — DR. NAVARRO (verbatim):** "Exactly!"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I thought that if the model received new information, it should be able to revise its expectations accordingly."
+- **Dialogue — ADRIAN (verbatim):** "I thought that if the model received new information, it should be able to revise its expectations accordingly."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "And you were right to question that."
+- **Dialogue — DR. NAVARRO (verbatim):** "And you were right to question that."
 - **Stage direction / production cue (verbatim):** [He points toward the diagram.]
-- **Dialogue ? DR. NAVARRO (verbatim):** "Your eventual revision allowed the model to incorporate new observations while accounting for how reliable those observations were. A measurement supported by several consistent records would carry a different weight from an isolated or uncertain reading."
+- **Dialogue — DR. NAVARRO (verbatim):** "Your eventual revision allowed the model to incorporate new observations while accounting for how reliable those observations were. A measurement supported by several consistent records would carry a different weight from an isolated or uncertain reading."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Right. The initial estimate provides a starting point, and the observations update it. The model doesn't simply discard everything it already knows."
+- **Dialogue — ADRIAN (verbatim):** "Right. The initial estimate provides a starting point, and the observations update it. The model doesn't simply discard everything it already knows."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Precisely. It incorporates the new evidence while retaining the information that remains relevant."
+- **Dialogue — DR. NAVARRO (verbatim):** "Precisely. It incorporates the new evidence while retaining the information that remains relevant."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I remember spending weeks trying to make that work."
+- **Dialogue — ADRIAN (verbatim):** "I remember spending weeks trying to make that work."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "And look where it got you! Your work has helped improve the allocation forecasts for several of our resource networks."
+- **Dialogue — DR. NAVARRO (verbatim):** "And look where it got you! Your work has helped improve the allocation forecasts for several of our resource networks."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "That's actually rather exciting."
+- **Dialogue — ADRIAN (verbatim):** "That's actually rather exciting."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Exciting? My dear boy, you should be proud!"
+- **Dialogue — DR. NAVARRO (verbatim):** "Exciting? My dear boy, you should be proud!"
 - **Stage direction / production cue (verbatim):** [He laughs.]
-- **Dialogue ? DR. NAVARRO (verbatim):** "Your contribution is already being used by people who are considerably more experienced than you. That's something worth appreciating."
+- **Dialogue — DR. NAVARRO (verbatim):** "Your contribution is already being used by people who are considerably more experienced than you. That's something worth appreciating."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I am, Sir. I just didn't expect it to become something this significant."
+- **Dialogue — ADRIAN (verbatim):** "I am, Sir. I just didn't expect it to become something this significant."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Well, that's the beauty of scientific development. One person's contribution becomes another person's foundation. Eventually, those foundations become something that benefits everyone."
+- **Dialogue — DR. NAVARRO (verbatim):** "Well, that's the beauty of scientific development. One person's contribution becomes another person's foundation. Eventually, those foundations become something that benefits everyone."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION — THE ELECTRICITY DISTRIBUTION REPORT]
 - **Stage direction (verbatim):** The adviser closes the original research document and opens another report.
 - **Stage direction (verbatim):** A diagram of an interconnected electricity distribution network appears.
 - **Stage direction (verbatim):** Several districts are connected to regional power stations, with different lines indicating distribution routes and projected consumption.
 - **Speaker label (source, verbatim):** ON-SCREEN DISPLAY
-- **Dialogue ? ON-SCREEN DISPLAY (verbatim):** REGIONAL ELECTRICITY DISTRIBUTION — DEMAND FORECASTING
-- **Dialogue ? ON-SCREEN DISPLAY (verbatim):** Research objective: Improve resource allocation through adaptive demand estimation.
-- **Dialogue ? ON-SCREEN DISPLAY (verbatim):** The adviser enlarges one particular district.
-- **Dialogue ? ON-SCREEN DISPLAY (verbatim):** A graph shows a gradual decline in its recorded electricity consumption over several planning cycles.
-- **Dialogue ? ON-SCREEN DISPLAY (verbatim):** DISTRICT 06 — CONSUMPTION TREND
+- **Dialogue — ON-SCREEN DISPLAY (verbatim):** REGIONAL ELECTRICITY DISTRIBUTION — DEMAND FORECASTING
+- **Dialogue — ON-SCREEN DISPLAY (verbatim):** Research objective: Improve resource allocation through adaptive demand estimation.
+- **Dialogue — ON-SCREEN DISPLAY (verbatim):** The adviser enlarges one particular district.
+- **Dialogue — ON-SCREEN DISPLAY (verbatim):** A graph shows a gradual decline in its recorded electricity consumption over several planning cycles.
+- **Dialogue — ON-SCREEN DISPLAY (verbatim):** DISTRICT 06 — CONSUMPTION TREND
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Now, this is one of the applications the research group has been examining. They're currently using the framework to improve electricity distribution forecasts."
+- **Dialogue — DR. NAVARRO (verbatim):** "Now, this is one of the applications the research group has been examining. They're currently using the framework to improve electricity distribution forecasts."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Is this the regional network?"
+- **Dialogue — ADRIAN (verbatim):** "Is this the regional network?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Yes. More specifically, they're looking at discrepancies between projected demand and recorded consumption across several industrial districts."
+- **Dialogue — DR. NAVARRO (verbatim):** "Yes. More specifically, they're looking at discrepancies between projected demand and recorded consumption across several industrial districts."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "What's happening in District Six?"
+- **Dialogue — ADRIAN (verbatim):** "What's happening in District Six?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "That's what I wanted to show you. Its recorded consumption has been consistently lower than the initial forecasts."
+- **Dialogue — DR. NAVARRO (verbatim):** "That's what I wanted to show you. Its recorded consumption has been consistently lower than the initial forecasts."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "How much lower?"
+- **Dialogue — ADRIAN (verbatim):** "How much lower?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Enough to warrant a revision. The model initially interpreted the decline as a reduction in demand and recommended a smaller allocation for the subsequent planning cycle."
+- **Dialogue — DR. NAVARRO (verbatim):** "Enough to warrant a revision. The model initially interpreted the decline as a reduction in demand and recommended a smaller allocation for the subsequent planning cycle."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Did consumption decrease again?"
+- **Dialogue — ADRIAN (verbatim):** "Did consumption decrease again?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Yes. And the same recommendation was carried forward."
+- **Dialogue — DR. NAVARRO (verbatim):** "Yes. And the same recommendation was carried forward."
 - **Stage direction / production cue (verbatim):** [He enlarges the graph.]
-- **Dialogue ? DR. NAVARRO (verbatim):** "At first glance, there's nothing particularly unusual about that. The readings are consistent, the meters have been verified, and the subsequent forecasts appear to reflect the observations accurately."
+- **Dialogue — DR. NAVARRO (verbatim):** "At first glance, there's nothing particularly unusual about that. The readings are consistent, the meters have been verified, and the subsequent forecasts appear to reflect the observations accurately."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Then what's the problem?"
+- **Dialogue — ADRIAN (verbatim):** "Then what's the problem?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "The research team recently discovered that the district had also been operating under a reduced electricity allocation."
+- **Dialogue — DR. NAVARRO (verbatim):** "The research team recently discovered that the district had also been operating under a reduced electricity allocation."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Since when?"
+- **Dialogue — ADRIAN (verbatim):** "Since when?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Three planning cycles ago. Its allocation was reduced after the initial forecasts indicated comparatively low consumption requirements."
+- **Dialogue — DR. NAVARRO (verbatim):** "Three planning cycles ago. Its allocation was reduced after the initial forecasts indicated comparatively low consumption requirements."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "So the district was receiving less electricity."
+- **Dialogue — ADRIAN (verbatim):** "So the district was receiving less electricity."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Correct. Several facilities subsequently adjusted their operating schedules. Some reduced their production hours, while others postponed energy-intensive operations."
+- **Dialogue — DR. NAVARRO (verbatim):** "Correct. Several facilities subsequently adjusted their operating schedules. Some reduced their production hours, while others postponed energy-intensive operations."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Which means their actual consumption went down."
+- **Dialogue — ADRIAN (verbatim):** "Which means their actual consumption went down."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Exactly."
+- **Dialogue — DR. NAVARRO (verbatim):** "Exactly."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Wait. So the model used the lower consumption figures to justify the reduced allocation, but the reduced allocation was also what caused consumption to go down?"
+- **Dialogue — ADRIAN (verbatim):** "Wait. So the model used the lower consumption figures to justify the reduced allocation, but the reduced allocation was also what caused consumption to go down?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "That's the difficulty. The previous allocation influenced the observations used to produce the next estimate."
+- **Dialogue — DR. NAVARRO (verbatim):** "That's the difficulty. The previous allocation influenced the observations used to produce the next estimate."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "But the recorded consumption is accurate, isn't it?"
+- **Dialogue — ADRIAN (verbatim):** "But the recorded consumption is accurate, isn't it?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Yes. The meters weren't malfunctioning, and the reports weren't fabricated. They accurately represented how much electricity the district consumed."
+- **Dialogue — DR. NAVARRO (verbatim):** "Yes. The meters weren't malfunctioning, and the reports weren't fabricated. They accurately represented how much electricity the district consumed."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Just not how much it needed."
+- **Dialogue — ADRIAN (verbatim):** "Just not how much it needed."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Precisely. The model was treating observed consumption as a sufficiently complete representation of demand. It didn't adequately account for the possibility that consumption itself had been restricted by the available allocation."
+- **Dialogue — DR. NAVARRO (verbatim):** "Precisely. The model was treating observed consumption as a sufficiently complete representation of demand. It didn't adequately account for the possibility that consumption itself had been restricted by the available allocation."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "So it was answering the wrong question?"
+- **Dialogue — ADRIAN (verbatim):** "So it was answering the wrong question?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Not quite. It was answering the question its inputs allowed it to answer. The difficulty was that we were interpreting the result as something more comprehensive than what had actually been measured."
+- **Dialogue — DR. NAVARRO (verbatim):** "Not quite. It was answering the question its inputs allowed it to answer. The difficulty was that we were interpreting the result as something more comprehensive than what had actually been measured."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** The adviser opens another report.
 - **Stage direction (verbatim):** Several records appear alongside the district's electricity consumption figures.
 - **Speaker label (source, verbatim):** ADDITIONAL OBSERVATIONS
-- **Dialogue ? ADDITIONAL OBSERVATIONS (verbatim):** Deferred production hours
-- **Dialogue ? ADDITIONAL OBSERVATIONS (verbatim):** Unfulfilled electricity requests
-- **Dialogue ? ADDITIONAL OBSERVATIONS (verbatim):** Machinery downtime
-- **Dialogue ? ADDITIONAL OBSERVATIONS (verbatim):** Postponed manufacturing schedules
-- **Dialogue ? ADDITIONAL OBSERVATIONS (verbatim):** Recorded production delays
+- **Dialogue — ADDITIONAL OBSERVATIONS (verbatim):** Deferred production hours
+- **Dialogue — ADDITIONAL OBSERVATIONS (verbatim):** Unfulfilled electricity requests
+- **Dialogue — ADDITIONAL OBSERVATIONS (verbatim):** Machinery downtime
+- **Dialogue — ADDITIONAL OBSERVATIONS (verbatim):** Postponed manufacturing schedules
+- **Dialogue — ADDITIONAL OBSERVATIONS (verbatim):** Recorded production delays
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "The research team began examining information that had not been sufficiently incorporated into the previous forecasts."
+- **Dialogue — DR. NAVARRO (verbatim):** "The research team began examining information that had not been sufficiently incorporated into the previous forecasts."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Unfulfilled requests?"
+- **Dialogue — ADRIAN (verbatim):** "Unfulfilled requests?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Among other things. Several facilities had requested additional electricity during their previous operating cycles. Those requests were recorded separately from actual consumption."
+- **Dialogue — DR. NAVARRO (verbatim):** "Among other things. Several facilities had requested additional electricity during their previous operating cycles. Those requests were recorded separately from actual consumption."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Why weren't they included in the original model?"
+- **Dialogue — ADRIAN (verbatim):** "Why weren't they included in the original model?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "They weren't considered sufficiently reliable indicators of actual demand. A request doesn't necessarily mean that the electricity would have been used productively. Some may reflect temporary requirements, while others may simply be inaccurate projections."
+- **Dialogue — DR. NAVARRO (verbatim):** "They weren't considered sufficiently reliable indicators of actual demand. A request doesn't necessarily mean that the electricity would have been used productively. Some may reflect temporary requirements, while others may simply be inaccurate projections."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "So they only considered verified consumption."
+- **Dialogue — ADRIAN (verbatim):** "So they only considered verified consumption."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Yes. Which was reasonable under the original assumptions. However, the newer investigation suggests those assumptions were insufficient for this particular situation."
+- **Dialogue — DR. NAVARRO (verbatim):** "Yes. Which was reasonable under the original assumptions. However, the newer investigation suggests those assumptions were insufficient for this particular situation."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Because the district couldn't consume more electricity even if it needed it."
+- **Dialogue — ADRIAN (verbatim):** "Because the district couldn't consume more electricity even if it needed it."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "That's one possibility. The reduced allocation may have constrained its operations to such an extent that actual consumption no longer represented its underlying requirements."
+- **Dialogue — DR. NAVARRO (verbatim):** "That's one possibility. The reduced allocation may have constrained its operations to such an extent that actual consumption no longer represented its underlying requirements."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Then the next forecast would keep reinforcing the previous allocation."
+- **Dialogue — ADRIAN (verbatim):** "Then the next forecast would keep reinforcing the previous allocation."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Exactly. The model was updating as intended, but it was updating from information that didn't adequately account for the conditions under which those measurements were produced."
+- **Dialogue — DR. NAVARRO (verbatim):** "Exactly. The model was updating as intended, but it was updating from information that didn't adequately account for the conditions under which those measurements were produced."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian examines the graph again.
 - **Stage direction (verbatim):** He moves his finger along the descending line.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "That's rather dangerous."
+- **Dialogue — ADRIAN (verbatim):** "That's rather dangerous."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "It can be, depending on the application."
+- **Dialogue — DR. NAVARRO (verbatim):** "It can be, depending on the application."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Because the forecast affects the allocation, and the allocation affects the next set of observations."
+- **Dialogue — ADRIAN (verbatim):** "Because the forecast affects the allocation, and the allocation affects the next set of observations."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Precisely. The two processes influence one another."
+- **Dialogue — DR. NAVARRO (verbatim):** "Precisely. The two processes influence one another."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Then the model might keep recommending the same thing, even if the district actually needs more electricity."
+- **Dialogue — ADRIAN (verbatim):** "Then the model might keep recommending the same thing, even if the district actually needs more electricity."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "That's what the researchers are trying to establish."
+- **Dialogue — DR. NAVARRO (verbatim):** "That's what the researchers are trying to establish."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "How are they going to do that?"
+- **Dialogue — ADRIAN (verbatim):** "How are they going to do that?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "They're examining the unfulfilled requests alongside the production records. They're also considering a temporary increase in the district's allocation to determine whether its consumption and output respond accordingly."
+- **Dialogue — DR. NAVARRO (verbatim):** "They're examining the unfulfilled requests alongside the production records. They're also considering a temporary increase in the district's allocation to determine whether its consumption and output respond accordingly."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "So they can compare the results."
+- **Dialogue — ADRIAN (verbatim):** "So they can compare the results."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Yes. It would provide additional information about demand under less restrictive conditions. Naturally, any adjustment has to be evaluated against the requirements of the other districts."
+- **Dialogue — DR. NAVARRO (verbatim):** "Yes. It would provide additional information about demand under less restrictive conditions. Naturally, any adjustment has to be evaluated against the requirements of the other districts."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Because the additional supply has to come from somewhere."
+- **Dialogue — ADRIAN (verbatim):** "Because the additional supply has to come from somewhere."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "That's correct. We can't simply increase one allocation without considering the wider network."
+- **Dialogue — DR. NAVARRO (verbatim):** "That's correct. We can't simply increase one allocation without considering the wider network."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Have they decided whether to proceed?"
+- **Dialogue — ADRIAN (verbatim):** "Have they decided whether to proceed?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "The proposal is still being reviewed. The research team wants to establish whether the additional information is sufficiently reliable before recommending a larger adjustment."
+- **Dialogue — DR. NAVARRO (verbatim):** "The proposal is still being reviewed. The research team wants to establish whether the additional information is sufficiently reliable before recommending a larger adjustment."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** The adviser opens the model's revised framework.
 - **Speaker label (source, verbatim):** REVISED DEMAND ESTIMATION
-- **Dialogue ? REVISED DEMAND ESTIMATION (verbatim):** Historical consumption
-- **Dialogue ? REVISED DEMAND ESTIMATION (verbatim):** Current allocation
-- **Dialogue ? REVISED DEMAND ESTIMATION (verbatim):** Unfulfilled demand
-- **Dialogue ? REVISED DEMAND ESTIMATION (verbatim):** Deferred production
-- **Dialogue ? REVISED DEMAND ESTIMATION (verbatim):** Verified operating requirements
-- **Dialogue ? REVISED DEMAND ESTIMATION (verbatim):** ↓
+- **Dialogue — REVISED DEMAND ESTIMATION (verbatim):** Historical consumption
+- **Dialogue — REVISED DEMAND ESTIMATION (verbatim):** Current allocation
+- **Dialogue — REVISED DEMAND ESTIMATION (verbatim):** Unfulfilled demand
+- **Dialogue — REVISED DEMAND ESTIMATION (verbatim):** Deferred production
+- **Dialogue — REVISED DEMAND ESTIMATION (verbatim):** Verified operating requirements
+- **Dialogue — REVISED DEMAND ESTIMATION (verbatim):** ↓
 - **Speaker label (source, verbatim):** UPDATED DEMAND ESTIMATE
-- **Dialogue ? UPDATED DEMAND ESTIMATE (verbatim):** Adrian studies the diagram.
+- **Dialogue — UPDATED DEMAND ESTIMATE (verbatim):** Adrian studies the diagram.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "So they're trying to distinguish between what the district actually consumed and what it would have consumed if the supply hadn't been restricted."
+- **Dialogue — ADRIAN (verbatim):** "So they're trying to distinguish between what the district actually consumed and what it would have consumed if the supply hadn't been restricted."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Exactly. That distinction is important."
+- **Dialogue — DR. NAVARRO (verbatim):** "Exactly. That distinction is important."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "And the new information will be incorporated into the estimate?"
+- **Dialogue — ADRIAN (verbatim):** "And the new information will be incorporated into the estimate?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Provided it passes the necessary verification. The model can then account for more than recorded consumption alone."
+- **Dialogue — DR. NAVARRO (verbatim):** "Provided it passes the necessary verification. The model can then account for more than recorded consumption alone."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Would that mean changing the initial assumptions?"
+- **Dialogue — ADRIAN (verbatim):** "Would that mean changing the initial assumptions?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Some of them, yes. The researchers are examining whether the model should explicitly account for allocation constraints when interpreting historical consumption."
+- **Dialogue — DR. NAVARRO (verbatim):** "Some of them, yes. The researchers are examining whether the model should explicitly account for allocation constraints when interpreting historical consumption."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "That makes sense."
+- **Dialogue — ADRIAN (verbatim):** "That makes sense."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "It does. And this is precisely why we shouldn't treat predictive models as finished products. Their reliability depends not only on the quality of the information they receive, but also on whether the assumptions behind their design remain appropriate."
+- **Dialogue — DR. NAVARRO (verbatim):** "It does. And this is precisely why we shouldn't treat predictive models as finished products. Their reliability depends not only on the quality of the information they receive, but also on whether the assumptions behind their design remain appropriate."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "So even if the observations are accurate, the conclusion can still be misleading."
+- **Dialogue — ADRIAN (verbatim):** "So even if the observations are accurate, the conclusion can still be misleading."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Correct. Accuracy of measurement and validity of interpretation are related, but they aren't quite the same thing."
+- **Dialogue — DR. NAVARRO (verbatim):** "Correct. Accuracy of measurement and validity of interpretation are related, but they aren't quite the same thing."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I like that."
+- **Dialogue — ADRIAN (verbatim):** "I like that."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "I thought you might."
+- **Dialogue — DR. NAVARRO (verbatim):** "I thought you might."
 - **Stage direction / production cue (verbatim):** [He chuckles.]
-- **Dialogue ? DR. NAVARRO (verbatim):** "Your old project is still teaching you a few things, isn't it?"
+- **Dialogue — DR. NAVARRO (verbatim):** "Your old project is still teaching you a few things, isn't it?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Apparently."
+- **Dialogue — ADRIAN (verbatim):** "Apparently."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** The adviser closes the report.
 - **Stage direction (verbatim):** Adrian continues examining the revised model.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Sir, does that mean the original system failed?"
+- **Dialogue — ADRIAN (verbatim):** "Sir, does that mean the original system failed?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Not necessarily. I wouldn't describe it that way."
+- **Dialogue — DR. NAVARRO (verbatim):** "Not necessarily. I wouldn't describe it that way."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "But it kept producing the same recommendation."
+- **Dialogue — ADRIAN (verbatim):** "But it kept producing the same recommendation."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Because it was operating according to its original assumptions. Once the researchers identified a limitation in those assumptions, the issue was brought forward for review."
+- **Dialogue — DR. NAVARRO (verbatim):** "Because it was operating according to its original assumptions. Once the researchers identified a limitation in those assumptions, the issue was brought forward for review."
 - **Stage direction / production cue (verbatim):** [He gestures toward the revised framework.]
-- **Dialogue ? DR. NAVARRO (verbatim):** "That's exactly what the monitoring and review procedures are designed to accomplish. The system doesn't become unreliable simply because a limitation has been identified. Its reliability also depends on its ability to recognize and address those limitations."
+- **Dialogue — DR. NAVARRO (verbatim):** "That's exactly what the monitoring and review procedures are designed to accomplish. The system doesn't become unreliable simply because a limitation has been identified. Its reliability also depends on its ability to recognize and address those limitations."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "So the problem was with the model's assumptions, not necessarily the system itself."
+- **Dialogue — ADRIAN (verbatim):** "So the problem was with the model's assumptions, not necessarily the system itself."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "That's a more accurate way of putting it."
+- **Dialogue — DR. NAVARRO (verbatim):** "That's a more accurate way of putting it."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I wasn't suggesting that we shouldn't rely on the system, Sir. I actually think it's rather impressive that the discrepancy was identified at all. Without the additional monitoring and records, the research team might not have noticed what was happening."
+- **Dialogue — ADRIAN (verbatim):** "I wasn't suggesting that we shouldn't rely on the system, Sir. I actually think it's rather impressive that the discrepancy was identified at all. Without the additional monitoring and records, the research team might not have noticed what was happening."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Exactly!"
+- **Dialogue — DR. NAVARRO (verbatim):** "Exactly!"
 - **Stage direction / production cue (verbatim):** [He smiles approvingly.]
-- **Dialogue ? DR. NAVARRO (verbatim):** "That's what I wanted you to recognize. These systems are not designed to operate without supervision or revision. They're developed to improve as our understanding improves. The fact that the researchers identified the problem is an indication that the review process is functioning."
+- **Dialogue — DR. NAVARRO (verbatim):** "That's what I wanted you to recognize. These systems are not designed to operate without supervision or revision. They're developed to improve as our understanding improves. The fact that the researchers identified the problem is an indication that the review process is functioning."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I understand. I just think it's interesting that the measurements could be accurate while still giving us an incomplete picture."
+- **Dialogue — ADRIAN (verbatim):** "I understand. I just think it's interesting that the measurements could be accurate while still giving us an incomplete picture."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "And that's a perfectly reasonable observation. We should be confident in our methods, but confidence shouldn't prevent us from examining their limitations."
+- **Dialogue — DR. NAVARRO (verbatim):** "And that's a perfectly reasonable observation. We should be confident in our methods, but confidence shouldn't prevent us from examining their limitations."
 - **Stage direction / production cue (verbatim):** [He closes the report.]
-- **Dialogue ? DR. NAVARRO (verbatim):** "There's no contradiction between trusting a system and continuing to improve it."
+- **Dialogue — DR. NAVARRO (verbatim):** "There's no contradiction between trusting a system and continuing to improve it."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Right."
+- **Dialogue — ADRIAN (verbatim):** "Right."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION — THE CONVERSATION SHIFTS]
 - **Stage direction (verbatim):** The adviser opens another document.
 - **Stage direction (verbatim):** Adrian glances at the report before speaking again.
@@ -2117,100 +2123,100 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction (verbatim):** For a moment, he appears to be considering whether to bring something up.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Sir?"
+- **Dialogue — ADRIAN (verbatim):** "Sir?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Hm?"
+- **Dialogue — DR. NAVARRO (verbatim):** "Hm?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Can I ask you something about the way those standards are established?"
+- **Dialogue — ADRIAN (verbatim):** "Can I ask you something about the way those standards are established?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Certainly. Which standards?"
+- **Dialogue — DR. NAVARRO (verbatim):** "Certainly. Which standards?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "The ones used to determine whether an observation is acceptable or requires further intervention."
+- **Dialogue — ADRIAN (verbatim):** "The ones used to determine whether an observation is acceptable or requires further intervention."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Well, that depends on the field. But generally, standards are developed through accumulated research, verified observations, and institutional review."
+- **Dialogue — DR. NAVARRO (verbatim):** "Well, that depends on the field. But generally, standards are developed through accumulated research, verified observations, and institutional review."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "So they're based on what has already been established."
+- **Dialogue — ADRIAN (verbatim):** "So they're based on what has already been established."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Among other things. Existing research provides a foundation, but standards are also revised when additional evidence warrants it."
+- **Dialogue — DR. NAVARRO (verbatim):** "Among other things. Existing research provides a foundation, but standards are also revised when additional evidence warrants it."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "How do they decide that an observation is outside the acceptable range in the first place?"
+- **Dialogue — ADRIAN (verbatim):** "How do they decide that an observation is outside the acceptable range in the first place?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Through predefined criteria. The relevant institutions establish thresholds based on the available evidence and the requirements of the system being evaluated."
+- **Dialogue — DR. NAVARRO (verbatim):** "Through predefined criteria. The relevant institutions establish thresholds based on the available evidence and the requirements of the system being evaluated."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "And if something falls outside those thresholds?"
+- **Dialogue — ADRIAN (verbatim):** "And if something falls outside those thresholds?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Then it is examined to determine whether the deviation is significant, whether it indicates a potential problem, or whether the existing criteria require adjustment."
+- **Dialogue — DR. NAVARRO (verbatim):** "Then it is examined to determine whether the deviation is significant, whether it indicates a potential problem, or whether the existing criteria require adjustment."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Even if it has been classified that way for a long time?"
+- **Dialogue — ADRIAN (verbatim):** "Even if it has been classified that way for a long time?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Of course. The duration of a classification doesn't automatically make it correct. But neither does its age make it invalid. We still need sufficient evidence before revising an established standard."
+- **Dialogue — DR. NAVARRO (verbatim):** "Of course. The duration of a classification doesn't automatically make it correct. But neither does its age make it invalid. We still need sufficient evidence before revising an established standard."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Right."
+- **Dialogue — ADRIAN (verbatim):** "Right."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian looks back at the research report.
   - **Expression/action cue supported by this direction:** source wording above
 - **Stage direction (verbatim):** He pauses, then asks another question.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Does that work the same way in medical assessments?"
+- **Dialogue — ADRIAN (verbatim):** "Does that work the same way in medical assessments?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "In what sense?"
+- **Dialogue — DR. NAVARRO (verbatim):** "In what sense?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "The criteria. The classifications. The way specialists determine whether something falls within an acceptable developmental range."
+- **Dialogue — ADRIAN (verbatim):** "The criteria. The classifications. The way specialists determine whether something falls within an acceptable developmental range."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Broadly, yes. Medical assessments also rely on established measurements, documented outcomes, and carefully developed standards. Of course, the specific methods differ considerably."
+- **Dialogue — DR. NAVARRO (verbatim):** "Broadly, yes. Medical assessments also rely on established measurements, documented outcomes, and carefully developed standards. Of course, the specific methods differ considerably."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "So if a condition is identified, the specialists compare it against established developmental standards?"
+- **Dialogue — ADRIAN (verbatim):** "So if a condition is identified, the specialists compare it against established developmental standards?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Yes. They consider the nature of the condition, its documented effects, the likelihood of complications, and the relevant clinical findings."
+- **Dialogue — DR. NAVARRO (verbatim):** "Yes. They consider the nature of the condition, its documented effects, the likelihood of complications, and the relevant clinical findings."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "And the recommendation depends on how far it deviates from those standards?"
+- **Dialogue — ADRIAN (verbatim):** "And the recommendation depends on how far it deviates from those standards?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Not exclusively. The severity of the anticipated complications and the available medical options also matter."
+- **Dialogue — DR. NAVARRO (verbatim):** "Not exclusively. The severity of the anticipated complications and the available medical options also matter."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I see."
+- **Dialogue — ADRIAN (verbatim):** "I see."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** The adviser looks at him.
   - **Expression/action cue supported by this direction:** source wording above
 - **Stage direction (verbatim):** Adrian appears to be choosing his words carefully.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Would the assessment also consider circumstances that aren't necessarily reflected in the measurements?"
+- **Dialogue — ADRIAN (verbatim):** "Would the assessment also consider circumstances that aren't necessarily reflected in the measurements?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Such as?"
+- **Dialogue — DR. NAVARRO (verbatim):** "Such as?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Things that might affect how the individual actually experiences their condition. Things that are difficult to establish beforehand."
+- **Dialogue — ADRIAN (verbatim):** "Things that might affect how the individual actually experiences their condition. Things that are difficult to establish beforehand."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Well, medical assessments have limitations. They can establish developmental indicators and project likely outcomes, but they cannot determine every aspect of an individual's future."
+- **Dialogue — DR. NAVARRO (verbatim):** "Well, medical assessments have limitations. They can establish developmental indicators and project likely outcomes, but they cannot determine every aspect of an individual's future."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Then what happens to the things they can't establish?"
+- **Dialogue — ADRIAN (verbatim):** "Then what happens to the things they can't establish?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "They are acknowledged as uncertainties. Specialists must distinguish between what the evidence supports and what remains hypothetical."
+- **Dialogue — DR. NAVARRO (verbatim):** "They are acknowledged as uncertainties. Specialists must distinguish between what the evidence supports and what remains hypothetical."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "But do those uncertainties still factor into the decision?"
+- **Dialogue — ADRIAN (verbatim):** "But do those uncertainties still factor into the decision?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "They do, although they cannot necessarily carry the same weight as documented clinical findings."
+- **Dialogue — DR. NAVARRO (verbatim):** "They do, although they cannot necessarily carry the same weight as documented clinical findings."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Even if they're important?"
+- **Dialogue — ADRIAN (verbatim):** "Even if they're important?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Importance and verifiability are different considerations, my boy. Something may be important without being sufficiently established for a medical recommendation."
+- **Dialogue — DR. NAVARRO (verbatim):** "Importance and verifiability are different considerations, my boy. Something may be important without being sufficiently established for a medical recommendation."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian nods.
   - **Expression/action cue supported by this direction:** source wording above
 - **Stage direction (verbatim):** He looks down at his notebook.
   - **Expression/action cue supported by this direction:** source wording above
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Then would it be fair to say that the decision is based mainly on what can be established?"
+- **Dialogue — ADRIAN (verbatim):** "Then would it be fair to say that the decision is based mainly on what can be established?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "That would be a reasonable description. Decisions of this nature must rely on the most reliable information available."
+- **Dialogue — DR. NAVARRO (verbatim):** "That would be a reasonable description. Decisions of this nature must rely on the most reliable information available."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "And the standards are established by the medical institutions."
+- **Dialogue — ADRIAN (verbatim):** "And the standards are established by the medical institutions."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Yes, through research, professional review, and the appropriate regulatory procedures."
+- **Dialogue — DR. NAVARRO (verbatim):** "Yes, through research, professional review, and the appropriate regulatory procedures."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "So the family receives the assessment, and the specialists provide the recommendation."
+- **Dialogue — ADRIAN (verbatim):** "So the family receives the assessment, and the specialists provide the recommendation."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Correct. The family is given the relevant findings and options, while the specialists provide the medical guidance necessary for an informed decision."
+- **Dialogue — DR. NAVARRO (verbatim):** "Correct. The family is given the relevant findings and options, while the specialists provide the medical guidance necessary for an informed decision."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** A short silence follows.
 - **Stage direction (verbatim):** The adviser closes his device.
@@ -2218,225 +2224,225 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
   - **Expression/action cue supported by this direction:** source wording above
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "May I ask you something?"
+- **Dialogue — DR. NAVARRO (verbatim):** "May I ask you something?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Of course, Sir."
+- **Dialogue — ADRIAN (verbatim):** "Of course, Sir."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Is there a particular assessment you've been reading about?"
+- **Dialogue — DR. NAVARRO (verbatim):** "Is there a particular assessment you've been reading about?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Not really. I was just curious."
+- **Dialogue — ADRIAN (verbatim):** "Not really. I was just curious."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "All right."
+- **Dialogue — DR. NAVARRO (verbatim):** "All right."
 - **Stage direction / production cue (verbatim):** [He gives a small smile.]
-- **Dialogue ? DR. NAVARRO (verbatim):** "But you've been asking rather specific questions about prenatal classifications, developmental standards, and the recommendations that follow from them."
+- **Dialogue — DR. NAVARRO (verbatim):** "But you've been asking rather specific questions about prenatal classifications, developmental standards, and the recommendations that follow from them."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I suppose I have."
+- **Dialogue — ADRIAN (verbatim):** "I suppose I have."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "You're usually more interested in the predictive methodology itself. This seems to concern something beyond the technical assessment."
+- **Dialogue — DR. NAVARRO (verbatim):** "You're usually more interested in the predictive methodology itself. This seems to concern something beyond the technical assessment."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Well..."
+- **Dialogue — ADRIAN (verbatim):** "Well..."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian hesitates.
 - **Stage direction (verbatim):** The adviser studies him for a moment.
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Is this about the preventive prenatal intervention you mentioned?"
+- **Dialogue — DR. NAVARRO (verbatim):** "Is this about the preventive prenatal intervention you mentioned?"
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian looks up.
   - **Expression/action cue supported by this direction:** source wording above
 - **Stage direction (verbatim):** He is briefly caught off guard.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "...Yes, Sir."
+- **Dialogue — ADRIAN (verbatim):** "...Yes, Sir."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Ah."
+- **Dialogue — DR. NAVARRO (verbatim):** "Ah."
 - **Stage direction / production cue (verbatim):** [He leans back in his chair.]
-- **Dialogue ? DR. NAVARRO (verbatim):** "I thought as much."
+- **Dialogue — DR. NAVARRO (verbatim):** "I thought as much."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I'm sorry. I didn't mean to make the conversation uncomfortable."
+- **Dialogue — ADRIAN (verbatim):** "I'm sorry. I didn't mean to make the conversation uncomfortable."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Oh, don't be. I'd rather you ask directly than spend the entire morning trying to approach the subject indirectly."
+- **Dialogue — DR. NAVARRO (verbatim):** "Oh, don't be. I'd rather you ask directly than spend the entire morning trying to approach the subject indirectly."
 - **Stage direction / production cue (verbatim):** [He smiles gently.]
-- **Dialogue ? DR. NAVARRO (verbatim):** "Is this about someone close to you?"
+- **Dialogue — DR. NAVARRO (verbatim):** "Is this about someone close to you?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Yes. Xyra told me about what happened to her younger brother."
+- **Dialogue — ADRIAN (verbatim):** "Yes. Xyra told me about what happened to her younger brother."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "I see."
+- **Dialogue — DR. NAVARRO (verbatim):** "I see."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "They found an additional chromosome during the prenatal assessment. The specialists projected significant developmental difficulties, and they recommended the intervention. Her parents agreed, and the pregnancy was concluded."
+- **Dialogue — ADRIAN (verbatim):** "They found an additional chromosome during the prenatal assessment. The specialists projected significant developmental difficulties, and they recommended the intervention. Her parents agreed, and the pregnancy was concluded."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "And you've been thinking about it since then?"
+- **Dialogue — DR. NAVARRO (verbatim):** "And you've been thinking about it since then?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Yes."
+- **Dialogue — ADRIAN (verbatim):** "Yes."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "What specifically has been troubling you?"
+- **Dialogue — DR. NAVARRO (verbatim):** "What specifically has been troubling you?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I think it's how everyone seemed to understand what happened. Her parents accepted the recommendation, and she agreed with them. She said it was the most responsible decision."
+- **Dialogue — ADRIAN (verbatim):** "I think it's how everyone seemed to understand what happened. Her parents accepted the recommendation, and she agreed with them. She said it was the most responsible decision."
 - **Stage direction / production cue (verbatim):** [He looks down.]
-- **Dialogue ? ADRIAN (verbatim):** "I asked her what her brother might have been like. Whether he would have looked like their mother, whether he might have had her eyes, or whether he would have liked the same things she did."
+- **Dialogue — ADRIAN (verbatim):** "I asked her what her brother might have been like. Whether he would have looked like their mother, whether he might have had her eyes, or whether he would have liked the same things she did."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "And what did she say?"
+- **Dialogue — DR. NAVARRO (verbatim):** "And what did she say?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "That those things couldn't be established through a prenatal assessment."
+- **Dialogue — ADRIAN (verbatim):** "That those things couldn't be established through a prenatal assessment."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Which is correct."
+- **Dialogue — DR. NAVARRO (verbatim):** "Which is correct."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I know. But she said there was no reason to think about them."
+- **Dialogue — ADRIAN (verbatim):** "I know. But she said there was no reason to think about them."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** The adviser listens.
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "She didn't even give him a name. She said they had agreed to wait until the assessment was complete before making any personal preparations."
+- **Dialogue — ADRIAN (verbatim):** "She didn't even give him a name. She said they had agreed to wait until the assessment was complete before making any personal preparations."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "I see."
+- **Dialogue — DR. NAVARRO (verbatim):** "I see."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I understand why the specialists made their recommendation. I know what the assessment was looking for. But I keep thinking about how everything they knew about him came from that assessment."
+- **Dialogue — ADRIAN (verbatim):** "I understand why the specialists made their recommendation. I know what the assessment was looking for. But I keep thinking about how everything they knew about him came from that assessment."
 - **Stage direction / production cue (verbatim):** [He pauses.]
-- **Dialogue ? ADRIAN (verbatim):** "His condition. His projected development. The medical support he might need. Even the reason why the procedure was considered necessary."
+- **Dialogue — ADRIAN (verbatim):** "His condition. His projected development. The medical support he might need. Even the reason why the procedure was considered necessary."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Well, that is the information the assessment was designed to establish."
+- **Dialogue — DR. NAVARRO (verbatim):** "Well, that is the information the assessment was designed to establish."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Yes, Sir. But is that everything that matters?"
+- **Dialogue — ADRIAN (verbatim):** "Yes, Sir. But is that everything that matters?"
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** The adviser considers his response.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Of course not. A medical assessment isn't intended to describe every aspect of an individual's existence. It evaluates particular conditions and the consequences associated with them."
+- **Dialogue — DR. NAVARRO (verbatim):** "Of course not. A medical assessment isn't intended to describe every aspect of an individual's existence. It evaluates particular conditions and the consequences associated with them."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Then how can it be enough to make a decision like that?"
+- **Dialogue — ADRIAN (verbatim):** "Then how can it be enough to make a decision like that?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Because the decision isn't based on a single measurement. Specialists consider the condition, its documented outcomes, the likelihood of significant complications, and the anticipated support requirements. The family is also provided with the relevant findings before proceeding."
+- **Dialogue — DR. NAVARRO (verbatim):** "Because the decision isn't based on a single measurement. Specialists consider the condition, its documented outcomes, the likelihood of significant complications, and the anticipated support requirements. The family is also provided with the relevant findings before proceeding."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "But they still don't know what the child's life would have been like."
+- **Dialogue — ADRIAN (verbatim):** "But they still don't know what the child's life would have been like."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "No. Not in its entirety."
+- **Dialogue — DR. NAVARRO (verbatim):** "No. Not in its entirety."
 - **Stage direction / production cue (verbatim):** [He pauses.]
-- **Dialogue ? DR. NAVARRO (verbatim):** "But preventive decisions cannot require knowledge of every possible future. If that were the standard, very few preventive measures could ever be undertaken."
+- **Dialogue — DR. NAVARRO (verbatim):** "But preventive decisions cannot require knowledge of every possible future. If that were the standard, very few preventive measures could ever be undertaken."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I understand that."
+- **Dialogue — ADRIAN (verbatim):** "I understand that."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Do you believe the assessment was inaccurate?"
+- **Dialogue — DR. NAVARRO (verbatim):** "Do you believe the assessment was inaccurate?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "No, Sir. I don't have any reason to believe that."
+- **Dialogue — ADRIAN (verbatim):** "No, Sir. I don't have any reason to believe that."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Then perhaps we should distinguish between questioning the accuracy of the assessment and questioning the decision made with its findings."
+- **Dialogue — DR. NAVARRO (verbatim):** "Then perhaps we should distinguish between questioning the accuracy of the assessment and questioning the decision made with its findings."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "That's what I've been trying to understand."
+- **Dialogue — ADRIAN (verbatim):** "That's what I've been trying to understand."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "And that's a reasonable distinction. The medical findings can be accurate while the decision still requires consideration of the circumstances surrounding it."
+- **Dialogue — DR. NAVARRO (verbatim):** "And that's a reasonable distinction. The medical findings can be accurate while the decision still requires consideration of the circumstances surrounding it."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "But the decision was already made."
+- **Dialogue — ADRIAN (verbatim):** "But the decision was already made."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Yes. The family received the recommendation and decided to proceed."
+- **Dialogue — DR. NAVARRO (verbatim):** "Yes. The family received the recommendation and decided to proceed."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "So someone else decides what's best for the child."
+- **Dialogue — ADRIAN (verbatim):** "So someone else decides what's best for the child."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "In circumstances where the individual cannot make that decision, the family and the qualified specialists have responsibilities. Their decisions must be guided by established medical and ethical standards."
+- **Dialogue — DR. NAVARRO (verbatim):** "In circumstances where the individual cannot make that decision, the family and the qualified specialists have responsibilities. Their decisions must be guided by established medical and ethical standards."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "And those standards are based on what can be established."
+- **Dialogue — ADRIAN (verbatim):** "And those standards are based on what can be established."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Among other considerations, yes."
+- **Dialogue — DR. NAVARRO (verbatim):** "Among other considerations, yes."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian looks toward the research display.
   - **Expression/action cue supported by this direction:** source wording above
 - **Stage direction (verbatim):** The earlier electricity report is still visible in a minimized window.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Sir, can I ask something else?"
+- **Dialogue — ADRIAN (verbatim):** "Sir, can I ask something else?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Certainly."
+- **Dialogue — DR. NAVARRO (verbatim):** "Certainly."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Suppose the assessment identifies a condition accurately. But because of that classification, everyone begins understanding the individual primarily through the difficulties associated with it."
+- **Dialogue — ADRIAN (verbatim):** "Suppose the assessment identifies a condition accurately. But because of that classification, everyone begins understanding the individual primarily through the difficulties associated with it."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "That's possible, although I wouldn't say the classification itself necessarily produces that outcome."
+- **Dialogue — DR. NAVARRO (verbatim):** "That's possible, although I wouldn't say the classification itself necessarily produces that outcome."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "But it affects what people expect."
+- **Dialogue — ADRIAN (verbatim):** "But it affects what people expect."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Naturally. Classifications help us understand conditions and anticipate requirements. They also allow specialists and families to prepare appropriate support."
+- **Dialogue — DR. NAVARRO (verbatim):** "Naturally. Classifications help us understand conditions and anticipate requirements. They also allow specialists and families to prepare appropriate support."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "But what if it becomes the only thing they see?"
+- **Dialogue — ADRIAN (verbatim):** "But what if it becomes the only thing they see?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Then their understanding would be incomplete. A classification is meant to describe a particular condition, not an entire individual."
+- **Dialogue — DR. NAVARRO (verbatim):** "Then their understanding would be incomplete. A classification is meant to describe a particular condition, not an entire individual."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Then why does it seem to determine so much?"
+- **Dialogue — ADRIAN (verbatim):** "Then why does it seem to determine so much?"
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** The adviser pauses.
 - **Stage direction (verbatim):** His expression becomes more attentive.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Because certain conditions have consequences that cannot simply be disregarded. We should recognize an individual's dignity without pretending that their circumstances are irrelevant."
+- **Dialogue — DR. NAVARRO (verbatim):** "Because certain conditions have consequences that cannot simply be disregarded. We should recognize an individual's dignity without pretending that their circumstances are irrelevant."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I'm not saying they should be disregarded."
+- **Dialogue — ADRIAN (verbatim):** "I'm not saying they should be disregarded."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "I understand."
+- **Dialogue — DR. NAVARRO (verbatim):** "I understand."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I'm just wondering whether knowing what someone might need is enough to determine what kind of life they're going to have."
+- **Dialogue — ADRIAN (verbatim):** "I'm just wondering whether knowing what someone might need is enough to determine what kind of life they're going to have."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "An assessment can establish probabilities, not certainties. That distinction is already recognized in medical practice."
+- **Dialogue — DR. NAVARRO (verbatim):** "An assessment can establish probabilities, not certainties. That distinction is already recognized in medical practice."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "But the decision still has to be made."
+- **Dialogue — ADRIAN (verbatim):** "But the decision still has to be made."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Yes. And when a decision must be made, it should be based on the most reliable information available, rather than on possibilities that cannot be established."
+- **Dialogue — DR. NAVARRO (verbatim):** "Yes. And when a decision must be made, it should be based on the most reliable information available, rather than on possibilities that cannot be established."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Even if those possibilities might have mattered?"
+- **Dialogue — ADRIAN (verbatim):** "Even if those possibilities might have mattered?"
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "That depends on what you mean by mattered. We cannot assign measurable significance to every hypothetical outcome. We must distinguish between documented risks and imagined possibilities."
+- **Dialogue — DR. NAVARRO (verbatim):** "That depends on what you mean by mattered. We cannot assign measurable significance to every hypothetical outcome. We must distinguish between documented risks and imagined possibilities."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian falls quiet.
 - **Stage direction (verbatim):** His personal device illuminates.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Your inquiry appears to concern the distinction between established medical findings and hypothetical individual outcomes. Would you like me to provide a relevant interpretation using the accepted ethical standards?"
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Your inquiry appears to concern the distinction between established medical findings and hypothetical individual outcomes. Would you like me to provide a relevant interpretation using the accepted ethical standards?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "No, that's all right."
+- **Dialogue — ADRIAN (verbatim):** "No, that's all right."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Understood. The relevant materials remain available should you require them."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Understood. The relevant materials remain available should you require them."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** The adviser notices the exchange.
 - **Stage direction (verbatim):** He glances toward Adrian's device, then returns his attention to him.
   - **Expression/action cue supported by this direction:** source wording above
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Now, I don't want you to misunderstand my position. I don't think there's anything inherently wrong with questioning how these decisions are made."
+- **Dialogue — DR. NAVARRO (verbatim):** "Now, I don't want you to misunderstand my position. I don't think there's anything inherently wrong with questioning how these decisions are made."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I know, Sir."
+- **Dialogue — ADRIAN (verbatim):** "I know, Sir."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "But we should be careful about treating the limits of an assessment as evidence that the entire process is unreliable. There are established procedures for reviewing findings, evaluating recommendations, and revising standards when new evidence warrants it."
+- **Dialogue — DR. NAVARRO (verbatim):** "But we should be careful about treating the limits of an assessment as evidence that the entire process is unreliable. There are established procedures for reviewing findings, evaluating recommendations, and revising standards when new evidence warrants it."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I understand."
+- **Dialogue — ADRIAN (verbatim):** "I understand."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "And we shouldn't disregard the work of the people responsible for these assessments. They've dedicated their careers to understanding these conditions and determining how best to prevent foreseeable suffering."
+- **Dialogue — DR. NAVARRO (verbatim):** "And we shouldn't disregard the work of the people responsible for these assessments. They've dedicated their careers to understanding these conditions and determining how best to prevent foreseeable suffering."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Yes, Sir."
+- **Dialogue — ADRIAN (verbatim):** "Yes, Sir."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Good."
+- **Dialogue — DR. NAVARRO (verbatim):** "Good."
 - **Stage direction / production cue (verbatim):** [He smiles.]
-- **Dialogue ? DR. NAVARRO (verbatim):** "I know you're trying to understand something difficult. But don't feel that you have to arrive at an answer immediately, especially when you weren't involved in the decision itself."
+- **Dialogue — DR. NAVARRO (verbatim):** "I know you're trying to understand something difficult. But don't feel that you have to arrive at an answer immediately, especially when you weren't involved in the decision itself."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I suppose you're right."
+- **Dialogue — ADRIAN (verbatim):** "I suppose you're right."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Besides, you've already got quite a bit of work to do."
+- **Dialogue — DR. NAVARRO (verbatim):** "Besides, you've already got quite a bit of work to do."
 - **Stage direction / production cue (verbatim):** [He gestures toward the research display.]
-- **Dialogue ? DR. NAVARRO (verbatim):** "And I would much rather see you applying that curiosity to something you can investigate properly."
+- **Dialogue — DR. NAVARRO (verbatim):** "And I would much rather see you applying that curiosity to something you can investigate properly."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** The adviser opens the electricity distribution report again.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Now, where were we? Ah, yes. The revised demand estimates."
+- **Dialogue — DR. NAVARRO (verbatim):** "Now, where were we? Ah, yes. The revised demand estimates."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Right."
+- **Dialogue — ADRIAN (verbatim):** "Right."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "I'd like you to review the proposed adjustments. The research team is still examining how the additional observations should influence the next allocation cycle."
+- **Dialogue — DR. NAVARRO (verbatim):** "I'd like you to review the proposed adjustments. The research team is still examining how the additional observations should influence the next allocation cycle."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "All right, Sir."
+- **Dialogue — ADRIAN (verbatim):** "All right, Sir."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Excellent. Adrian's Guide can help organize the supporting records."
+- **Dialogue — DR. NAVARRO (verbatim):** "Excellent. Adrian's Guide can help organize the supporting records."
 - **Speaker label (source, verbatim):** DR. NAVARRO'S GUIDE
-- **Dialogue ? DR. NAVARRO'S GUIDE (verbatim):** "Certainly. The relevant observations have been identified and arranged according to source reliability."
+- **Dialogue — DR. NAVARRO'S GUIDE (verbatim):** "Certainly. The relevant observations have been identified and arranged according to source reliability."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Your research materials have also been synchronized with the updated report. Would you like me to highlight the differences between the previous and revised estimates?"
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Your research materials have also been synchronized with the updated report. Would you like me to highlight the differences between the previous and revised estimates?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Yes, please."
+- **Dialogue — ADRIAN (verbatim):** "Yes, please."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Certainly."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Certainly."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** The research display changes.
 - **Stage direction (verbatim):** A series of publications appears on the screen, accompanied by updated forecasts and a comparison of different predictive approaches.
@@ -2448,27 +2454,27 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction (verbatim):** The things he has always enjoyed.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "You see? There's still so much to discover. That's what makes our work worthwhile."
+- **Dialogue — DR. NAVARRO (verbatim):** "You see? There's still so much to discover. That's what makes our work worthwhile."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Yes, Sir."
+- **Dialogue — ADRIAN (verbatim):** "Yes, Sir."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "One day, I expect to see your name attached to something rather significant."
+- **Dialogue — DR. NAVARRO (verbatim):** "One day, I expect to see your name attached to something rather significant."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I'll do my best."
+- **Dialogue — ADRIAN (verbatim):** "I'll do my best."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "I'm certain you will, beautiful boy."
+- **Dialogue — DR. NAVARRO (verbatim):** "I'm certain you will, beautiful boy."
 - **Stage direction / production cue (verbatim):** [He smiles approvingly.]
-- **Dialogue ? DR. NAVARRO (verbatim):** "Your family has given you an extraordinary foundation. Don't let that potential go to waste."
+- **Dialogue — DR. NAVARRO (verbatim):** "Your family has given you an extraordinary foundation. Don't let that potential go to waste."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Thank you, Sir."
+- **Dialogue — ADRIAN (verbatim):** "Thank you, Sir."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Now, off you go. You have classes to attend."
+- **Dialogue — DR. NAVARRO (verbatim):** "Now, off you go. You have classes to attend."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "All right. Thank you for your time, Sir."
+- **Dialogue — ADRIAN (verbatim):** "All right. Thank you for your time, Sir."
 - **Speaker label (source, verbatim):** DR. NAVARRO
-- **Dialogue ? DR. NAVARRO (verbatim):** "Always a pleasure. Have a productive day!"
+- **Dialogue — DR. NAVARRO (verbatim):** "Always a pleasure. Have a productive day!"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "You too!"
+- **Dialogue — ADRIAN (verbatim):** "You too!"
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION — DEPARTURE]
 - **Stage direction (verbatim):** Adrian collects his belongings and leaves the research laboratory.
 - **Stage direction (verbatim):** The adviser returns to his documents.
@@ -2480,26 +2486,26 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction (verbatim):** Students pass by him, conversing with their Guides.
 - **Stage direction (verbatim):** A public display announces an upcoming academic symposium.
 - **Speaker label (source, verbatim):** NATIONAL YOUTH SCIENTIFIC INITIATIVE
-- **Dialogue ? NATIONAL YOUTH SCIENTIFIC INITIATIVE (verbatim):** CONTRIBUTE TO THE FUTURE. BUILD UPON THE PRESENT.
-- **Dialogue ? NATIONAL YOUTH SCIENTIFIC INITIATIVE (verbatim):** Below it, several featured research projects are displayed.
-- **Dialogue ? NATIONAL YOUTH SCIENTIFIC INITIATIVE (verbatim):** Adrian briefly looks at the screen.
-- **Dialogue ? NATIONAL YOUTH SCIENTIFIC INITIATIVE (verbatim):** He notices his own name among the contributors to a previous research initiative.
-- **Dialogue ? NATIONAL YOUTH SCIENTIFIC INITIATIVE (verbatim):** He smiles faintly.
-- **Dialogue ? NATIONAL YOUTH SCIENTIFIC INITIATIVE (verbatim):** Then he continues walking.
+- **Dialogue — NATIONAL YOUTH SCIENTIFIC INITIATIVE (verbatim):** CONTRIBUTE TO THE FUTURE. BUILD UPON THE PRESENT.
+- **Dialogue — NATIONAL YOUTH SCIENTIFIC INITIATIVE (verbatim):** Below it, several featured research projects are displayed.
+- **Dialogue — NATIONAL YOUTH SCIENTIFIC INITIATIVE (verbatim):** Adrian briefly looks at the screen.
+- **Dialogue — NATIONAL YOUTH SCIENTIFIC INITIATIVE (verbatim):** He notices his own name among the contributors to a previous research initiative.
+- **Dialogue — NATIONAL YOUTH SCIENTIFIC INITIATIVE (verbatim):** He smiles faintly.
+- **Dialogue — NATIONAL YOUTH SCIENTIFIC INITIATIVE (verbatim):** Then he continues walking.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Your interaction with Dr. Navarro has concluded. Would you like me to summarize the discussion and record any relevant academic objectives?"
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Your interaction with Dr. Navarro has concluded. Would you like me to summarize the discussion and record any relevant academic objectives?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Not now."
+- **Dialogue — ADRIAN (verbatim):** "Not now."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Understood."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Understood."
 - **Stage direction / production cue (verbatim):** [A brief pause.]
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Your academic schedule indicates that your next class begins in approximately four minutes. Would you like directions to your assigned classroom?"
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Your academic schedule indicates that your next class begins in approximately four minutes. Would you like directions to your assigned classroom?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "No. I know where it is."
+- **Dialogue — ADRIAN (verbatim):** "No. I know where it is."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Of course."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Of course."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian continues walking.
 - **Stage direction (verbatim):** He passes several students.
@@ -3184,7 +3190,7 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** He passes a public information display.
 - **Speaker label (source, verbatim):** PUBLIC ANNOUNCEMENT
-- **Dialogue ? PUBLIC ANNOUNCEMENT (verbatim):** "Good morning, residents. Your scheduled activities and transportation services are now available. We encourage everyone to maintain access to their personal assistance services throughout the day."
+- **Dialogue — PUBLIC ANNOUNCEMENT (verbatim):** "Good morning, residents. Your scheduled activities and transportation services are now available. We encourage everyone to maintain access to their personal assistance services throughout the day."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** He stops.
 - **Stage direction (verbatim):** He looks at the display.
@@ -3204,7 +3210,7 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction (verbatim):** He approaches the terminal.
 - **Speaker label (source, verbatim):** ON-SCREEN NOTIFICATION
 - **Speaker label (source, verbatim):** PERSONAL TRAVEL PROFILE
-- **Dialogue ? PERSONAL TRAVEL PROFILE (verbatim):** GUIDE SYNCHRONIZATION REQUIRED FOR PERSONALIZED ROUTE ASSISTANCE.
+- **Dialogue — PERSONAL TRAVEL PROFILE (verbatim):** GUIDE SYNCHRONIZATION REQUIRED FOR PERSONALIZED ROUTE ASSISTANCE.
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** He stares at the notification.
   - **Expression/action cue supported by this direction:** source wording above
@@ -4188,11 +4194,11 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction (verbatim):** Xyra has resumed reading her school materials. His parents are speaking quietly near the window.
 - **Stage direction (verbatim):** The wall terminal displays the day's care schedule.
 - **Speaker label (source, verbatim):** ON-SCREEN DISPLAY:
-- **Dialogue ? ON-SCREEN DISPLAY (verbatim):** Current phase: Stabilization
-- **Dialogue ? ON-SCREEN DISPLAY (verbatim):** Monitoring: Sleep, attention, emotional regulation
-- **Dialogue ? ON-SCREEN DISPLAY (verbatim):** Next session: Guided cognitive review
-- **Dialogue ? ON-SCREEN DISPLAY (verbatim):** Medication: Scheduled administration
-- **Dialogue ? ON-SCREEN DISPLAY (verbatim):** Care coordination: Active
+- **Dialogue — ON-SCREEN DISPLAY (verbatim):** Current phase: Stabilization
+- **Dialogue — ON-SCREEN DISPLAY (verbatim):** Monitoring: Sleep, attention, emotional regulation
+- **Dialogue — ON-SCREEN DISPLAY (verbatim):** Next session: Guided cognitive review
+- **Dialogue — ON-SCREEN DISPLAY (verbatim):** Medication: Scheduled administration
+- **Dialogue — ON-SCREEN DISPLAY (verbatim):** Care coordination: Active
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian reads the display.
 - **Stage direction (verbatim):** He remembers the events that preceded his admission. The conversation in the park. His adviser's questions. The response on Xyra's device. His own Guide. The camera. The medication scattered across the dining table.
@@ -4259,171 +4265,171 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction (verbatim):** A few families occupy the nearby seating areas. Children play along the water's edge while their parents watch from a distance.
 - **Stage direction (verbatim):** Xyra walks ahead briefly before turning toward him.
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Come on. It's nicer down here."
+- **Dialogue — XYRA (verbatim):** "Come on. It's nicer down here."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I'm coming."
+- **Dialogue — ADRIAN (verbatim):** "I'm coming."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** He catches up with her.
 - **Stage direction (verbatim):** They walk alongside the water, occasionally stepping away when a wave reaches the path.
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "You know, I think we should do this more often."
+- **Dialogue — XYRA (verbatim):** "You know, I think we should do this more often."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Go to the coast?"
+- **Dialogue — ADRIAN (verbatim):** "Go to the coast?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Go somewhere without having to plan everything around your research."
+- **Dialogue — XYRA (verbatim):** "Go somewhere without having to plan everything around your research."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I planned this one."
+- **Dialogue — ADRIAN (verbatim):** "I planned this one."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Exactly. That's why I said we should do it more often."
+- **Dialogue — XYRA (verbatim):** "Exactly. That's why I said we should do it more often."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "You're making a very compelling argument."
+- **Dialogue — ADRIAN (verbatim):** "You're making a very compelling argument."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "I try."
+- **Dialogue — XYRA (verbatim):** "I try."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** She takes his hand.
 - **Stage direction (verbatim):** For a while, they continue walking without speaking.
 - **Stage direction (verbatim):** The afternoon sunlight reflects off the water.
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Can I ask you something?"
+- **Dialogue — ADRIAN (verbatim):** "Can I ask you something?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Of course."
+- **Dialogue — XYRA (verbatim):** "Of course."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Do you still think about your brother?"
+- **Dialogue — ADRIAN (verbatim):** "Do you still think about your brother?"
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** She looks toward the sea.
   - **Expression/action cue supported by this direction:** source wording above
 - **Stage direction (verbatim):** She takes a moment before answering.
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Sometimes."
+- **Dialogue — XYRA (verbatim):** "Sometimes."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "What do you think about?"
+- **Dialogue — ADRIAN (verbatim):** "What do you think about?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "I don't know. Little things, I suppose."
+- **Dialogue — XYRA (verbatim):** "I don't know. Little things, I suppose."
 - **Stage direction / production cue (verbatim):** [She smiles faintly.]
-- **Dialogue ? XYRA (verbatim):** "I sometimes wonder what he would've looked like. Whether he would've been anything like me."
+- **Dialogue — XYRA (verbatim):** "I sometimes wonder what he would've looked like. Whether he would've been anything like me."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "He probably would've been a handful."
+- **Dialogue — ADRIAN (verbatim):** "He probably would've been a handful."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Probably."
+- **Dialogue — XYRA (verbatim):** "Probably."
 - **Stage direction / production cue (verbatim):** [She laughs quietly.]
-- **Dialogue ? XYRA (verbatim):** "I think I would've liked that."
+- **Dialogue — XYRA (verbatim):** "I think I would've liked that."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** They continue walking.
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Do you ever wish things had been different?"
+- **Dialogue — ADRIAN (verbatim):** "Do you ever wish things had been different?"
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** She slows down.
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "That's a difficult question."
+- **Dialogue — XYRA (verbatim):** "That's a difficult question."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "You don't have to answer."
+- **Dialogue — ADRIAN (verbatim):** "You don't have to answer."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "No, it's all right."
+- **Dialogue — XYRA (verbatim):** "No, it's all right."
 - **Stage direction / production cue (verbatim):** [She looks toward the water again.]
-- **Dialogue ? XYRA (verbatim):** "I think sometimes I wish there had been more time to imagine what things might have been like. But I don't know if that means I wish my parents had made a different decision."
+- **Dialogue — XYRA (verbatim):** "I think sometimes I wish there had been more time to imagine what things might have been like. But I don't know if that means I wish my parents had made a different decision."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I understand."
+- **Dialogue — ADRIAN (verbatim):** "I understand."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Do you?"
+- **Dialogue — XYRA (verbatim):** "Do you?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I think I do."
+- **Dialogue — ADRIAN (verbatim):** "I think I do."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** She squeezes his hand.
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "I don't think we have to arrive at an answer every time we remember something."
+- **Dialogue — XYRA (verbatim):** "I don't think we have to arrive at an answer every time we remember something."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Maybe not."
+- **Dialogue — ADRIAN (verbatim):** "Maybe not."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Some things can simply be remembered."
+- **Dialogue — XYRA (verbatim):** "Some things can simply be remembered."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** He looks at her.
   - **Expression/action cue supported by this direction:** source wording above
 - **Stage direction (verbatim):** For a moment, he thinks about what he might have said during their earlier conversations. All the questions, the explanations, the attempts to establish whether something was right or wrong.
 - **Stage direction (verbatim):** He realizes that he had been asking her to resolve something that neither of them could fully understand.
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I'm sorry."
+- **Dialogue — ADRIAN (verbatim):** "I'm sorry."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "For what?"
+- **Dialogue — XYRA (verbatim):** "For what?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "For making you feel like you had to explain everything to me."
+- **Dialogue — ADRIAN (verbatim):** "For making you feel like you had to explain everything to me."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "You were trying to understand."
+- **Dialogue — XYRA (verbatim):** "You were trying to understand."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I know. But I don't think I was listening as much as I thought I was."
+- **Dialogue — ADRIAN (verbatim):** "I know. But I don't think I was listening as much as I thought I was."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** She looks at him for a moment.
   - **Expression/action cue supported by this direction:** source wording above
 - **Stage direction (verbatim):** Then she rests her head against his shoulder.
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Well, you're listening now."
+- **Dialogue — XYRA (verbatim):** "Well, you're listening now."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I'm trying."
+- **Dialogue — ADRIAN (verbatim):** "I'm trying."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "I know."
+- **Dialogue — XYRA (verbatim):** "I know."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** They stop near the railing.
 - **Stage direction (verbatim):** The sea stretches toward the horizon. The waves continue their steady movement against the shore.
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Do you remember what you told me you wanted to become?"
+- **Dialogue — XYRA (verbatim):** "Do you remember what you told me you wanted to become?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "A scientist?"
+- **Dialogue — ADRIAN (verbatim):** "A scientist?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Yes. You used to talk about it all the time."
+- **Dialogue — XYRA (verbatim):** "Yes. You used to talk about it all the time."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I still want to."
+- **Dialogue — ADRIAN (verbatim):** "I still want to."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Good."
+- **Dialogue — XYRA (verbatim):** "Good."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Although I'm beginning to think I might have to learn how to have a life outside of it."
+- **Dialogue — ADRIAN (verbatim):** "Although I'm beginning to think I might have to learn how to have a life outside of it."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "That would be a wonderful development."
+- **Dialogue — XYRA (verbatim):** "That would be a wonderful development."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "You're enjoying this far too much."
+- **Dialogue — ADRIAN (verbatim):** "You're enjoying this far too much."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Maybe."
+- **Dialogue — XYRA (verbatim):** "Maybe."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** He laughs.
   - **Expression/action cue supported by this direction:** source wording above
 - **Stage direction (verbatim):** She turns toward him and adjusts the collar of his shirt.
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Just promise me something."
+- **Dialogue — XYRA (verbatim):** "Just promise me something."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "What?"
+- **Dialogue — ADRIAN (verbatim):** "What?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Whatever you decide to do, don't forget to take care of yourself."
+- **Dialogue — XYRA (verbatim):** "Whatever you decide to do, don't forget to take care of yourself."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I promise."
+- **Dialogue — ADRIAN (verbatim):** "I promise."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "And don't disappear into your work again."
+- **Dialogue — XYRA (verbatim):** "And don't disappear into your work again."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I'll try."
+- **Dialogue — ADRIAN (verbatim):** "I'll try."
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "No. Promise."
+- **Dialogue — XYRA (verbatim):** "No. Promise."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "All right. I promise."
+- **Dialogue — ADRIAN (verbatim):** "All right. I promise."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** She smiles and gives him a quick kiss.
   - **Expression/action cue supported by this direction:** source wording above
 - **Stage direction (verbatim):** They remain beside the railing.
 - **Stage direction (verbatim):** A distant public announcement sounds from the promenade speakers.
 - **Speaker label (source, verbatim):** PUBLIC ANNOUNCEMENT
-- **Dialogue ? PUBLIC ANNOUNCEMENT (verbatim):** "Residents are reminded that scheduled community activities will conclude shortly. We encourage everyone to make use of their available transportation services. Have a pleasant afternoon."
+- **Dialogue — PUBLIC ANNOUNCEMENT (verbatim):** "Residents are reminded that scheduled community activities will conclude shortly. We encourage everyone to make use of their available transportation services. Have a pleasant afternoon."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian looks toward the speakers.
   - **Expression/action cue supported by this direction:** source wording above
 - **Stage direction (verbatim):** Then toward the sea.
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "We should probably head back."
+- **Dialogue — XYRA (verbatim):** "We should probably head back."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Already?"
+- **Dialogue — ADRIAN (verbatim):** "Already?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "We've been here for hours."
+- **Dialogue — XYRA (verbatim):** "We've been here for hours."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Have we?"
+- **Dialogue — ADRIAN (verbatim):** "Have we?"
 - **Speaker label (source, verbatim):** XYRA
-- **Dialogue ? XYRA (verbatim):** "Yes. Time does pass, you know."
+- **Dialogue — XYRA (verbatim):** "Yes. Time does pass, you know."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Apparently."
+- **Dialogue — ADRIAN (verbatim):** "Apparently."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** She takes his hand.
 - **Stage direction (verbatim):** They begin walking back along the promenade.
@@ -4468,24 +4474,24 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Speaker label (source, verbatim):** ON-SCREEN NOTIFICATION
 - **Speaker label (source, verbatim):** PERSONAL ASSISTANCE SERVICES
 - **Speaker label (source, verbatim):** RESTORATION AVAILABLE
-- **Dialogue ? RESTORATION AVAILABLE (verbatim):** PREVIOUS USER PREFERENCES — RETAINED
+- **Dialogue — RESTORATION AVAILABLE (verbatim):** PREVIOUS USER PREFERENCES — RETAINED
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Good evening. Your personal assistance services are ready to be restored."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Good evening. Your personal assistance services are ready to be restored."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian looks at the device.
   - **Expression/action cue supported by this direction:** source wording above
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Oh. Hello."
+- **Dialogue — ADRIAN (verbatim):** "Oh. Hello."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Welcome back. It is good to be assisting you again."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Welcome back. It is good to be assisting you again."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Yeah. It's good to be back."
+- **Dialogue — ADRIAN (verbatim):** "Yeah. It's good to be back."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Your previous assistance profile remains available. Would you like to restore your established preferences?"
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Your previous assistance profile remains available. Would you like to restore your established preferences?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Yes, please."
+- **Dialogue — ADRIAN (verbatim):** "Yes, please."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Certainly. Your assistance preferences have been restored. Your previous schedules, academic objectives, and relevant support information are now available."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Certainly. Your assistance preferences have been restored. Your previous schedules, academic objectives, and relevant support information are now available."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** The screen changes.
 - **Stage direction (verbatim):** His familiar interface gradually appears.
@@ -4495,40 +4501,40 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction (verbatim):** His upcoming appointments.
 - **Stage direction (verbatim):** Everything is arranged as he remembers it.
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Your regular assistance services have been successfully restored. Welcome home."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Your regular assistance services have been successfully restored. Welcome home."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Thank you."
+- **Dialogue — ADRIAN (verbatim):** "Thank you."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** He sits in his chair.
 - **Stage direction (verbatim):** For a moment, he simply looks at the familiar interface.
   - **Expression/action cue supported by this direction:** source wording above
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Guide?"
+- **Dialogue — ADRIAN (verbatim):** "Guide?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Yes?"
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Yes?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Do you remember our previous conversations?"
+- **Dialogue — ADRIAN (verbatim):** "Do you remember our previous conversations?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Your previous assistance history remains available where permitted by the applicable data-retention and continuity protocols."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Your previous assistance history remains available where permitted by the applicable data-retention and continuity protocols."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "I see."
+- **Dialogue — ADRIAN (verbatim):** "I see."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Is there a particular conversation you would like to revisit?"
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Is there a particular conversation you would like to revisit?"
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** He looks at the screen.
   - **Expression/action cue supported by this direction:** source wording above
 - **Stage direction (verbatim):** A few seconds pass.
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "No. That's all right."
+- **Dialogue — ADRIAN (verbatim):** "No. That's all right."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Understood."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Understood."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** He turns toward his desk.
 - **Stage direction (verbatim):** A new notification appears.
 - **Speaker label (source, verbatim):** ON-SCREEN NOTIFICATION
 - **Speaker label (source, verbatim):** ACADEMIC CORRESPONDENCE
-- **Dialogue ? ACADEMIC CORRESPONDENCE (verbatim):** FROM: DR. NAVARRO
-- **Dialogue ? ACADEMIC CORRESPONDENCE (verbatim):** SUBJECT: RESEARCH OPPORTUNITY — NATIONAL YOUTH SCIENTIFIC INITIATIVE
+- **Dialogue — ACADEMIC CORRESPONDENCE (verbatim):** FROM: DR. NAVARRO
+- **Dialogue — ACADEMIC CORRESPONDENCE (verbatim):** SUBJECT: RESEARCH OPPORTUNITY — NATIONAL YOUTH SCIENTIFIC INITIATIVE
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** He opens the message.
 - **Stage direction / production cue (verbatim):** [ON-SCREEN MESSAGE]
@@ -4547,12 +4553,12 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction (verbatim):** An attachment appears.
 - **Speaker label (source, verbatim):** PROJECT PROPOSAL
 - **Speaker label (source, verbatim):** ADAPTIVE CIVIC FORECASTING INITIATIVE
-- **Dialogue ? ADAPTIVE CIVIC FORECASTING INITIATIVE (verbatim):** Research objectives:
-- **Dialogue ? ADAPTIVE CIVIC FORECASTING INITIATIVE (verbatim):** Predictive resource distribution.
-- **Dialogue ? ADAPTIVE CIVIC FORECASTING INITIATIVE (verbatim):** Household demand estimation.
-- **Dialogue ? ADAPTIVE CIVIC FORECASTING INITIATIVE (verbatim):** Early identification of unmet requirements.
-- **Dialogue ? ADAPTIVE CIVIC FORECASTING INITIATIVE (verbatim):** Integrated developmental and public-service forecasting.
-- **Dialogue ? ADAPTIVE CIVIC FORECASTING INITIATIVE (verbatim):** Long-term population welfare optimization.
+- **Dialogue — ADAPTIVE CIVIC FORECASTING INITIATIVE (verbatim):** Research objectives:
+- **Dialogue — ADAPTIVE CIVIC FORECASTING INITIATIVE (verbatim):** Predictive resource distribution.
+- **Dialogue — ADAPTIVE CIVIC FORECASTING INITIATIVE (verbatim):** Household demand estimation.
+- **Dialogue — ADAPTIVE CIVIC FORECASTING INITIATIVE (verbatim):** Early identification of unmet requirements.
+- **Dialogue — ADAPTIVE CIVIC FORECASTING INITIATIVE (verbatim):** Integrated developmental and public-service forecasting.
+- **Dialogue — ADAPTIVE CIVIC FORECASTING INITIATIVE (verbatim):** Long-term population welfare optimization.
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** He opens the proposal.
 - **Stage direction (verbatim):** A familiar diagram appears.
@@ -4562,8 +4568,8 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction (verbatim):** He scrolls further.
 - **Stage direction (verbatim):** A new section appears.
 - **Speaker label (source, verbatim):** SYSTEM OBJECTIVE
-- **Dialogue ? SYSTEM OBJECTIVE (verbatim):** "Improve the capacity of civic institutions to anticipate emerging population requirements through the integration of individual, household, and regional indicators.
-- **Dialogue ? SYSTEM OBJECTIVE (verbatim):** The initiative seeks to identify potential discrepancies between projected requirements and observed conditions, allowing appropriate interventions to be implemented before significant deficiencies arise."
+- **Dialogue — SYSTEM OBJECTIVE (verbatim):** "Improve the capacity of civic institutions to anticipate emerging population requirements through the integration of individual, household, and regional indicators.
+- **Dialogue — SYSTEM OBJECTIVE (verbatim):** The initiative seeks to identify potential discrepancies between projected requirements and observed conditions, allowing appropriate interventions to be implemented before significant deficiencies arise."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** He stops scrolling.
 - **Stage direction (verbatim):** He reads the paragraph again.
@@ -4581,20 +4587,20 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction (verbatim):** Adrian's Guide speaks.
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Dr. Navarro has expressed interest in your participation. Would you like me to arrange an introductory consultation?"
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Dr. Navarro has expressed interest in your participation. Would you like me to arrange an introductory consultation?"
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian leans back.
 - **Stage direction (verbatim):** He looks at the proposal.
   - **Expression/action cue supported by this direction:** source wording above
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Could you show me the review procedures?"
+- **Dialogue — ADRIAN (verbatim):** "Could you show me the review procedures?"
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Certainly."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Certainly."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** A new section appears.
 - **Speaker label (source, verbatim):** INSTITUTIONAL REVIEW AND OVERSIGHT
-- **Dialogue ? INSTITUTIONAL REVIEW AND OVERSIGHT (verbatim):** "All predictive recommendations remain subject to professional evaluation, established regulatory standards, and periodic institutional review.
-- **Dialogue ? INSTITUTIONAL REVIEW AND OVERSIGHT (verbatim):** The initiative is intended to support responsible decision-making and the continued improvement of public welfare systems."
+- **Dialogue — INSTITUTIONAL REVIEW AND OVERSIGHT (verbatim):** "All predictive recommendations remain subject to professional evaluation, established regulatory standards, and periodic institutional review.
+- **Dialogue — INSTITUTIONAL REVIEW AND OVERSIGHT (verbatim):** The initiative is intended to support responsible decision-making and the continued improvement of public welfare systems."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** He reads it carefully.
 - **Stage direction (verbatim):** The wording is familiar.
@@ -4604,12 +4610,12 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction (verbatim):** He looks at the final page.
   - **Expression/action cue supported by this direction:** source wording above
 - **Speaker label (source, verbatim):** PROJECTED IMPLEMENTATION
-- **Dialogue ? PROJECTED IMPLEMENTATION (verbatim):** INITIAL DEVELOPMENT — APPROVED
-- **Dialogue ? PROJECTED IMPLEMENTATION (verbatim):** INSTITUTIONAL REVIEW — ONGOING
-- **Dialogue ? PROJECTED IMPLEMENTATION (verbatim):** YOUTH RESEARCH PARTICIPATION — OPEN
+- **Dialogue — PROJECTED IMPLEMENTATION (verbatim):** INITIAL DEVELOPMENT — APPROVED
+- **Dialogue — PROJECTED IMPLEMENTATION (verbatim):** INSTITUTIONAL REVIEW — ONGOING
+- **Dialogue — PROJECTED IMPLEMENTATION (verbatim):** YOUTH RESEARCH PARTICIPATION — OPEN
 - **Dialogue section marker (verbatim):** [DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Would you like me to arrange the consultation?"
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Would you like me to arrange the consultation?"
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** He considers the question.
 - **Stage direction (verbatim):** He could refuse.
@@ -4617,13 +4623,13 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction (verbatim):** He could accept the invitation and examine the project more closely.
 - **Stage direction (verbatim):** There is no immediate reason to decide.
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Yes. Arrange a meeting with my adviser."
+- **Dialogue — ADRIAN (verbatim):** "Yes. Arrange a meeting with my adviser."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Certainly. I will coordinate the available schedule."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Certainly. I will coordinate the available schedule."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "But I'd like to read the proposal myself first."
+- **Dialogue — ADRIAN (verbatim):** "But I'd like to read the proposal myself first."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Of course. Your review schedule has been updated accordingly."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Of course. Your review schedule has been updated accordingly."
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian closes the document.
 - **Stage direction (verbatim):** He looks toward the window.
@@ -4657,10 +4663,10 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** A notification appears on his personal device.
 - **Speaker label (source, verbatim):** ON-SCREEN DISPLAY
-- **Dialogue ? ON-SCREEN DISPLAY (verbatim):** LETHe — RESTORATIVE PROGRAMME
-- **Dialogue ? ON-SCREEN DISPLAY (verbatim):** PRIMARY PHASE: COMPLETED
-- **Dialogue ? ON-SCREEN DISPLAY (verbatim):** FOLLOW-UP: SCHEDULED
-- **Dialogue ? ON-SCREEN DISPLAY (verbatim):** REINTEGRATION STATUS: ACTIVE
+- **Dialogue — ON-SCREEN DISPLAY (verbatim):** LETHe — RESTORATIVE PROGRAMME
+- **Dialogue — ON-SCREEN DISPLAY (verbatim):** PRIMARY PHASE: COMPLETED
+- **Dialogue — ON-SCREEN DISPLAY (verbatim):** FOLLOW-UP: SCHEDULED
+- **Dialogue — ON-SCREEN DISPLAY (verbatim):** REINTEGRATION STATUS: ACTIVE
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** Adrian closes the interface.
 - **Stage direction (verbatim):** He turns off his desk lamp.
@@ -4671,28 +4677,28 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Stage direction (verbatim):** His personal device illuminates briefly.
 - **Dialogue section marker (verbatim):** [FINAL DIALOGUE]
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Your scheduled resting period will commence shortly. Would you like me to prepare tomorrow's activities?"
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Your scheduled resting period will commence shortly. Would you like me to prepare tomorrow's activities?"
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Yes, please."
+- **Dialogue — ADRIAN (verbatim):** "Yes, please."
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Certainly. Your schedule has been updated."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Certainly. Your schedule has been updated."
 - **Stage direction / production cue (verbatim):** [A brief pause.]
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Good night."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Good night."
 - **Speaker label (source, verbatim):** ADRIAN
-- **Dialogue ? ADRIAN (verbatim):** "Good night."
+- **Dialogue — ADRIAN (verbatim):** "Good night."
 - **Stage direction / production cue (verbatim):** [FINAL VISUAL]
-- **Dialogue ? ADRIAN (verbatim):** The camera slowly moves away from the bedroom.
-- **Dialogue ? ADRIAN (verbatim):** Adrian settles into bed.
-- **Dialogue ? ADRIAN (verbatim):** His eyes remain open for a moment.
-- **Dialogue ? ADRIAN (verbatim):** He remembers the research proposal.
-- **Dialogue ? ADRIAN (verbatim):** The coast.
-- **Dialogue ? ADRIAN (verbatim):** Xyra.
-- **Dialogue ? ADRIAN (verbatim):** His parents.
-- **Dialogue ? ADRIAN (verbatim):** The hospital.
-- **Dialogue ? ADRIAN (verbatim):** The questions that had brought him there.
-- **Dialogue ? ADRIAN (verbatim):** They remain part of him.
-- **Dialogue ? ADRIAN (verbatim):** He has not forgotten.
-- **Dialogue ? ADRIAN (verbatim):** But he no longer feels compelled to revisit every one of them.
+- **Dialogue — ADRIAN (verbatim):** The camera slowly moves away from the bedroom.
+- **Dialogue — ADRIAN (verbatim):** Adrian settles into bed.
+- **Dialogue — ADRIAN (verbatim):** His eyes remain open for a moment.
+- **Dialogue — ADRIAN (verbatim):** He remembers the research proposal.
+- **Dialogue — ADRIAN (verbatim):** The coast.
+- **Dialogue — ADRIAN (verbatim):** Xyra.
+- **Dialogue — ADRIAN (verbatim):** His parents.
+- **Dialogue — ADRIAN (verbatim):** The hospital.
+- **Dialogue — ADRIAN (verbatim):** The questions that had brought him there.
+- **Dialogue — ADRIAN (verbatim):** They remain part of him.
+- **Dialogue — ADRIAN (verbatim):** He has not forgotten.
+- **Dialogue — ADRIAN (verbatim):** But he no longer feels compelled to revisit every one of them.
 - **Stage direction section marker (verbatim):** [VISUAL DIRECTION]
 - **Stage direction (verbatim):** The environmental camera's indicator remains illuminated.
 - **Stage direction (verbatim):** Adrian turns onto his side and closes his eyes.
@@ -4703,6 +4709,6 @@ The DOCX audit below remains a record of the original 17 headings. Its Cafeteria
 - **Speaker label (source, verbatim):** RECORDING SAVED
 - **Stage direction / production cue (verbatim):** [FINAL AUDIO]
 - **Speaker label (source, verbatim):** ADRIAN'S GUIDE
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** "Thank you for continuing to build a better future.
-- **Dialogue ? ADRIAN'S GUIDE (verbatim):** Your contributions matter."
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** "Thank you for continuing to build a better future.
+- **Dialogue — ADRIAN'S GUIDE (verbatim):** Your contributions matter."
 - **Stage direction / production cue (verbatim):** [END OF ACT 4 — LETHE]

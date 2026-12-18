@@ -2,7 +2,7 @@
 
 **Status:** Updated to reflect recovered Act 1 scenes and their implementation assignments. Character artwork and audio files remain unavailable.
 **Source authority:** `Documents/Lethe_Formatted_Final.docx` remains authoritative for its original scenes. `Documents/Lethe_Act1_Recovered_Scenes_04-06.md` supplies the three recovered Act 1 bodies. The structured review and implementation plan are supporting inventories. Character artwork remains unavailable.
-**Path note:** The filesystem reports the folder as `Assets/Backgrounds/` (capital B). Filename spelling/capitalization below is exact. All scene and character IDs in this draft are proposed documentation keys, not implemented IDs.
+**Path note:** The filesystem reports the folder as `Assets/Backgrounds/` (capital B). Filename spelling/capitalization below is exact. Scene IDs and character IDs listed here match the current implementation; this document records asset assignments and availability, not proposed IDs.
 
 ## 1. Background inventory
 
@@ -53,9 +53,9 @@ Status meanings: **CONFIRMED** means source metadata and previewed content align
 
 ## 3. Character registry
 
-Character appearances in the original table combine DOCX metadata and labels. Recovered supplement appearances and normalization are documented in the addendum below. Sprite and expression references remain TBD.
+The character registry table below records original-DOCX appearances and speaker-label status only; recovered supplement appearances and normalization are documented in the addendum below. Sprite and expression references remain TBD.
 
-| Character ID | Source character / role name | Source scene appearances | Dialogue speaker status | Sprite availability | Expression availability |
+| Character ID | Source character / role name | Source scene appearances | Dialogue speaker status in original DOCX | Sprite availability | Expression availability |
 |---|---|---|---|---|---|
 | `CHAR_ADRIAN` | Adrian | `ACT01_SCENE01_THE_RECORDING` (cast metadata); `ACT01_SCENE02_BREAKFAST` (cast metadata); `ACT01_SCENE03_THE_TRAIN` (cast metadata); `ACT01_SCENE04_SCHOOL_LOBBY` (cast metadata); `ACT01_SCENE05_CAFETERIA` (cast metadata); `ACT02_SCENE01_THE_COMMUNITY_COURTYARD` (speaker label); `ACT02_SCENE02_THE_TRAIN` (cast metadata); `ACT02_SCENE03_THE_UNANSWERED` (cast metadata); `ACT02_SCENE04_THE_MONTHLY_ALLOCATION` (cast metadata); `ACT03_SCENE01_DR_NAVARRO` (cast metadata); `ACT03_SCENE02_THE_SCHOOL_PARK` (speaker label); `ACT03_SCENE03_THE_GUIDE` (speaker label); `ACT03_SCENE04_THE_DESCENT` (speaker label); `ACT03_SCENE05_THE_HOUSEHOLD` (speaker label); `ACT04_SCENE01_THE_WARD` (speaker label); `ACT04_SCENE02_THE_COAST` (speaker label); `ACT04_SCENE03_THE_RETURN` (cast metadata) | Yes (709 source label anchor(s)) | **Unavailable** - artwork not supplied; filename TBD | TBD - no expression artwork/references supplied |
 | `CHAR_ADRIANS_GUIDE` | Adrian's Guide | `ACT01_SCENE01_THE_RECORDING` (cast metadata); `ACT01_SCENE02_BREAKFAST` (cast metadata); `ACT01_SCENE03_THE_TRAIN` (cast metadata); `ACT01_SCENE04_SCHOOL_LOBBY` (cast metadata); `ACT02_SCENE02_THE_TRAIN` (cast metadata); `ACT02_SCENE03_THE_UNANSWERED` (cast metadata); `ACT02_SCENE04_THE_MONTHLY_ALLOCATION` (cast metadata); `ACT03_SCENE01_DR_NAVARRO` (cast metadata); `ACT03_SCENE03_THE_GUIDE` (speaker label); `ACT04_SCENE03_THE_RETURN` (cast metadata) | Yes (133 source label anchor(s)) | **Unavailable** - artwork not supplied; filename TBD | TBD - no expression artwork/references supplied |

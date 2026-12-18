@@ -2,9 +2,20 @@ const characters = [
   {
     "id": "CHAR_ADRIAN",
     "name": "Adrian",
-    "sprite": null,
-    "expressions": {},
-    "available": false
+    "sprite": "Assets/Characters/Adrian/Neutral speaking.png",
+    "expressions": {
+      "angry-neutral": "Assets/Characters/Adrian/Angry neutral.png",
+      "angry": "Assets/Characters/Adrian/Angry.png",
+      "exhausted": "Assets/Characters/Adrian/Exhausted.png",
+      "neutral-speaking": "Assets/Characters/Adrian/Neutral speaking.png",
+      "paranoid": "Assets/Characters/Adrian/paranoid.png",
+      "talking": "Assets/Characters/Adrian/Talking.png",
+      "thoughtful": "Assets/Characters/Adrian/THoughtful.png",
+      "tired": "Assets/Characters/Adrian/TIRED.png",
+      "worried-open-mouth": "Assets/Characters/Adrian/worried w mouth open.png",
+      "worried": "Assets/Characters/Adrian/worried.png"
+    },
+    "available": true
   },
   {
     "id": "CHAR_ADRIANS_GUIDE",
@@ -16,16 +27,22 @@ const characters = [
   {
     "id": "CHAR_MOTHER",
     "name": "Mother",
-    "sprite": null,
-    "expressions": {},
-    "available": false
+    "sprite": "Assets/Characters/Mother/Mother_Smile.png",
+    "expressions": {
+      "smile": "Assets/Characters/Mother/Mother_Smile.png",
+      "worried": "Assets/Characters/Mother/Mother_Worried.png"
+    },
+    "available": true
   },
   {
     "id": "CHAR_FATHER",
     "name": "Father",
-    "sprite": null,
-    "expressions": {},
-    "available": false
+    "sprite": "Assets/Characters/Father/Father_serious.png",
+    "expressions": {
+      "happy": "Assets/Characters/Father/Father happy_.png",
+      "serious": "Assets/Characters/Father/Father_serious.png"
+    },
+    "available": true
   },
   {
     "id": "CHAR_MOTHERS_GUIDE",
@@ -44,23 +61,26 @@ const characters = [
   {
     "id": "CHAR_NICO",
     "name": "Nico",
-    "sprite": null,
-    "expressions": {},
-    "available": false
+    "sprite": "Assets/Characters/Friend1/Friend-1_Neutral.png",
+    "expressions": {
+      "neutral": "Assets/Characters/Friend1/Friend-1_Neutral.png",
+      "smile": "Assets/Characters/Friend1/Friend-A_smile.png"
+    },
+    "available": true
   },
   {
     "id": "CHAR_RANDO_1",
     "name": "Rando 1",
-    "sprite": null,
+    "sprite": "Assets/Characters/Rando/Rando1.png",
     "expressions": {},
-    "available": false
+    "available": true
   },
   {
     "id": "CHAR_RANDO_2",
     "name": "Rando 2",
-    "sprite": null,
+    "sprite": "Assets/Characters/Rando/Rando2.png",
     "expressions": {},
-    "available": false
+    "available": true
   },
   {
     "id": "CHAR_NICOS_GUIDE",
@@ -86,9 +106,12 @@ const characters = [
   {
     "id": "CHAR_RAPH",
     "name": "Raph",
-    "sprite": null,
-    "expressions": {},
-    "available": false
+    "sprite": "Assets/Characters/Friend2/Friend 2 listening_.png",
+    "expressions": {
+      "happy": "Assets/Characters/Friend2/Friend 2 happy_.png",
+      "listening": "Assets/Characters/Friend2/Friend 2 listening_.png"
+    },
+    "available": true
   },
   {
     "id": "CHAR_RAPHS_GUIDE",
@@ -100,9 +123,16 @@ const characters = [
   {
     "id": "CHAR_XYRA",
     "name": "Xyra",
-    "sprite": null,
-    "expressions": {},
-    "available": false
+    "sprite": "Assets/Characters/Xyra/neutral.png",
+    "expressions": {
+      "irritated": "Assets/Characters/Xyra/irritated.png",
+      "neutral": "Assets/Characters/Xyra/neutral.png",
+      "playful": "Assets/Characters/Xyra/playful.png",
+      "smiling": "Assets/Characters/Xyra/smiling.png",
+      "worried": "Assets/Characters/Xyra/worried.png",
+      "worriedsick": "Assets/Characters/Xyra/worriedsick.png"
+    },
+    "available": true
   },
   {
     "id": "CHAR_PASSENGERS",
@@ -114,9 +144,12 @@ const characters = [
   {
     "id": "CHAR_DR_NAVARRO",
     "name": "Dr. Navarro",
-    "sprite": null,
-    "expressions": {},
-    "available": false
+    "sprite": "Assets/Characters/Doctor/Doctor (F) serious.png",
+    "expressions": {
+      "serious": "Assets/Characters/Doctor/Doctor (F) serious.png",
+      "sympathetic": "Assets/Characters/Doctor/Doctor (F)_sympathetic.png"
+    },
+    "available": true
   },
   {
     "id": "CHAR_DR_NAVARROS_GUIDE",
@@ -149,16 +182,16 @@ const characters = [
   {
     "id": "CHAR_RESPONSE_OFFICER_1",
     "name": "Response Officer 1",
-    "sprite": null,
+    "sprite": "Assets/Characters/Police/Police 1.png",
     "expressions": {},
-    "available": false
+    "available": true
   },
   {
     "id": "CHAR_RESPONSE_OFFICER_2",
     "name": "Response Officer 2",
-    "sprite": null,
+    "sprite": "Assets/Characters/Police/Police 2.png",
     "expressions": {},
-    "available": false
+    "available": true
   },
   {
     "id": "CHAR_RESPONSE_OFFICERS_GUIDE",
@@ -170,9 +203,12 @@ const characters = [
   {
     "id": "CHAR_DR_VON_DIM",
     "name": "Dr. Von Dim",
-    "sprite": null,
-    "expressions": {},
-    "available": false
+    "sprite": "Assets/Characters/Professor/Professor Friendly.png",
+    "expressions": {
+      "friendly": "Assets/Characters/Professor/Professor Friendly.png",
+      "serious": "Assets/Characters/Professor/professor_serious.png"
+    },
+    "available": true
   },
   {
     "id": "CHAR_TEACHER",

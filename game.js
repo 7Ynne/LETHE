@@ -65,13 +65,6 @@
     state.ending = false;
   }
   function issueForStep(step) {
-    if (step.issueId === "monthly-transition") {
-      return {
-        title: "Unresolved transition",
-        message: "The source marks a transition to Scene 3, but the next heading is Scene 01 - DR. NAVARRO. Choose whether to continue in document order.",
-        continueTo: step.continueTo || null
-      };
-    }
     return { title: "Script review note", message: "This source transition is unresolved.", continueTo: null };
   }
   function placeholderIssue(scene) {
@@ -171,6 +164,16 @@
   }
 
   function renderSprites() {
+    const visibleIds = Object.entries(state.sprites || {}).filter(([id, presentation]) => {
+      const character = characterIndex[id];
+      const source = character && ((character.expressions && character.expressions[presentation.expression]) || character.sprite);
+      return presentation.visible && Boolean(source);
+    }).map(([id]) => id);
+    if (visibleIds.length > 2) console.warn("Only two character sprites may be displayed at once.");
+    const allowedVisibleIds = new Set(visibleIds.slice(0, 2));
+    const staleSprites = Array.from(el.characterLayer.children).filter((img) => !allowedVisibleIds.has(img.dataset.characterId));
+    const allowedExitCount = Math.max(0, 2 - allowedVisibleIds.size);
+    staleSprites.slice(0, Math.max(0, staleSprites.length - allowedExitCount)).forEach((img) => img.remove());
     const existing = new Map(Array.from(el.characterLayer.children).map((img) => [img.dataset.characterId, img]));
     Object.entries(state.sprites || {}).forEach(([id, presentation]) => {
       const character = characterIndex[id];
@@ -178,7 +181,7 @@
       let img = existing.get(id);
       existing.delete(id);
       const source = (character.expressions && character.expressions[presentation.expression]) || character.sprite;
-      if (!presentation.visible || !source) {
+      if (!presentation.visible || !source || !allowedVisibleIds.has(id)) {
         if (img && img.dataset.exiting !== "true") {
           img.dataset.exiting = "true";
           img.classList.add("is-exiting");
@@ -457,8 +460,8 @@
   el.btnDoLoad.addEventListener("click", loadFromInput);
   el.btnClose.addEventListener("click", closePanel);
   el.panel.addEventListener("click", (event) => { if (event.target === el.panel) closePanel(); });
-  el.btnIssueContinue.addEventListener("click", continueFromIssue);
-  el.btnIssueAction.addEventListener("click", handleIssueAction);
+  el.issueContinue.addEventListener("click", continueFromIssue);
+  el.issueAction.addEventListener("click", handleIssueAction);
   el.btnReturnTitle.addEventListener("click", returnToTitle);
   document.addEventListener("keydown", (event) => {
     if (!el.panel.hidden) { if (event.key === "Escape") closePanel(); return; }

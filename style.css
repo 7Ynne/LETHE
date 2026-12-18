@@ -29,10 +29,10 @@ button:disabled { opacity: 0.4; cursor: default; }
 .background-layer.current { opacity: 1; }
 .background-layer.visible { opacity: 1; }
 #character-layer { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
-.character-sprite { position: absolute; top: 0; bottom: auto; width: auto; height: 1200px; max-width: none; object-fit: contain; object-position: bottom; transition: opacity 220ms ease, transform 220ms ease; }
-.character-sprite.position-left { left: 4%; }
+.character-sprite { position: absolute; top: 0; bottom: auto; width: auto; height: 1200px; max-width: none; object-fit: contain; object-position: bottom; transition: opacity 220ms ease, transform 220ms ease, left 220ms ease; }
+.character-sprite.position-left { left: -12%; }
 .character-sprite.position-center { left: 50%; transform: translateX(-50%); }
-.character-sprite.position-right { right: 4%; }
+.character-sprite.position-right { right: -12%; }
 .character-sprite.is-entering { animation: sprite-enter 260ms ease-out both; }
 .character-sprite.is-exiting { animation: sprite-exit 240ms ease-in both; }
 .character-sprite.is-expression-changing { animation: expression-change 220ms ease both; }

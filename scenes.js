@@ -23,6 +23,7 @@ const scenes = [
   "next": "ACT01_SCENE02_BREAKFAST"
 ,
     "steps": [
+      {"kind":"sprite","action":"show","characterId":"CHAR_ADRIAN","position":"center"},
       {"ref":1,"raw":"SCENE 01 — THE RECORDING","kind":"meta"},
       {"ref":2,"raw":"ACT 1 · INTRODUCTION","kind":"meta"},
       {"ref":3,"raw":"Location: Adrian's Bedroom","kind":"meta"},
@@ -34,10 +35,12 @@ const scenes = [
       {"ref":9,"raw":"The screen fades in from black. The perspective is that of a recording camera. Adrian adjusts the camera before sitting in front of it.","kind":"direction","condition":null},
       {"ref":10,"raw":"[DIALOGUE]","kind":"cue"},
       {"ref":11,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"neutral-speaking"}
       {"ref":12,"raw":"\"Hello everybody my name is . This is day 4 of recording my daily life for our school project. And of course, here’s my daimon … . \"","kind":"dialogue","text":"\"Hello everybody my name is Adrian. This is day 4 of recording my daily life for our school project. And of course, here’s my daimon … . \"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":13,"raw":"ADRIAN'S GUIDE","kind":"speakerLabel","speaker":"Adrian's Guide","characterId":"CHAR_ADRIANS_GUIDE","condition":null},
       {"ref":14,"raw":"\"Good morning. Your recording has been initiated. What are we thinking about today?\"","kind":"dialogue","text":"\"Good morning. Your recording has been initiated. What are we thinking about today?\"","speaker":"Adrian's Guide","characterId":"CHAR_ADRIANS_GUIDE","condition":null},
       {"ref":15,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"talking"}
       {"ref":16,"raw":"\"No, I think I'm fine.\"","kind":"dialogue","text":"\"No, I think I'm fine.\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":17,"raw":"ADRIAN'S GUIDE","kind":"speakerLabel","speaker":"Adrian's Guide","characterId":"CHAR_ADRIANS_GUIDE","condition":null},
       {"ref":18,"raw":"\"Of course. Although, historically, your ability to organize your thoughts has been inconsistent.\"","kind":"dialogue","text":"\"Of course. Although, historically, your ability to organize your thoughts has been inconsistent.\"","speaker":"Adrian's Guide","characterId":"CHAR_ADRIANS_GUIDE","condition":null},
@@ -89,6 +92,8 @@ const scenes = [
   "next": "ACT01_SCENE03_THE_TRAIN"
 ,
     "steps": [
+      {"kind":"sprite","action":"show","characterId":"CHAR_MOTHER","position":"left"},
+      {"kind":"sprite","action":"show","characterId":"CHAR_FATHER","position":"right"},
       {"ref":45,"raw":"SCENE 01.B — BREAKFAST","kind":"meta"},
       {"ref":46,"raw":"ACT 1 · INTRODUCTION","kind":"meta"},
       {"ref":47,"raw":"THIS SCENE ONLY OCCURS IF YOU CHOOSE OPTION 1","kind":"cue","text":"THIS SCENE ONLY OCCURS IF YOU CHOOSE OPTION 1","condition":null},
@@ -113,6 +118,9 @@ const scenes = [
       {"ref":69,"raw":"\"I'm glad you do! Now, finish your breakfast. You two wouldn’t want to be late for your respective institutions.\"","kind":"dialogue","text":"\"I'm glad you do! Now, finish your breakfast. You two wouldn’t want to be late for your respective institutions.\"","speaker":"Mother","characterId":"CHAR_MOTHER","condition":null},
       {"ref":71,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":72,"raw":"The perspective is set solely on Adrian as he converses with his parents","kind":"direction","condition":null},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_MOTHER"},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_FATHER"},
+      {"kind":"sprite","action":"show","characterId":"CHAR_ADRIAN","position":"center"},
       {"ref":74,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":75,"raw":"\"Don't worry, Ma. I still have a few minutes before I need to leave.\"","kind":"dialogue","text":"\"Don't worry, Ma. I still have a few minutes before I need to leave.\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null}
     ]
@@ -141,6 +149,8 @@ const scenes = [
   "next": "ACT01_SCENE04_SCHOOL_LOBBY"
 ,
     "steps": [
+      {"kind":"sprite","action":"show","characterId":"CHAR_RANDO_1","position":"left"},
+      {"kind":"sprite","action":"show","characterId":"CHAR_RANDO_2","position":"right"},
       {"ref":77,"raw":"SCENE 02 — THE TRAIN","kind":"meta"},
       {"ref":78,"raw":"ACT 1 · INTRODUCTION","kind":"meta"},
       {"ref":79,"raw":"Location: TRAIN","kind":"meta"},
@@ -175,10 +185,13 @@ const scenes = [
       {"ref":108,"raw":"“Likewise. I hope more residents develop this level of awareness. Have a productive day!”","kind":"dialogue","text":"“Likewise. I hope more residents develop this level of awareness. Have a productive day!”","speaker":"Rando 1","characterId":"CHAR_RANDO_1","condition":null},
       {"ref":109,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":110,"raw":"[“SAD THAT THE NEIGHBORHOOD BASKETBALL COURT IS CLOSING DOWN”, he says to himself]","kind":"direction","condition":null},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_RANDO_1"},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_RANDO_2"},
       {"ref":111,"raw":"Nico","kind":"speakerLabel","speaker":"Nico","characterId":"CHAR_NICO","condition":null},
       {"ref":112,"raw":"“Hello there!”","kind":"dialogue","text":"“Hello there!”","speaker":"Nico","characterId":"CHAR_NICO","condition":null},
       {"ref":113,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":114,"raw":"The screen fades in from black. The perspective is that of a recording camera towards 2 strangers.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"show","characterId":"CHAR_NICO","position":"center"},
       {"ref":115,"raw":"Nico","kind":"speakerLabel","speaker":"Nico","characterId":"CHAR_NICO","condition":null},
       {"ref":116,"raw":"“how are you doing?”","kind":"dialogue","text":"“how are you doing?”","speaker":"Nico","characterId":"CHAR_NICO","condition":null},
       {"ref":117,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
@@ -203,6 +216,7 @@ const scenes = [
       {"ref":136,"raw":"[TRAIN STOPS]","kind":"direction","condition":null},
       {"ref":137,"raw":"NICO","kind":"speakerLabel","speaker":"Nico","characterId":"CHAR_NICO","condition":null},
       {"ref":138,"raw":"“Well, I will be off now. I will see you after classes so that we can help fill out your project.”","kind":"dialogue","text":"“Well, I will be off now. I will see you after classes so that we can help fill out your project.”","speaker":"Nico","characterId":"CHAR_NICO","condition":null},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_NICO"},
       {"ref":139,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":140,"raw":"“See you soon.”","kind":"dialogue","text":"“See you soon.”","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null}
     ]
@@ -231,6 +245,8 @@ const scenes = [
   "next": "ACT01_SCENE05_CAFETERIA"
 ,
     "steps": [
+      {"kind":"sprite","action":"show","characterId":"CHAR_ADRIAN","position":"left"},
+      {"kind":"sprite","action":"show","characterId":"CHAR_RAPH","position":"right"},
       {"ref":142,"raw":"SCENE 03 — SCHOOL LOBBY","kind":"meta"},
       {"ref":143,"raw":"ACT 1 · INTRODUCTION","kind":"meta"},
       {"ref":144,"raw":"Location: SCHOOL","kind":"meta"},
@@ -292,6 +308,8 @@ const scenes = [
   "supplementLineSpan": [1,376],
   "next": "ACT01_SCENE06_THE_CLASSROOM",
   "steps": [
+      {"kind":"sprite","action":"show","characterId":"CHAR_ADRIAN","position":"left"},
+      {"kind":"sprite","action":"show","characterId":"CHAR_XYRA","position":"right"},
     {"ref":1,"raw":"# SCENE 04 — CAFETERIA","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L1","kind":"meta"},
     {"ref":3,"raw":"ACT 1 · INTRODUCTION","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L3","kind":"meta"},
     {"ref":5,"raw":"Location: SCHOOL","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L5","kind":"meta"},
@@ -300,6 +318,7 @@ const scenes = [
     {"ref":11,"raw":"Background: Cafeteria","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L11","kind":"meta"},
     {"ref":13,"raw":"Audio: School ambience","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L13","kind":"meta"},
     {"ref":15,"raw":"Girlfriend\\","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L15","kind":"speakerLabel","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"talking"}
     {"ref":16,"raw":"&#x20;\"Hello there, dear. I had records to submit to the office. I know you're wondering where I had been. I had something to attend to with my mother.\"","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L16","kind":"dialogue","text":"\"Hello there, dear. I had records to submit to the office. I know you're wondering where I had been. I had something to attend to with my mother.\"","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
     {"ref":18,"raw":"**MAIN CHARACTER**","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L18","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
     {"ref":20,"raw":"\"Hi dear, you understand me so well. Is everything all right? You seem to be quite busy recently.\"","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L20","kind":"dialogue","text":"\"Hi dear, you understand me so well. Is everything all right? You seem to be quite busy recently.\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
@@ -370,6 +389,7 @@ const scenes = [
     {"ref":150,"raw":"\"Yes. That's what they told me.\"","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L150","kind":"dialogue","text":"\"Yes. That's what they told me.\"","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
     {"ref":152,"raw":"### [VISUAL DIRECTION]","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L152","kind":"cue","cueType":"VISUAL DIRECTION"},
     {"ref":154,"raw":"She smiles.","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L154","kind":"direction","text":"She smiles."},
+    {"kind":"sprite","action":"expression","characterId":"CHAR_XYRA","expression":"smiling"},
     {"ref":156,"raw":"It is a small, polite smile. The kind that concludes a conversation.","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L156","kind":"direction","text":"It is a small, polite smile. The kind that concludes a conversation."},
     {"ref":158,"raw":"Her personal device emits a faint notification.","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L158","kind":"direction","text":"Her personal device emits a faint notification."},
     {"ref":160,"raw":"She glances at it, then turns it face down.","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L160","kind":"direction","text":"She glances at it, then turns it face down."},
@@ -385,6 +405,7 @@ const scenes = [
     {"ref":180,"raw":"The Main Character notices that she has not touched much of her food.","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L180","kind":"direction","text":"The Main Character notices that she has not touched much of her food."},
     {"ref":182,"raw":"### [DIALOGUE]","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L182","kind":"cue","cueType":"DIALOGUE"},
     {"ref":184,"raw":"**MAIN CHARACTER**","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L184","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"thoughtful"}
     {"ref":186,"raw":"\"Are you all right?\"","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L186","kind":"dialogue","text":"\"Are you all right?\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
     {"ref":188,"raw":"**GIRLFRIEND**","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L188","kind":"speakerLabel","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
     {"ref":190,"raw":"\"Of course.\"","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L190","kind":"dialogue","text":"\"Of course.\"","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
@@ -417,17 +438,26 @@ const scenes = [
     {"ref":244,"raw":"\"I know.\"","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L244","kind":"dialogue","text":"\"I know.\"","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
     {"ref":246,"raw":"### [VISUAL DIRECTION]","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L246","kind":"cue","cueType":"VISUAL DIRECTION"},
     {"ref":248,"raw":"Friend 2 looks up from his materials.","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L248","kind":"direction","text":"Friend 2 looks up from his materials."},
+    {"kind":"sprite","action":"hide","characterId":"CHAR_XYRA"},
+    {"kind":"sprite","action":"show","characterId":"CHAR_RAPH","position":"right"},
     {"ref":250,"raw":"### [DIALOGUE]","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L250","kind":"cue","cueType":"DIALOGUE"},
     {"ref":252,"raw":"**FRIEND 2**","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L252","kind":"speakerLabel","speaker":"Raph","characterId":"CHAR_RAPH","condition":null},
     {"ref":254,"raw":"\"Is everything alright between you two?\"","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L254","kind":"dialogue","text":"\"Is everything alright between you two?\"","speaker":"Raph","characterId":"CHAR_RAPH","condition":null},
+    {"kind":"sprite","action":"hide","characterId":"CHAR_RAPH"},
+    {"kind":"sprite","action":"show","characterId":"CHAR_XYRA","position":"right"},
     {"ref":256,"raw":"**GIRLFRIEND**","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L256","kind":"speakerLabel","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
     {"ref":258,"raw":"\"Yes, of course. We were just talking.\"","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L258","kind":"dialogue","text":"\"Yes, of course. We were just talking.\"","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
+    {"kind":"sprite","action":"hide","characterId":"CHAR_XYRA"},
+    {"kind":"sprite","action":"show","characterId":"CHAR_RAPH","position":"right"},
     {"ref":260,"raw":"**FRIEND 2**","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L260","kind":"speakerLabel","speaker":"Raph","characterId":"CHAR_RAPH","condition":null},
     {"ref":262,"raw":"\"That's good to hear. Maintaining healthy communication is always important.\"","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L262","kind":"dialogue","text":"\"That's good to hear. Maintaining healthy communication is always important.\"","speaker":"Raph","characterId":"CHAR_RAPH","condition":null},
     {"ref":264,"raw":"**MAIN CHARACTER**","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L264","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
     {"ref":266,"raw":"\"Indeed.\"","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L266","kind":"dialogue","text":"\"Indeed.\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
     {"ref":268,"raw":"**FRIEND 2**","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L268","kind":"speakerLabel","speaker":"Raph","characterId":"CHAR_RAPH","condition":null},
     {"ref":270,"raw":"\"Well, I should probably head to the library. I have some additional materials to review before our next lesson.\"","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L270","kind":"dialogue","text":"\"Well, I should probably head to the library. I have some additional materials to review before our next lesson.\"","speaker":"Raph","characterId":"CHAR_RAPH","condition":null},
+    {"kind":"sprite","action":"hide","characterId":"CHAR_RAPH"},
+    {"kind":"sprite","action":"show","characterId":"CHAR_XYRA","position":"right"},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_XYRA","expression":"playful"}
     {"ref":272,"raw":"**GIRLFRIEND**","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L272","kind":"speakerLabel","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
     {"ref":274,"raw":"\"All right. See you later!\"","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L274","kind":"dialogue","text":"\"All right. See you later!\"","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
     {"ref":276,"raw":"**MAIN CHARACTER**","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L276","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
@@ -477,7 +507,10 @@ const scenes = [
     {"ref":364,"raw":"### [VISUAL DIRECTION]","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L364","kind":"cue","cueType":"VISUAL DIRECTION"},
     {"ref":366,"raw":"They stand up.","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L366","kind":"direction","text":"They stand up."},
     {"ref":368,"raw":"The girlfriend walks ahead.","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L368","kind":"direction","text":"The girlfriend walks ahead."},
+    {"kind":"sprite","action":"hide","characterId":"CHAR_XYRA"},
+    {"kind":"sprite","action":"show","characterId":"CHAR_ADRIAN","position":"center"},
     {"ref":370,"raw":"The Main Character follows, looking at the back of her head.","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L370","kind":"direction","text":"The Main Character follows, looking at the back of her head."},
+    {"kind":"sprite","action":"hide","characterId":"CHAR_ADRIAN"},
     {"ref":372,"raw":"For a moment, he considers asking another question.","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L372","kind":"direction","text":"For a moment, he considers asking another question."},
     {"ref":374,"raw":"He doesn't.","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L374","kind":"direction","text":"He doesn't."},
     {"ref":376,"raw":"**[TRANSITION TO SCENE 05]**","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L376","kind":"transition","target":"ACT01_SCENE06_THE_CLASSROOM"}
@@ -506,6 +539,8 @@ const scenes = [
   "supplementLineSpan": [384,578],
   "next": "ACT01_SCENE07_THE_LAST_ENTRY",
   "steps": [
+      {"kind":"sprite","action":"show","characterId":"CHAR_ADRIAN","position":"left"},
+      {"kind":"sprite","action":"show","characterId":"CHAR_XYRA","position":"right"},
     {"ref":384,"raw":"# SCENE 05 — THE CLASSROOM","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L384","kind":"meta"},
     {"ref":386,"raw":"**Location:** School\\","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L386","kind":"meta"},
     {"ref":387,"raw":"&#x20;**Time:** Afternoon\\","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L387","kind":"meta"},
@@ -519,6 +554,7 @@ const scenes = [
     {"ref":400,"raw":"The teacher stands at the front of the classroom. A presentation is displayed on the board.","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L400","kind":"direction","text":"The teacher stands at the front of the classroom. A presentation is displayed on the board."},
     {"ref":402,"raw":"**LESSON: CIVIC RESPONSIBILITY AND THE COLLECTIVE GOOD**","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L402","kind":"screen","label":"","text":"LESSON: CIVIC RESPONSIBILITY AND THE COLLECTIVE GOOD"},
     {"ref":404,"raw":"### [DIALOGUE]","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L404","kind":"cue","cueType":"DIALOGUE"},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"angry"}
     {"ref":406,"raw":"**TEACHER**","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L406","kind":"speakerLabel","speaker":"Teacher","characterId":"CHAR_TEACHER","condition":null},
     {"ref":408,"raw":"\"Good afternoon, everyone. I trust you've all had a productive day so far.\"","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L408","kind":"dialogue","text":"\"Good afternoon, everyone. I trust you've all had a productive day so far.\"","speaker":"Teacher","characterId":"CHAR_TEACHER","condition":null},
     {"ref":410,"raw":"**STUDENTS**","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L410","kind":"speakerLabel","speaker":"Students","characterId":"CHAR_STUDENTS","condition":null},
@@ -578,6 +614,7 @@ const scenes = [
     {"ref":518,"raw":"**STUDENTS**","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L518","kind":"speakerLabel","speaker":"Students","characterId":"CHAR_STUDENTS","condition":null},
     {"ref":520,"raw":"\"Yes, teacher!\"","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L520","kind":"dialogue","text":"\"Yes, teacher!\"","speaker":"Students","characterId":"CHAR_STUDENTS","condition":null},
     {"ref":522,"raw":"### [VISUAL DIRECTION]","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L522","kind":"cue","cueType":"VISUAL DIRECTION"},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_XYRA","expression":"worried"}
     {"ref":524,"raw":"The bell rings.","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L524","kind":"direction","text":"The bell rings."},
     {"ref":526,"raw":"Students begin packing their belongings.","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L526","kind":"direction","text":"Students begin packing their belongings."},
     {"ref":528,"raw":"The Main Character looks at his notes.","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L528","kind":"direction","text":"The Main Character looks at his notes."},
@@ -631,6 +668,7 @@ const scenes = [
   "supplementLineSpan": [586,840],
   "next": "ACT02_SCENE01_THE_COMMUNITY_COURTYARD",
   "steps": [
+      {"kind":"sprite","action":"show","characterId":"CHAR_ADRIAN","position":"center"},
     {"ref":586,"raw":"# SCENE 06 — THE LAST ENTRY","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L586","kind":"meta"},
     {"ref":588,"raw":"**Location:** Main Character's Bedroom\\","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L588","kind":"meta"},
     {"ref":589,"raw":"&#x20;**Time:** Evening\\","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L589","kind":"meta"},
@@ -638,6 +676,7 @@ const scenes = [
     {"ref":591,"raw":"&#x20;**Background:** Bedroom interior\\","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L591","kind":"meta"},
     {"ref":592,"raw":"&#x20;**Audio:** Ambient room tone, faint white noise from the microphone","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L592","kind":"meta"},
     {"ref":594,"raw":"### [VISUAL DIRECTION]","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L594","kind":"cue","cueType":"VISUAL DIRECTION"},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"thoughtful"}
     {"ref":596,"raw":"The screen fades in from black.","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L596","kind":"direction","text":"The screen fades in from black."},
     {"ref":598,"raw":"The Main Character sits in front of the recording camera. His uniform has been replaced by casual clothing. The room is dimly lit.","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L598","kind":"direction","text":"The Main Character sits in front of the recording camera. His uniform has been replaced by casual clothing. The room is dimly lit."},
     {"ref":600,"raw":"A small indicator appears:","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L600","kind":"direction","text":"A small indicator appears:"},
@@ -669,6 +708,7 @@ const scenes = [
     {"ref":652,"raw":"### [VISUAL DIRECTION]","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L652","kind":"cue","cueType":"VISUAL DIRECTION"},
     {"ref":654,"raw":"The Main Character looks directly into the camera.","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L654","kind":"direction","text":"The Main Character looks directly into the camera."},
     {"ref":656,"raw":"He adjusts his seating position.","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L656","kind":"direction","text":"He adjusts his seating position."},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"worried-open-mouth"}
     {"ref":658,"raw":"A notification appears on his personal device.","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L658","kind":"direction","text":"A notification appears on his personal device."},
     {"ref":660,"raw":"**[NEW MESSAGE — GIRLFRIEND]**","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L660","kind":"screen","label":"","text":"[NEW MESSAGE — GIRLFRIEND]"},
     {"ref":662,"raw":"### [MESSAGE INTERFACE]","sourceRef":"Documents/Lethe_Act1_Recovered_Scenes_04-06.md:L662","kind":"cue","cueType":"MESSAGE INTERFACE"},
@@ -775,7 +815,7 @@ const scenes = [
     559
   ],
   "metadata": {},
-  "background": null,
+  "background": "Assets/Backgrounds/Park.jpg",
   "audioAsset": null,
   "audioLabel": null,
   "placeholder": false,
@@ -783,10 +823,13 @@ const scenes = [
   "next": "ACT02_SCENE02_THE_TRAIN"
 ,
     "steps": [
+      {"kind":"sprite","action":"show","characterId":"CHAR_ADRIAN","position":"left"},
+      {"kind":"sprite","action":"show","characterId":"CHAR_NICO","position":"right"},
       {"ref":182,"raw":"SCENE 01 — THE COMMUNITY COURTYARD","kind":"meta"},
       {"ref":183,"raw":"ACT 2 · DAY 07","kind":"meta"},
       {"ref":184,"raw":"[DIALOGUE]","kind":"cue"},
       {"ref":185,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"thoughtful"}
       {"ref":186,"raw":"\"Good morning! I didn't expect to see you here this early.\"","kind":"dialogue","text":"\"Good morning! I didn't expect to see you here this early.\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":187,"raw":"NICO","kind":"speakerLabel","speaker":"Nico","characterId":"CHAR_NICO","condition":null},
       {"ref":188,"raw":"\"Oh, good morning! I could say the same about you. You're usually cutting it a little closer to the scheduled departure time, aren't you?\"","kind":"dialogue","text":"\"Oh, good morning! I could say the same about you. You're usually cutting it a little closer to the scheduled departure time, aren't you?\"","speaker":"Nico","characterId":"CHAR_NICO","condition":null},
@@ -817,6 +860,8 @@ const scenes = [
       {"ref":213,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":214,"raw":"Adrian briefly looks across the courtyard.","kind":"direction","condition":null},
       {"ref":215,"raw":"He notices Xyra standing near one of the benches.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_NICO"},
+      {"kind":"sprite","action":"show","characterId":"CHAR_XYRA","position":"right"},
       {"ref":216,"raw":"He turns back toward Nico.","kind":"direction","condition":null},
       {"ref":217,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":218,"raw":"\"Oh, excuse me. I just noticed someone.\"","kind":"dialogue","text":"\"Oh, excuse me. I just noticed someone.\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
@@ -873,7 +918,9 @@ const scenes = [
       {"ref":269,"raw":"\"And yet, here you are.\"","kind":"dialogue","text":"\"And yet, here you are.\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":270,"raw":"XYRA","kind":"speakerLabel","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":271,"raw":"\"Unfortunately.\"","kind":"dialogue","text":"\"Unfortunately.\"","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_XYRA","expression":"playful"}
       {"ref":272,"raw":"[They exchange smiles.]","kind":"direction","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_XYRA","expression":"smiling"},
       {"ref":273,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":274,"raw":"The two remain seated beside each other. Xyra rests her head against his shoulder.","kind":"direction","condition":null},
       {"ref":275,"raw":"A brief moment passes before she speaks.","kind":"direction","condition":null},
@@ -952,6 +999,7 @@ const scenes = [
       {"ref":348,"raw":"XYRA","kind":"speakerLabel","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":349,"raw":"\"The procedure was completed successfully. Mother is recovering now. My parents have both expressed relief that the matter was resolved before further complications could arise.\"","kind":"dialogue","text":"\"The procedure was completed successfully. Mother is recovering now. My parents have both expressed relief that the matter was resolved before further complications could arise.\"","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":350,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"worried"}
       {"ref":351,"raw":"\"I'm sorry. I just—\"","kind":"dialogue","text":"\"I'm sorry. I just—\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":352,"raw":"[He pauses.]","kind":"direction","condition":null},
       {"ref":353,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
@@ -1007,6 +1055,7 @@ const scenes = [
       {"ref":403,"raw":"\"I'm not saying we should. I'm just saying...\"","kind":"dialogue","text":"\"I'm not saying we should. I'm just saying...\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":404,"raw":"[He struggles to find the words.]","kind":"direction","condition":null},
       {"ref":405,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"angry"}
       {"ref":406,"raw":"\"I don't know. It just feels wrong.\"","kind":"dialogue","text":"\"I don't know. It just feels wrong.\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":407,"raw":"XYRA","kind":"speakerLabel","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":408,"raw":"\"Emotional responses are understandable, but they shouldn't be the sole basis for evaluating medical decisions.\"","kind":"dialogue","text":"\"Emotional responses are understandable, but they shouldn't be the sole basis for evaluating medical decisions.\"","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
@@ -1094,6 +1143,7 @@ const scenes = [
       {"ref":490,"raw":"\"Then what are you saying?\"","kind":"dialogue","text":"\"Then what are you saying?\"","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":491,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":492,"raw":"\"I don't know.\"","kind":"dialogue","text":"\"I don't know.\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"angry-neutral"}
       {"ref":493,"raw":"[He pauses, visibly frustrated with himself.]","kind":"direction","condition":null},
       {"ref":494,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":495,"raw":"\"It just sounds so wrong. About how everyone talks about it as though it were something ordinary. As though there was nothing else to consider.\"","kind":"dialogue","text":"\"It just sounds so wrong. About how everyone talks about it as though it were something ordinary. As though there was nothing else to consider.\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
@@ -1125,6 +1175,7 @@ const scenes = [
       {"ref":521,"raw":"\"I understand.\"","kind":"dialogue","text":"\"I understand.\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":522,"raw":"[He looks down.]","kind":"direction","condition":null},
       {"ref":523,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_XYRA","expression":"worried"}
       {"ref":524,"raw":"\"I'm sorry. I didn't mean to upset you.\"","kind":"dialogue","text":"\"I'm sorry. I didn't mean to upset you.\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":525,"raw":"XYRA","kind":"speakerLabel","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":526,"raw":"\"I'm not, it's all right.\"","kind":"dialogue","text":"\"I'm not, it's all right.\"","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
@@ -1187,6 +1238,7 @@ const scenes = [
   "next": "ACT02_SCENE03_THE_UNANSWERED"
 ,
     "steps": [
+      {"kind":"sprite","action":"show","characterId":"CHAR_ADRIAN","position":"center"},
       {"ref":560,"raw":"SCENE 02 — THE TRAIN","kind":"meta"},
       {"ref":561,"raw":"ACT 2 · DAY 07","kind":"meta"},
       {"ref":562,"raw":"Location: Public Train","kind":"meta"},
@@ -1222,6 +1274,7 @@ const scenes = [
       {"ref":593,"raw":"ADRIAN'S GUIDE","kind":"speakerLabel","speaker":"Adrian's Guide","characterId":"CHAR_ADRIANS_GUIDE","condition":null},
       {"ref":594,"raw":"\"Certainly. What seems to be the matter?\"","kind":"dialogue","text":"\"Certainly. What seems to be the matter?\"","speaker":"Adrian's Guide","characterId":"CHAR_ADRIANS_GUIDE","condition":null},
       {"ref":595,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"thoughtful"}
       {"ref":596,"raw":"\"It's about what we discussed earlier. The assessment. My friend's little brother.\"","kind":"dialogue","text":"\"It's about what we discussed earlier. The assessment. My friend's little brother.\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":597,"raw":"ADRIAN'S GUIDE","kind":"speakerLabel","speaker":"Adrian's Guide","characterId":"CHAR_ADRIANS_GUIDE","condition":null},
       {"ref":598,"raw":"\"Understood. Would you like me to retrieve relevant information regarding prenatal genetic assessments?\"","kind":"dialogue","text":"\"Understood. Would you like me to retrieve relevant information regarding prenatal genetic assessments?\"","speaker":"Adrian's Guide","characterId":"CHAR_ADRIANS_GUIDE","condition":null},
@@ -1284,6 +1337,7 @@ const scenes = [
       {"ref":655,"raw":"ADRIAN'S GUIDE","kind":"speakerLabel","speaker":"Adrian's Guide","characterId":"CHAR_ADRIANS_GUIDE","condition":null},
       {"ref":656,"raw":"\"Developmental standards are established through qualified medical institutions, supported by comprehensive research, and reviewed through the appropriate civic procedures.\"","kind":"dialogue","text":"\"Developmental standards are established through qualified medical institutions, supported by comprehensive research, and reviewed through the appropriate civic procedures.\"","speaker":"Adrian's Guide","characterId":"CHAR_ADRIANS_GUIDE","condition":null},
       {"ref":657,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"worried-open-mouth"}
       {"ref":658,"raw":"\"And what if those standards are wrong?\"","kind":"dialogue","text":"\"And what if those standards are wrong?\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":659,"raw":"ADRIAN'S GUIDE","kind":"speakerLabel","speaker":"Adrian's Guide","characterId":"CHAR_ADRIANS_GUIDE","condition":null},
       {"ref":660,"raw":"\"Established standards are continuously evaluated and revised when sufficient evidence warrants adjustment. Their legitimacy is supported by accumulated research, professional review, and demonstrated benefits to collective welfare.\"","kind":"dialogue","text":"\"Established standards are continuously evaluated and revised when sufficient evidence warrants adjustment. Their legitimacy is supported by accumulated research, professional review, and demonstrated benefits to collective welfare.\"","speaker":"Adrian's Guide","characterId":"CHAR_ADRIANS_GUIDE","condition":null},
@@ -1471,6 +1525,8 @@ const scenes = [
       {"ref":842,"raw":"The train slows as it approaches another station.","kind":"direction","condition":null},
       {"ref":843,"raw":"The doors open.","kind":"direction","condition":null},
       {"ref":844,"raw":"Xyra enters the carriage.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"show","characterId":"CHAR_ADRIAN","position":"left"},
+      {"kind":"sprite","action":"show","characterId":"CHAR_XYRA","position":"right"},
       {"ref":845,"raw":"She notices Adrian sitting alone by the window.","kind":"direction","condition":null},
       {"ref":846,"raw":"She approaches him.","kind":"direction","condition":null},
       {"ref":847,"raw":"[DIALOGUE]","kind":"cue"},
@@ -1501,6 +1557,7 @@ const scenes = [
       {"ref":872,"raw":"XYRA","kind":"speakerLabel","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":873,"raw":"\"Quite. Even during our conversation earlier, you seemed a little distracted.\"","kind":"dialogue","text":"\"Quite. Even during our conversation earlier, you seemed a little distracted.\"","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":874,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"tired"}
       {"ref":875,"raw":"\"I'm just tired, I suppose.\"","kind":"dialogue","text":"\"I'm just tired, I suppose.\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":876,"raw":"XYRA","kind":"speakerLabel","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":877,"raw":"\"Did you get enough sleep last night?\"","kind":"dialogue","text":"\"Did you get enough sleep last night?\"","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
@@ -1509,6 +1566,7 @@ const scenes = [
       {"ref":880,"raw":"XYRA","kind":"speakerLabel","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":881,"raw":"\"Are you sure? You look like you've been worrying about something all afternoon.\"","kind":"dialogue","text":"\"Are you sure? You look like you've been worrying about something all afternoon.\"","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":882,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_XYRA","expression":"playful"}
       {"ref":883,"raw":"[He smiles faintly.]","kind":"direction","condition":null},
       {"ref":884,"raw":"\"I'm fine. Really.\"","kind":"dialogue","text":"\"I'm fine. Really.\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":885,"raw":"XYRA","kind":"speakerLabel","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
@@ -1529,6 +1587,7 @@ const scenes = [
       {"ref":900,"raw":"XYRA","kind":"speakerLabel","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":901,"raw":"\"I understand. It was quite a lot to take in.\"","kind":"dialogue","text":"\"I understand. It was quite a lot to take in.\"","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":902,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"neutral-speaking"}
       {"ref":903,"raw":"\"I'm sorry if I made things uncomfortable.\"","kind":"dialogue","text":"\"I'm sorry if I made things uncomfortable.\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":904,"raw":"XYRA","kind":"speakerLabel","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":905,"raw":"\"Why are you apologizing?\"","kind":"dialogue","text":"\"Why are you apologizing?\"","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
@@ -1549,6 +1608,7 @@ const scenes = [
       {"ref":920,"raw":"XYRA","kind":"speakerLabel","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":921,"raw":"\"Please do. I'm getting terribly bored.\"","kind":"dialogue","text":"\"Please do. I'm getting terribly bored.\"","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":922,"raw":"[They exchange a smile.]","kind":"direction","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_XYRA","expression":"smiling"},
       {"ref":923,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":924,"raw":"\"You're impossible.\"","kind":"dialogue","text":"\"You're impossible.\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":925,"raw":"XYRA","kind":"speakerLabel","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
@@ -1578,6 +1638,8 @@ const scenes = [
       {"ref":949,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":950,"raw":"The train approaches the next station.","kind":"direction","condition":null},
       {"ref":951,"raw":"Xyra prepares to leave.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_XYRA"},
+      {"kind":"sprite","action":"show","characterId":"CHAR_ADRIAN","position":"center"},
       {"ref":952,"raw":"XYRA","kind":"speakerLabel","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":953,"raw":"\"Well, this is my stop.\"","kind":"dialogue","text":"\"Well, this is my stop.\"","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":954,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
@@ -1617,6 +1679,7 @@ const scenes = [
       {"ref":988,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":989,"raw":"The train arrives at his station.","kind":"direction","condition":null},
       {"ref":990,"raw":"Adrian collects his belongings and exits.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_ADRIAN"},
       {"ref":991,"raw":"He walks home alone.","kind":"direction","condition":null},
       {"ref":992,"raw":"The screen fades to black.","kind":"direction","condition":null}
     ]
@@ -1645,6 +1708,7 @@ const scenes = [
   "next": "ACT02_SCENE04_THE_MONTHLY_ALLOCATION"
 ,
     "steps": [
+      {"kind":"sprite","action":"show","characterId":"CHAR_ADRIAN","position":"center"},
       {"ref":993,"raw":"SCENE 03 — THE UNANSWERED","kind":"meta"},
       {"ref":994,"raw":"ACT 2 · DAY 07","kind":"meta"},
       {"ref":995,"raw":"Location: Adrian's Bedroom","kind":"meta"},
@@ -1654,6 +1718,7 @@ const scenes = [
       {"ref":999,"raw":"Audio: Quiet ambient room tone, occasional notifications, faint household sounds","kind":"meta"},
       {"ref":1001,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":1002,"raw":"The screen fades in from black.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"tired"}
       {"ref":1003,"raw":"The perspective is that of Adrian's recording camera.","kind":"direction","condition":null},
       {"ref":1004,"raw":"Adrian sits at his desk, facing his personal device. Several educational materials are displayed on the screen.","kind":"direction","condition":null},
       {"ref":1005,"raw":"A small indicator appears:","kind":"direction","condition":null},
@@ -1722,6 +1787,7 @@ const scenes = [
       {"ref":1068,"raw":"ADRIAN'S GUIDE","kind":"speakerLabel","speaker":"Adrian's Guide","characterId":"CHAR_ADRIANS_GUIDE","condition":null},
       {"ref":1069,"raw":"\"More accurately, we act on what available evidence indicates is sufficiently likely to warrant preventive measures.\"","kind":"dialogue","text":"\"More accurately, we act on what available evidence indicates is sufficiently likely to warrant preventive measures.\"","speaker":"Adrian's Guide","characterId":"CHAR_ADRIANS_GUIDE","condition":null},
       {"ref":1070,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"worried"}
       {"ref":1071,"raw":"\"And if we're wrong?\"","kind":"dialogue","text":"\"And if we're wrong?\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":1072,"raw":"ADRIAN'S GUIDE","kind":"speakerLabel","speaker":"Adrian's Guide","characterId":"CHAR_ADRIANS_GUIDE","condition":null},
       {"ref":1073,"raw":"\"Assessment procedures are continuously evaluated to minimize errors. Nevertheless, responsible decision-making requires that we act on the most reliable information available rather than delay necessary intervention in pursuit of absolute certainty.\"","kind":"dialogue","text":"\"Assessment procedures are continuously evaluated to minimize errors. Nevertheless, responsible decision-making requires that we act on the most reliable information available rather than delay necessary intervention in pursuit of absolute certainty.\"","speaker":"Adrian's Guide","characterId":"CHAR_ADRIANS_GUIDE","condition":null},
@@ -1772,6 +1838,7 @@ const scenes = [
       {"ref":1118,"raw":"A notification appears.","kind":"direction","condition":null},
       {"ref":1119,"raw":"[KNOCKING ON THE DOOR]","kind":"direction","condition":null},
       {"ref":1120,"raw":"Adrian looks toward the entrance.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"show","characterId":"CHAR_MOTHER","position":"left"},
       {"ref":1121,"raw":"[DIALOGUE]","kind":"cue"},
       {"ref":1122,"raw":"MOTHER","kind":"speakerLabel","speaker":"Mother","characterId":"CHAR_MOTHER","condition":null},
       {"ref":1123,"raw":"\"Dear? Are you still studying?\"","kind":"dialogue","text":"\"Dear? Are you still studying?\"","speaker":"Mother","characterId":"CHAR_MOTHER","condition":null},
@@ -1801,6 +1868,7 @@ const scenes = [
       {"ref":1147,"raw":"\"Good night.\"","kind":"dialogue","text":"\"Good night.\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":1148,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":1149,"raw":"His mother closes the door.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_MOTHER"},
       {"ref":1150,"raw":"Adrian turns back toward his desk.","kind":"direction","condition":null},
       {"ref":1151,"raw":"Adrian's Guide remains active.","kind":"direction","condition":null},
       {"ref":1152,"raw":"[DIALOGUE]","kind":"cue"},
@@ -1837,6 +1905,7 @@ const scenes = [
       {"ref":1183,"raw":"ADRIAN'S GUIDE","kind":"speakerLabel","speaker":"Adrian's Guide","characterId":"CHAR_ADRIANS_GUIDE","condition":null},
       {"ref":1184,"raw":"\"Good night. Your remaining activities have been synchronized. Rest well.\"","kind":"dialogue","text":"\"Good night. Your remaining activities have been synchronized. Rest well.\"","speaker":"Adrian's Guide","characterId":"CHAR_ADRIANS_GUIDE","condition":null},
       {"ref":1185,"raw":"[VISUAL DIRECTION]","kind":"cue"},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"paranoid"}
       {"ref":1186,"raw":"Adrian turns off the recording camera.","kind":"direction","condition":null},
       {"ref":1187,"raw":"The perspective changes to a third-person view of his bedroom.","kind":"direction","condition":null},
       {"ref":1188,"raw":"He switches off the lights and lies in bed.","kind":"direction","condition":null},
@@ -1891,7 +1960,7 @@ const scenes = [
     "Background": "Dining room, residential interior",
     "Audio": "Morning ambience, household sounds, faint notifications"
   },
-  "background": null,
+  "background": "Assets/Backgrounds/Dining area.jpg",
   "audioAsset": null,
   "audioLabel": "Morning ambience, household sounds, faint notifications",
   "placeholder": false,
@@ -1899,6 +1968,7 @@ const scenes = [
   "next": "ACT03_SCENE01_DR_NAVARRO"
 ,
     "steps": [
+      {"kind":"sprite","action":"show","characterId":"CHAR_MOTHER","position":"center"},
       {"ref":1221,"raw":"SCENE 01 — THE MONTHLY ALLOCATION","kind":"meta"},
       {"ref":1222,"raw":"ACT 2 · DAY 08","kind":"meta"},
       {"ref":1223,"raw":"Day: 08","kind":"meta"},
@@ -1930,6 +2000,8 @@ const scenes = [
       {"ref":1250,"raw":"\"Thank you.\"","kind":"dialogue","text":"\"Thank you.\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":1251,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":1252,"raw":"Adrian approaches the dining table.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"show","characterId":"CHAR_MOTHER","position":"left"},
+      {"kind":"sprite","action":"show","characterId":"CHAR_ADRIAN","position":"right"},
       {"ref":1253,"raw":"He notices several packages bearing his personal identification beside the household provisions.","kind":"direction","condition":null},
       {"ref":1254,"raw":"[DIALOGUE]","kind":"cue"},
       {"ref":1255,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
@@ -1948,6 +2020,7 @@ const scenes = [
       {"ref":1268,"raw":"MOTHER","kind":"speakerLabel","speaker":"Mother","characterId":"CHAR_MOTHER","condition":null},
       {"ref":1269,"raw":"\"Your new medication. It came with your monthly provisions.\"","kind":"dialogue","text":"\"Your new medication. It came with your monthly provisions.\"","speaker":"Mother","characterId":"CHAR_MOTHER","condition":null},
       {"ref":1270,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"worried-open-mouth"}
       {"ref":1271,"raw":"\"My medication?\"","kind":"dialogue","text":"\"My medication?\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":1272,"raw":"MOTHER","kind":"speakerLabel","speaker":"Mother","characterId":"CHAR_MOTHER","condition":null},
       {"ref":1273,"raw":"\"Yes, dear. Adrian's Guide mentioned that you've been a little unfocused lately, so apparently, they've adjusted your cognitive support program.\"","kind":"dialogue","text":"\"Yes, dear. Adrian's Guide mentioned that you've been a little unfocused lately, so apparently, they've adjusted your cognitive support program.\"","speaker":"Mother","characterId":"CHAR_MOTHER","condition":null},
@@ -1968,6 +2041,7 @@ const scenes = [
       {"ref":1288,"raw":"MOTHER","kind":"speakerLabel","speaker":"Mother","characterId":"CHAR_MOTHER","condition":null},
       {"ref":1289,"raw":"\"Well, you've always been rather enthusiastic about your studies. Your father was exactly the same when he was your age.\"","kind":"dialogue","text":"\"Well, you've always been rather enthusiastic about your studies. Your father was exactly the same when he was your age.\"","speaker":"Mother","characterId":"CHAR_MOTHER","condition":null},
       {"ref":1290,"raw":"[She smiles.]","kind":"direction","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_MOTHER","expression":"smile"},
       {"ref":1291,"raw":"\"Although, I don't remember him being quite as absent-minded.\"","kind":"dialogue","text":"\"Although, I don't remember him being quite as absent-minded.\"","speaker":"Mother","characterId":"CHAR_MOTHER","condition":null},
       {"ref":1292,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":1293,"raw":"\"Ma.\"","kind":"dialogue","text":"\"Ma.\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
@@ -1994,6 +2068,7 @@ const scenes = [
       {"ref":1314,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":1315,"raw":"\"Oh.\"","kind":"dialogue","text":"\"Oh.\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":1316,"raw":"ADRIAN'S GUIDE","kind":"speakerLabel","speaker":"Adrian's Guide","characterId":"CHAR_ADRIANS_GUIDE","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"thoughtful"}
       {"ref":1317,"raw":"\"The supplementary medication is intended to support cognitive regulation, improve concentration consistency, and maintain your established academic performance.\"","kind":"dialogue","text":"\"The supplementary medication is intended to support cognitive regulation, improve concentration consistency, and maintain your established academic performance.\"","speaker":"Adrian's Guide","characterId":"CHAR_ADRIANS_GUIDE","condition":null},
       {"ref":1318,"raw":"MOTHER","kind":"speakerLabel","speaker":"Mother","characterId":"CHAR_MOTHER","condition":null},
       {"ref":1319,"raw":"\"See? Nothing to worry about.\"","kind":"dialogue","text":"\"See? Nothing to worry about.\"","speaker":"Mother","characterId":"CHAR_MOTHER","condition":null},
@@ -2029,6 +2104,9 @@ const scenes = [
       {"ref":1349,"raw":"\"I certainly could!\"","kind":"dialogue","text":"\"I certainly could!\"","speaker":"Mother","characterId":"CHAR_MOTHER","condition":null},
       {"ref":1350,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":1351,"raw":"The Father enters the dining room, holding his personal device.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_MOTHER"},
+      {"kind":"sprite","action":"show","characterId":"CHAR_ADRIAN","position":"left"},
+      {"kind":"sprite","action":"show","characterId":"CHAR_FATHER","position":"right"},
       {"ref":1352,"raw":"He takes his seat and looks toward the newly delivered provisions.","kind":"direction","condition":null},
       {"ref":1353,"raw":"[DIALOGUE]","kind":"cue"},
       {"ref":1354,"raw":"FATHER","kind":"speakerLabel","speaker":"Father","characterId":"CHAR_FATHER","condition":null},
@@ -2072,6 +2150,7 @@ const scenes = [
       {"ref":1392,"raw":"FATHER","kind":"speakerLabel","speaker":"Father","characterId":"CHAR_FATHER","condition":null},
       {"ref":1393,"raw":"\"Certainly. But it was manageable. There was nothing particularly difficult about it.\"","kind":"dialogue","text":"\"Certainly. But it was manageable. There was nothing particularly difficult about it.\"","speaker":"Father","characterId":"CHAR_FATHER","condition":null},
       {"ref":1394,"raw":"[He smiles.]","kind":"direction","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_FATHER","expression":"happy"},
       {"ref":1395,"raw":"\"Besides, I enjoyed knowing that my work contributed to something useful.\"","kind":"dialogue","text":"\"Besides, I enjoyed knowing that my work contributed to something useful.\"","speaker":"Father","characterId":"CHAR_FATHER","condition":null},
       {"ref":1396,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":1397,"raw":"The Father notices the medication package beside Adrian's breakfast.","kind":"direction","condition":null},
@@ -2152,6 +2231,7 @@ const scenes = [
       {"ref":1472,"raw":"FATHER","kind":"speakerLabel","speaker":"Father","characterId":"CHAR_FATHER","condition":null},
       {"ref":1473,"raw":"\"Of course it is! I would never discourage you from being curious.\"","kind":"dialogue","text":"\"Of course it is! I would never discourage you from being curious.\"","speaker":"Father","characterId":"CHAR_FATHER","condition":null},
       {"ref":1474,"raw":"[He smiles.]","kind":"direction","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_FATHER","expression":"happy"},
       {"ref":1475,"raw":"\"Just remember that curiosity should lead somewhere constructive. There's a difference between seeking an answer and making yourself unnecessarily uncertain about something.\"","kind":"dialogue","text":"\"Just remember that curiosity should lead somewhere constructive. There's a difference between seeking an answer and making yourself unnecessarily uncertain about something.\"","speaker":"Father","characterId":"CHAR_FATHER","condition":null},
       {"ref":1476,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":1477,"raw":"\"I understand.\"","kind":"dialogue","text":"\"I understand.\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
@@ -2195,6 +2275,7 @@ const scenes = [
       {"ref":1515,"raw":"FATHER","kind":"speakerLabel","speaker":"Father","characterId":"CHAR_FATHER","condition":null},
       {"ref":1516,"raw":"\"Of course. But you were the one who came up with the initial idea.\"","kind":"dialogue","text":"\"Of course. But you were the one who came up with the initial idea.\"","speaker":"Father","characterId":"CHAR_FATHER","condition":null},
       {"ref":1517,"raw":"[He smiles proudly.]","kind":"direction","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_FATHER","expression":"happy"},
       {"ref":1518,"raw":"\"You've always been curious. Even when you were younger, you would spend hours asking questions about things that most children wouldn't even notice.\"","kind":"dialogue","text":"\"You've always been curious. Even when you were younger, you would spend hours asking questions about things that most children wouldn't even notice.\"","speaker":"Father","characterId":"CHAR_FATHER","condition":null},
       {"ref":1519,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":1520,"raw":"\"Well, I suppose I haven't changed very much.\"","kind":"dialogue","text":"\"Well, I suppose I haven't changed very much.\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
@@ -2285,17 +2366,20 @@ const scenes = [
       {"ref":1605,"raw":"\"Always.\"","kind":"dialogue","text":"\"Always.\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":1606,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":1607,"raw":"Adrian leaves the residence.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_ADRIAN"},
+      {"kind":"sprite","action":"show","characterId":"CHAR_FATHER","position":"center"},
       {"ref":1608,"raw":"The camera remains inside the dining room for a few moments.","kind":"direction","condition":null},
       {"ref":1609,"raw":"His parents return to their breakfast.","kind":"direction","condition":null},
       {"ref":1610,"raw":"Mother's and Father's Guides quietly provide their daily schedules.","kind":"direction","condition":null},
       {"ref":1611,"raw":"His mother checks the household allocation display once more, while his father reads through a summary of the previous month's distribution efficiency.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"show","characterId":"CHAR_FATHER","position":"left"},
+      {"kind":"sprite","action":"show","characterId":"CHAR_MOTHER","position":"right"},
       {"ref":1612,"raw":"Everything proceeds as usual.","kind":"direction","condition":null},
       {"ref":1613,"raw":"A notification appears on the household display.","kind":"direction","condition":null},
       {"ref":1614,"raw":"MONTHLY ALLOCATION — VERIFIED","kind":"screen","condition":null,"text":"MONTHLY ALLOCATION — VERIFIED"},
       {"ref":1615,"raw":"HOUSEHOLD STATUS — SATISFACTORY","kind":"screen","condition":null,"text":"HOUSEHOLD STATUS — SATISFACTORY"},
       {"ref":1616,"raw":"The screen fades to black.","kind":"narration","condition":null,"text":"The screen fades to black."},
-      {"ref":1617,"raw":"END OF ACT 2","kind":"meta"},
-      {"ref":1618,"raw":"TRANSITION TO SCENE 3","kind":"issue","issueId":"monthly-transition","continueTo":"ACT03_SCENE01_DR_NAVARRO","condition":null}
+      {"ref":1617,"raw":"END OF ACT 2","kind":"meta"}
     ]
   },
 {
@@ -2323,6 +2407,9 @@ const scenes = [
   "next": "ACT03_SCENE02_THE_SCHOOL_PARK"
 ,
     "steps": [
+      {"kind":"sprite","action":"show","characterId":"CHAR_DR_NAVARRO","position":"left"},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"thoughtful"}
+      {"kind":"sprite","action":"expression","characterId":"CHAR_DR_NAVARRO","expression":"serious"}
       {"ref":1620,"raw":"SCENE 01 — DR. NAVARRO","kind":"meta"},
       {"ref":1621,"raw":"ACT 3 · TARTARUS","kind":"meta"},
       {"ref":1622,"raw":"Day: 03","kind":"meta"},
@@ -2336,6 +2423,7 @@ const scenes = [
       {"ref":1630,"raw":"The perspective is that of Adrian's recording camera.","kind":"direction","condition":null},
       {"ref":1631,"raw":"The school research wing is considerably quieter than the main hallways. Students occupy their respective workstations. Several are reviewing scientific publications, while others are conducting simulations with the assistance of their Guides.","kind":"direction","condition":null},
       {"ref":1632,"raw":"Adrian enters the laboratory.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"show","characterId":"CHAR_ADRIAN","position":"right"},
       {"ref":1633,"raw":"He approaches a familiar workstation, where a middle-aged man is reviewing a document on his personal device.","kind":"direction","condition":null},
       {"ref":1634,"raw":"The man notices him.","kind":"direction","condition":null},
       {"ref":1635,"raw":"[DIALOGUE]","kind":"cue"},
@@ -2837,6 +2925,7 @@ const scenes = [
       {"ref":2135,"raw":"DR. NAVARRO","kind":"speakerLabel","speaker":"Dr. Navarro","characterId":"CHAR_DR_NAVARRO","condition":null},
       {"ref":2136,"raw":"\"Of course not. A medical assessment isn't intended to describe every aspect of an individual's existence. It evaluates particular conditions and the consequences associated with them.\"","kind":"dialogue","text":"\"Of course not. A medical assessment isn't intended to describe every aspect of an individual's existence. It evaluates particular conditions and the consequences associated with them.\"","speaker":"Dr. Navarro","characterId":"CHAR_DR_NAVARRO","condition":null},
       {"ref":2137,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"worried-open-mouth"}
       {"ref":2138,"raw":"\"Then how can it be enough to make a decision like that?\"","kind":"dialogue","text":"\"Then how can it be enough to make a decision like that?\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":2139,"raw":"DR. NAVARRO","kind":"speakerLabel","speaker":"Dr. Navarro","characterId":"CHAR_DR_NAVARRO","condition":null},
       {"ref":2140,"raw":"\"Because the decision isn't based on a single measurement. Specialists consider the condition, its documented outcomes, the likelihood of significant complications, and the anticipated support requirements. The family is also provided with the relevant findings before proceeding.\"","kind":"dialogue","text":"\"Because the decision isn't based on a single measurement. Specialists consider the condition, its documented outcomes, the likelihood of significant complications, and the anticipated support requirements. The family is also provided with the relevant findings before proceeding.\"","speaker":"Dr. Navarro","characterId":"CHAR_DR_NAVARRO","condition":null},
@@ -2855,6 +2944,7 @@ const scenes = [
       {"ref":2153,"raw":"DR. NAVARRO","kind":"speakerLabel","speaker":"Dr. Navarro","characterId":"CHAR_DR_NAVARRO","condition":null},
       {"ref":2154,"raw":"\"Then perhaps we should distinguish between questioning the accuracy of the assessment and questioning the decision made with its findings.\"","kind":"dialogue","text":"\"Then perhaps we should distinguish between questioning the accuracy of the assessment and questioning the decision made with its findings.\"","speaker":"Dr. Navarro","characterId":"CHAR_DR_NAVARRO","condition":null},
       {"ref":2155,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"thoughtful"}
       {"ref":2156,"raw":"\"That's what I've been trying to understand.\"","kind":"dialogue","text":"\"That's what I've been trying to understand.\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":2157,"raw":"DR. NAVARRO","kind":"speakerLabel","speaker":"Dr. Navarro","characterId":"CHAR_DR_NAVARRO","condition":null},
       {"ref":2158,"raw":"\"And that's a reasonable distinction. The medical findings can be accurate while the decision still requires consideration of the circumstances surrounding it.\"","kind":"dialogue","text":"\"And that's a reasonable distinction. The medical findings can be accurate while the decision still requires consideration of the circumstances surrounding it.\"","speaker":"Dr. Navarro","characterId":"CHAR_DR_NAVARRO","condition":null},
@@ -2942,6 +3032,7 @@ const scenes = [
       {"ref":2240,"raw":"\"Yes, Sir.\"","kind":"dialogue","text":"\"Yes, Sir.\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":2241,"raw":"DR. NAVARRO","kind":"speakerLabel","speaker":"Dr. Navarro","characterId":"CHAR_DR_NAVARRO","condition":null},
       {"ref":2242,"raw":"\"Good.\"","kind":"dialogue","text":"\"Good.\"","speaker":"Dr. Navarro","characterId":"CHAR_DR_NAVARRO","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_DR_NAVARRO","expression":"sympathetic"}
       {"ref":2243,"raw":"[He smiles.]","kind":"direction","condition":null},
       {"ref":2244,"raw":"\"I know you're trying to understand something difficult. But don't feel that you have to arrive at an answer immediately, especially when you weren't involved in the decision itself.\"","kind":"dialogue","text":"\"I know you're trying to understand something difficult. But don't feel that you have to arrive at an answer immediately, especially when you weren't involved in the decision itself.\"","speaker":"Dr. Navarro","characterId":"CHAR_DR_NAVARRO","condition":null},
       {"ref":2245,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
@@ -3005,11 +3096,13 @@ const scenes = [
       {"ref":2303,"raw":"\"You too!\"","kind":"dialogue","text":"\"You too!\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":2305,"raw":"[VISUAL DIRECTION — DEPARTURE]","kind":"cue"},
       {"ref":2306,"raw":"Adrian collects his belongings and leaves the research laboratory.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_ADRIAN"},
       {"ref":2307,"raw":"The adviser returns to his documents.","kind":"direction","condition":null},
       {"ref":2308,"raw":"Adrian's Guide quietly displays the next item on his schedule.","kind":"direction","condition":null},
       {"ref":2309,"raw":"The scene remains inside the laboratory for a few seconds.","kind":"direction","condition":null},
       {"ref":2310,"raw":"Everything returns to its usual rhythm.","kind":"direction","condition":null},
       {"ref":2311,"raw":"The perspective returns to Adrian's recording camera.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_DR_NAVARRO"},
       {"ref":2312,"raw":"He walks through the school corridor.","kind":"direction","condition":null},
       {"ref":2313,"raw":"Students pass by him, conversing with their Guides.","kind":"direction","condition":null},
       {"ref":2314,"raw":"A public display announces an upcoming academic symposium.","kind":"direction","condition":null},
@@ -3058,7 +3151,7 @@ const scenes = [
     "Day": "03",
     "Location": "School Park"
   },
-  "background": null,
+  "background": "Assets/Backgrounds/Park.jpg",
   "audioAsset": null,
   "audioLabel": null,
   "placeholder": false,
@@ -3066,6 +3159,8 @@ const scenes = [
   "next": "ACT03_SCENE03_THE_GUIDE"
 ,
     "steps": [
+      {"kind":"sprite","action":"show","characterId":"CHAR_ADRIAN","position":"left"},
+      {"kind":"sprite","action":"show","characterId":"CHAR_XYRA","position":"right"},
       {"ref":2345,"raw":"SCENE 02 — THE SCHOOL PARK","kind":"meta"},
       {"ref":2346,"raw":"ACT 3 · TARTARUS","kind":"meta"},
       {"ref":2347,"raw":"Day: 03","kind":"meta"},
@@ -3074,6 +3169,8 @@ const scenes = [
       {"ref":2350,"raw":"Late afternoon. The school park is still occupied by students. Some gather beneath the trees, others sit along the paved paths, sharing refreshments and talking about the day's classes. The light filters through the leaves, casting long shadows across the grass.","kind":"direction","condition":null},
       {"ref":2351,"raw":"Adrian sits on a bench beneath a tree. His device is open, displaying the results of his recent research. He scrolls through the same section repeatedly, barely taking anything in.","kind":"direction","condition":null},
       {"ref":2352,"raw":"A pair of hands covers his eyes.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"thoughtful"}
+      {"kind":"sprite","action":"expression","characterId":"CHAR_XYRA","expression":"playful"}
       {"ref":2353,"raw":"XYRA: Guess who.","kind":"dialogue","text":"Guess who.","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":2354,"raw":"ADRIAN: I don't know. Someone who is very late.","kind":"dialogue","text":"I don't know. Someone who is very late.","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":2355,"raw":"XYRA: That's a terrible way to greet someone.","kind":"dialogue","text":"That's a terrible way to greet someone.","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
@@ -3110,6 +3207,7 @@ const scenes = [
       {"ref":2386,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":2387,"raw":"She brushes a few crumbs from his shirt. He catches her hand before she pulls away and kisses her knuckles.","kind":"direction","condition":null},
       {"ref":2388,"raw":"She looks at him, smiling.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_XYRA","expression":"smiling"},
       {"ref":2389,"raw":"XYRA: What was that for?","kind":"dialogue","text":"What was that for?","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":2390,"raw":"ADRIAN: The food.","kind":"dialogue","text":"The food.","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":2391,"raw":"XYRA: You could've just said thank you.","kind":"dialogue","text":"You could've just said thank you.","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
@@ -3124,6 +3222,7 @@ const scenes = [
       {"ref":2400,"raw":"ADRIAN: It depends on the review. I still have to clean up the supplementary data and check a few of the revised estimates.","kind":"dialogue","text":"It depends on the review. I still have to clean up the supplementary data and check a few of the revised estimates.","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":2401,"raw":"XYRA: You told me that last week.","kind":"dialogue","text":"You told me that last week.","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":2402,"raw":"ADRIAN: Because it's still true.","kind":"dialogue","text":"Because it's still true.","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_XYRA","expression":"irritated"}
       {"ref":2403,"raw":"XYRA: I know. I'm just trying to determine whether I'll ever get a full afternoon with you again.","kind":"dialogue","text":"I know. I'm just trying to determine whether I'll ever get a full afternoon with you again.","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":2404,"raw":"ADRIAN: You're sitting beside me right now.","kind":"dialogue","text":"You're sitting beside me right now.","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":2405,"raw":"XYRA: And you're looking at a research paper.","kind":"dialogue","text":"And you're looking at a research paper.","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
@@ -3137,6 +3236,7 @@ const scenes = [
       {"ref":2413,"raw":"ADRIAN: I do.","kind":"dialogue","text":"I do.","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":2414,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":2415,"raw":"She lifts her head slightly, caught off guard by how simply he says it. Then she smiles and rests against him again.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_XYRA","expression":"smiling"},
       {"ref":2416,"raw":"XYRA: I was thinking we could go somewhere this weekend.","kind":"dialogue","text":"I was thinking we could go somewhere this weekend.","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":2417,"raw":"ADRIAN: Where?","kind":"dialogue","text":"Where?","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":2418,"raw":"XYRA: I haven't decided yet. Somewhere outside school. Somewhere we don't have to talk about assignments or research or what we're doing after graduation.","kind":"dialogue","text":"I haven't decided yet. Somewhere outside school. Somewhere we don't have to talk about assignments or research or what we're doing after graduation.","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
@@ -3171,6 +3271,7 @@ const scenes = [
       {"ref":2447,"raw":"ADRIAN: All right. No research.","kind":"dialogue","text":"All right. No research.","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":2448,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":2449,"raw":"She smiles, satisfied. He brushes a strand of hair away from her face and gives her a kiss on the forehead.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_XYRA","expression":"smiling"},
       {"ref":2450,"raw":"For a moment, neither says anything. The sounds of the park fill the silence.","kind":"direction","condition":null},
       {"ref":2451,"raw":"XYRA: You know, I like it when you're like this.","kind":"dialogue","text":"You know, I like it when you're like this.","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":2452,"raw":"ADRIAN: Like what?","kind":"dialogue","text":"Like what?","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
@@ -3212,6 +3313,7 @@ const scenes = [
       {"ref":2488,"raw":"XYRA: Small things, mostly. What he might have looked like. Whether he'd have been like me or my father. Whether he'd have been quiet or difficult to keep up with.","kind":"dialogue","text":"Small things, mostly. What he might have looked like. Whether he'd have been like me or my father. Whether he'd have been quiet or difficult to keep up with.","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":2489,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":2490,"raw":"She smiles to herself.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_XYRA","expression":"smiling"},
       {"ref":2491,"raw":"XYRA: I would've liked having a younger brother. I used to imagine teaching him things, even though I don't think I'd have been very good at it.","kind":"dialogue","text":"I would've liked having a younger brother. I used to imagine teaching him things, even though I don't think I'd have been very good at it.","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":2492,"raw":"ADRIAN: You would've been fine.","kind":"dialogue","text":"You would've been fine.","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":2493,"raw":"XYRA: You haven't seen me around children.","kind":"dialogue","text":"You haven't seen me around children.","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
@@ -3220,6 +3322,7 @@ const scenes = [
       {"ref":2496,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":2497,"raw":"They laugh. She rests her hand on his knee.","kind":"direction","condition":null},
       {"ref":2498,"raw":"XYRA: But I don't think wondering about those things changes the decision. We knew what the assessment showed. My parents considered the recommendation, and they decided it was the most responsible choice for our family.","kind":"dialogue","text":"But I don't think wondering about those things changes the decision. We knew what the assessment showed. My parents considered the recommendation, and they decided it was the most responsible choice for our family.","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"worried"}
       {"ref":2499,"raw":"ADRIAN: Do you ever wonder whether the assessment could have been wrong?","kind":"dialogue","text":"Do you ever wonder whether the assessment could have been wrong?","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":2500,"raw":"XYRA: About the chromosome?","kind":"dialogue","text":"About the chromosome?","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":2501,"raw":"ADRIAN: No. About what his life would've been like.","kind":"dialogue","text":"No. About what his life would've been like.","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
@@ -3283,6 +3386,7 @@ const scenes = [
       {"ref":2559,"raw":"ADRIAN: Last night. When we talked about your brother.","kind":"dialogue","text":"Last night. When we talked about your brother.","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":2560,"raw":"XYRA: No. I didn't tell it about that.","kind":"dialogue","text":"No. I didn't tell it about that.","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":2561,"raw":"ADRIAN: Not even what I asked?","kind":"dialogue","text":"Not even what I asked?","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_XYRA","expression":"worried"}
       {"ref":2562,"raw":"XYRA: No. I only asked it to help me explain the decision. Is something wrong?","kind":"dialogue","text":"No. I only asked it to help me explain the decision. Is something wrong?","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":2563,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":2564,"raw":"He looks at the response again. The words remain on the screen.","kind":"direction","condition":null},
@@ -3338,7 +3442,7 @@ const scenes = [
     "Day": "03",
     "Location": "Adrian's Residence — Bedroom"
   },
-  "background": null,
+  "background": "Assets/Backgrounds/Bedroom_.jpg",
   "audioAsset": null,
   "audioLabel": null,
   "placeholder": false,
@@ -3346,11 +3450,13 @@ const scenes = [
   "next": "ACT03_SCENE04_THE_DESCENT"
 ,
     "steps": [
+      {"kind":"sprite","action":"show","characterId":"CHAR_ADRIAN","position":"center"},
       {"ref":2602,"raw":"SCENE 03 — THE GUIDE","kind":"meta"},
       {"ref":2603,"raw":"ACT 3 · TARTARUS","kind":"meta"},
       {"ref":2604,"raw":"Day: 03","kind":"meta"},
       {"ref":2605,"raw":"Location: Adrian's Residence — Bedroom","kind":"meta"},
       {"ref":2606,"raw":"[VISUAL DIRECTION]","kind":"cue"},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"tired"}
       {"ref":2607,"raw":"Night. Adrian is lying on his bed, his device resting beside him. The lights are dim, save for the faint glow of the display.","kind":"direction","condition":null},
       {"ref":2608,"raw":"He has been staring at the ceiling for some time.","kind":"direction","condition":null},
       {"ref":2609,"raw":"The response from Xyra's Guide keeps returning to him.","kind":"direction","condition":null},
@@ -3359,6 +3465,7 @@ const scenes = [
       {"ref":2612,"raw":"ADRIAN — INTERNAL:","kind":"speakerLabel","condition":null,"speaker":"Adrian"},
       {"ref":2613,"raw":"Maybe she was right. Maybe I was making something more difficult than it needed to be.","kind":"internal","condition":null,"speaker":"Adrian","text":"Maybe she was right. Maybe I was making something more difficult than it needed to be."},
       {"ref":2614,"raw":"[VISUAL DIRECTION]","kind":"cue"},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"thoughtful"}
       {"ref":2615,"raw":"He remembers her leaning against his shoulder at the park. The way she had reached for his hand. Her laugh when he had teased her about being late. How she would sometimes fall asleep during their conversations, only to insist that she had been listening the entire time.","kind":"direction","condition":null},
       {"ref":2616,"raw":"He smiles faintly.","kind":"direction","condition":null},
       {"ref":2617,"raw":"[VISUAL DIRECTION]","kind":"cue"},
@@ -3382,6 +3489,7 @@ const scenes = [
       {"ref":2635,"raw":"ADRIAN: That's not what I asked.","kind":"dialogue","text":"That's not what I asked.","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":2636,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":2637,"raw":"A short pause.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"worried"}
       {"ref":2638,"raw":"ADRIAN'S GUIDE: I understand that you are seeking clarification regarding the handling of your personal information. Could you specify the particular exchange you are concerned about?","kind":"dialogue","text":"I understand that you are seeking clarification regarding the handling of your personal information. Could you specify the particular exchange you are concerned about?","speaker":"Adrian's Guide","characterId":"CHAR_ADRIANS_GUIDE","condition":null},
       {"ref":2639,"raw":"ADRIAN: Did you share anything about me with Xyra's Guide?","kind":"dialogue","text":"Did you share anything about me with Xyra's Guide?","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":2640,"raw":"ADRIAN'S GUIDE: I do not have authorization to disclose another user's private assistance records. Information used for coordinated services is subject to applicable privacy safeguards.","kind":"dialogue","text":"I do not have authorization to disclose another user's private assistance records. Information used for coordinated services is subject to applicable privacy safeguards.","speaker":"Adrian's Guide","characterId":"CHAR_ADRIANS_GUIDE","condition":null},
@@ -3429,7 +3537,7 @@ const scenes = [
     "Day": "04",
     "Location": "Adrian's Residence — Bedroom"
   },
-  "background": null,
+  "background": "Assets/Backgrounds/Bedroom_.jpg",
   "audioAsset": null,
   "audioLabel": null,
   "placeholder": false,
@@ -3437,11 +3545,13 @@ const scenes = [
   "next": "ACT03_SCENE05_THE_HOUSEHOLD"
 ,
     "steps": [
+      {"kind":"sprite","action":"show","characterId":"CHAR_ADRIAN","position":"center"},
       {"ref":2670,"raw":"SCENE 01 — THE DESCENT","kind":"meta"},
       {"ref":2671,"raw":"ACT 3 · TARTARUS","kind":"meta"},
       {"ref":2672,"raw":"Day: 04","kind":"meta"},
       {"ref":2673,"raw":"Location: Adrian's Residence — Bedroom","kind":"meta"},
       {"ref":2674,"raw":"[VISUAL DIRECTION]","kind":"cue"},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"paranoid"}
       {"ref":2675,"raw":"Night.","kind":"direction","condition":null},
       {"ref":2676,"raw":"The room is illuminated by the light of his personal device. Adrian sits at his desk, surrounded by open documents, handwritten notes, and printed materials. Several hours have passed. He has not changed position for some time.","kind":"direction","condition":null},
       {"ref":2677,"raw":"His screen displays archived conversations, institutional documents, research publications, medical protocols, and records of his recent activity.","kind":"direction","condition":null},
@@ -3491,6 +3601,7 @@ const scenes = [
       {"ref":2721,"raw":"I had never considered what it meant for something to know me that well.","kind":"internal","condition":null,"speaker":"Adrian","text":"I had never considered what it meant for something to know me that well."},
       {"ref":2722,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":2723,"raw":"He looks at the device.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"worried"}
       {"ref":2724,"raw":"The camera indicator illuminates.","kind":"direction","condition":null},
       {"ref":2725,"raw":"He notices it.","kind":"direction","condition":null},
       {"ref":2726,"raw":"The camera's focus shifts slightly. Its lens adjusts, then returns to its original position.","kind":"direction","condition":null},
@@ -3511,6 +3622,7 @@ const scenes = [
       {"ref":2741,"raw":"Even now.","kind":"internal","text":"Even now.","condition":null,"speaker":"Adrian"},
       {"ref":2742,"raw":"Even here.","kind":"internal","text":"Even here.","condition":null,"speaker":"Adrian"},
       {"ref":2743,"raw":"[VISUAL DIRECTION]","kind":"cue"},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"angry"}
       {"ref":2744,"raw":"He grabs the device and strikes the camera module against the edge of the desk.","kind":"direction","condition":null},
       {"ref":2745,"raw":"The casing cracks.","kind":"direction","condition":null},
       {"ref":2746,"raw":"He strikes it again.","kind":"direction","condition":null},
@@ -3551,6 +3663,7 @@ const scenes = [
       {"ref":2781,"raw":"And everyone trusted it because it worked.","kind":"internal","condition":null,"speaker":"Adrian","text":"And everyone trusted it because it worked."},
       {"ref":2782,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":2783,"raw":"His expression changes.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"angry-neutral"}
       {"ref":2784,"raw":"He stands, approaches the camera, and tears at its housing. The cover comes loose. He pulls at the wiring until the unit hangs from the wall.","kind":"direction","condition":null},
       {"ref":2785,"raw":"He steps back.","kind":"direction","condition":null},
       {"ref":2786,"raw":"The room is quiet.","kind":"direction","condition":null},
@@ -3650,6 +3763,7 @@ const scenes = [
       {"ref":2884,"raw":"He unlocks the door and looks into the hallway.","kind":"direction","condition":null},
       {"ref":2885,"raw":"Nothing appears unusual.","kind":"direction","condition":null},
       {"ref":2886,"raw":"He steps outside.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_ADRIAN"},
       {"ref":2887,"raw":"He looks toward the nearest household display.","kind":"direction","condition":null},
       {"ref":2888,"raw":"Its interface is functioning normally.","kind":"direction","condition":null},
       {"ref":2889,"raw":"He walks past it without looking again.","kind":"direction","condition":null},
@@ -3683,6 +3797,7 @@ const scenes = [
       {"ref":2917,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":2918,"raw":"He opens the entrance and steps outside.","kind":"direction","condition":null},
       {"ref":2919,"raw":"The door closes behind him.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_ADRIAN"},
       {"ref":2920,"raw":"He stands there for a moment.","kind":"direction","condition":null},
       {"ref":2921,"raw":"The residential street is relatively empty.","kind":"direction","condition":null},
       {"ref":2922,"raw":"The morning lights are still illuminated, and several nearby household displays are displaying their regular notifications.","kind":"direction","condition":null},
@@ -3795,6 +3910,7 @@ const scenes = [
       {"ref":3029,"raw":"The house is beginning its usual morning routine.","kind":"direction","condition":null},
       {"ref":3030,"raw":"He looks toward the dining area.","kind":"direction","condition":null},
       {"ref":3031,"raw":"His parents are awake.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"exhausted"}
       {"ref":3032,"raw":"He takes a deep breath and begins walking toward them.","kind":"direction","condition":null},
       {"ref":3033,"raw":"He has nowhere else to go.","kind":"direction","condition":null},
       {"ref":3034,"raw":"[END ROUTE B]","kind":"routeEnd","target":"ACT03_SCENE05_THE_HOUSEHOLD","condition":null},
@@ -3814,7 +3930,7 @@ const scenes = [
     "Day": "0X",
     "Location": "Adrian's Residence — Dining Area"
   },
-  "background": null,
+  "background": "Assets/Backgrounds/Dining area.jpg",
   "audioAsset": null,
   "audioLabel": null,
   "placeholder": false,
@@ -3822,14 +3938,18 @@ const scenes = [
   "next": "ACT04_SCENE01_THE_WARD"
 ,
     "steps": [
+      {"kind":"sprite","action":"show","characterId":"CHAR_MOTHER","position":"center"},
       {"ref":3039,"raw":"SCENE 00 — THE HOUSEHOLD","kind":"meta"},
       {"ref":3040,"raw":"ACT 3 · TARTARUS","kind":"meta"},
       {"ref":3041,"raw":"Day: 0X","kind":"meta"},
       {"ref":3042,"raw":"Location: Adrian's Residence — Dining Area","kind":"meta"},
       {"ref":3043,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":3044,"raw":"Morning.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_MOTHER","expression":"worried"}
       {"ref":3045,"raw":"Adrian's parents are preparing for the day. The dining area is quiet. His mother is arranging breakfast while his father reviews a few household updates on his device.","kind":"direction","condition":null},
       {"ref":3046,"raw":"Adrian enters.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"show","characterId":"CHAR_MOTHER","position":"left"},
+      {"kind":"sprite","action":"show","characterId":"CHAR_ADRIAN","position":"right"},
       {"ref":3047,"raw":"[VISUAL DIRECTION — ROUTE CONTINUITY]","kind":"cue"},
       {"ref":3048,"raw":"[ROUTE A — IF HIDE WAS SELECTED]","kind":"routeMarker"},
       {"ref":3049,"raw":"Adrian enters from the hallway.","kind":"direction","condition":"hide"},
@@ -3843,6 +3963,7 @@ const scenes = [
       {"ref":3057,"raw":"He does not mention where he has been.","kind":"direction","condition":"escape"},
       {"ref":3058,"raw":"[ROUTES CONVERGED]","kind":"routeMarker"},
       {"ref":3059,"raw":"His mother looks up.","kind":"narration","condition":null,"text":"His mother looks up."},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"tired"}
       {"ref":3060,"raw":"MOTHER: Good morning. I was about to call you.","kind":"dialogue","text":"Good morning. I was about to call you.","speaker":"Mother","characterId":"CHAR_MOTHER","condition":null},
       {"ref":3061,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":3062,"raw":"She notices his appearance.","kind":"direction","condition":null},
@@ -3956,6 +4077,7 @@ const scenes = [
       {"ref":3170,"raw":"He begins pacing around the dining area.","kind":"direction","condition":null},
       {"ref":3171,"raw":"ADRIAN: It notices something. It records it. It makes a recommendation. Then everyone follows it because apparently it's the most reasonable thing to do.","kind":"dialogue","text":"It notices something. It records it. It makes a recommendation. Then everyone follows it because apparently it's the most reasonable thing to do.","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":3172,"raw":"MOTHER: That's not fair. Nobody is forcing you to do anything.","kind":"dialogue","text":"That's not fair. Nobody is forcing you to do anything.","speaker":"Mother","characterId":"CHAR_MOTHER","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"angry"}
       {"ref":3173,"raw":"ADRIAN: Then why is there medication on the table? Why does everyone already know something is wrong with me?","kind":"dialogue","text":"Then why is there medication on the table? Why does everyone already know something is wrong with me?","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":3174,"raw":"FATHER: Because we are concerned about you. Your mother and I have noticed that you've been struggling.","kind":"dialogue","text":"Because we are concerned about you. Your mother and I have noticed that you've been struggling.","speaker":"Father","characterId":"CHAR_FATHER","condition":null},
       {"ref":3175,"raw":"ADRIAN: And what did you do? You let it decide what I needed!","kind":"dialogue","text":"And what did you do? You let it decide what I needed!","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
@@ -3963,9 +4085,12 @@ const scenes = [
       {"ref":3177,"raw":"ADRIAN: You don't even know what it is!","kind":"dialogue","text":"You don't even know what it is!","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":3178,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":3179,"raw":"His father stands.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_MOTHER"},
+      {"kind":"sprite","action":"show","characterId":"CHAR_FATHER","position":"left"},
       {"ref":3180,"raw":"FATHER: That's enough. Sit down. We can talk about this without shouting.","kind":"dialogue","text":"That's enough. Sit down. We can talk about this without shouting.","speaker":"Father","characterId":"CHAR_FATHER","condition":null},
       {"ref":3181,"raw":"ADRIAN: I don't want to sit down!","kind":"dialogue","text":"I don't want to sit down!","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":3182,"raw":"[VISUAL DIRECTION]","kind":"cue"},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"angry-neutral"}
       {"ref":3183,"raw":"He sweeps his arm across the table. The glass falls and shatters. The medication container tumbles to the floor.","kind":"direction","condition":null},
       {"ref":3184,"raw":"His mother steps backward.","kind":"direction","condition":null},
       {"ref":3185,"raw":"MOTHER: Please!","kind":"dialogue","text":"Please!","speaker":"Mother","characterId":"CHAR_MOTHER","condition":null},
@@ -3983,6 +4108,8 @@ const scenes = [
       {"ref":3197,"raw":"MOTHER'S GUIDE: Understood. I will coordinate a household health response. Please maintain a safe environment and remain with him until assistance arrives.","kind":"dialogue","text":"Understood. I will coordinate a household health response. Please maintain a safe environment and remain with him until assistance arrives.","speaker":"Mother's Guide","characterId":"CHAR_MOTHERS_GUIDE","condition":null},
       {"ref":3198,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":3199,"raw":"His mother turns toward him.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_FATHER"},
+      {"kind":"sprite","action":"show","characterId":"CHAR_MOTHER","position":"left"},
       {"ref":3200,"raw":"ADRIAN: What did you do?","kind":"dialogue","text":"What did you do?","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":3201,"raw":"MOTHER: I called for help, sweetheart.","kind":"dialogue","text":"I called for help, sweetheart.","speaker":"Mother","characterId":"CHAR_MOTHER","condition":null},
       {"ref":3202,"raw":"ADRIAN: You called them?","kind":"dialogue","text":"You called them?","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
@@ -4008,6 +4135,8 @@ const scenes = [
       {"ref":3222,"raw":"ADRIAN: I don't want them here!","kind":"dialogue","text":"I don't want them here!","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":3223,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":3224,"raw":"His father approaches slowly, keeping his voice calm.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_MOTHER"},
+      {"kind":"sprite","action":"show","characterId":"CHAR_FATHER","position":"left"},
       {"ref":3225,"raw":"FATHER: Listen to me. Nobody is trying to punish you. You need rest, and you need someone who can help you through this.","kind":"dialogue","text":"Listen to me. Nobody is trying to punish you. You need rest, and you need someone who can help you through this.","speaker":"Father","characterId":"CHAR_FATHER","condition":null},
       {"ref":3226,"raw":"ADRIAN: You don't understand.","kind":"dialogue","text":"You don't understand.","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":3227,"raw":"FATHER: Then we'll help you explain it. You don't have to do everything alone.","kind":"dialogue","text":"Then we'll help you explain it. You don't have to do everything alone.","speaker":"Father","characterId":"CHAR_FATHER","condition":null},
@@ -4052,10 +4181,13 @@ const scenes = [
       {"ref":3266,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":3267,"raw":"She opens the door.","kind":"direction","condition":null},
       {"ref":3268,"raw":"Two Civic Health Response officers enter, accompanied by Dr. Von Dim. Their uniforms are clean and understated. They carry a compact medical case and a portable assessment device.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_FATHER"},
+      {"kind":"sprite","action":"show","characterId":"CHAR_DR_VON_DIM","position":"left"},
       {"ref":3269,"raw":"They greet the parents politely.","kind":"direction","condition":null},
       {"ref":3270,"raw":"RESPONSE OFFICER 1: Good morning. We're here in response to your household assistance request.","kind":"dialogue","text":"Good morning. We're here in response to your household assistance request.","speaker":"Response Officer 1","characterId":"CHAR_RESPONSE_OFFICER_1","condition":null},
       {"ref":3271,"raw":"MOTHER: Thank you for coming.","kind":"dialogue","text":"Thank you for coming.","speaker":"Mother","characterId":"CHAR_MOTHER","condition":null},
       {"ref":3272,"raw":"RESPONSE OFFICER 1: We understand that your son has been experiencing significant distress. Is he the individual requiring assistance?","kind":"dialogue","text":"We understand that your son has been experiencing significant distress. Is he the individual requiring assistance?","speaker":"Response Officer 1","characterId":"CHAR_RESPONSE_OFFICER_1","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"exhausted"}
       {"ref":3273,"raw":"MOTHER: Yes. He's been awake all night. He's been very frightened, and he has been refusing his medication. We weren't sure what to do.","kind":"dialogue","text":"Yes. He's been awake all night. He's been very frightened, and he has been refusing his medication. We weren't sure what to do.","speaker":"Mother","characterId":"CHAR_MOTHER","condition":null},
       {"ref":3274,"raw":"RESPONSE OFFICER 1: Thank you for informing us. We'll make sure he receives an appropriate assessment.","kind":"dialogue","text":"Thank you for informing us. We'll make sure he receives an appropriate assessment.","speaker":"Response Officer 1","characterId":"CHAR_RESPONSE_OFFICER_1","condition":null},
       {"ref":3275,"raw":"[VISUAL DIRECTION]","kind":"cue"},
@@ -4082,6 +4214,8 @@ const scenes = [
       {"ref":3296,"raw":"DR. VON DIM: Let's give him a moment. There's no need to rush him.","kind":"dialogue","text":"Let's give him a moment. There's no need to rush him.","speaker":"Dr. Von Dim","characterId":"CHAR_DR_VON_DIM","condition":null},
       {"ref":3297,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":3298,"raw":"One of the officers approaches, keeping a respectful distance.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_DR_VON_DIM"},
+      {"kind":"sprite","action":"show","characterId":"CHAR_RESPONSE_OFFICER_1","position":"left"},
       {"ref":3299,"raw":"RESPONSE OFFICER 1: We can walk together. You don't need to worry about anything else right now.","kind":"dialogue","text":"We can walk together. You don't need to worry about anything else right now.","speaker":"Response Officer 1","characterId":"CHAR_RESPONSE_OFFICER_1","condition":null},
       {"ref":3300,"raw":"ADRIAN: Don't touch me.","kind":"dialogue","text":"Don't touch me.","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":3301,"raw":"RESPONSE OFFICER 1: All right. We won't rush you. But we do need to get you somewhere safe.","kind":"dialogue","text":"All right. We won't rush you. But we do need to get you somewhere safe.","speaker":"Response Officer 1","characterId":"CHAR_RESPONSE_OFFICER_1","condition":null},
@@ -4108,6 +4242,8 @@ const scenes = [
       {"ref":3322,"raw":"The familiar dining area. The broken display. The scattered medication. His parents standing at the doorway.","kind":"direction","condition":null},
       {"ref":3323,"raw":"He tries to say something, but the words do not come.","kind":"direction","condition":null},
       {"ref":3324,"raw":"Dr. Von Dim helps him into the vehicle.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_RESPONSE_OFFICER_1"},
+      {"kind":"sprite","action":"show","characterId":"CHAR_DR_VON_DIM","position":"left"},
       {"ref":3325,"raw":"His mother remains at the entrance, one hand over her mouth.","kind":"direction","condition":null},
       {"ref":3326,"raw":"MOTHER: We love you.","kind":"dialogue","text":"We love you.","speaker":"Mother","characterId":"CHAR_MOTHER","condition":null},
       {"ref":3327,"raw":"[VISUAL DIRECTION]","kind":"cue"},
@@ -4123,6 +4259,8 @@ const scenes = [
       {"ref":3337,"raw":"They stand together at the doorway, reassured that their son is now receiving the care he needs.","kind":"dialogue","text":"They stand together at the doorway, reassured that their son is now receiving the care he needs.","speaker":"Mother's Guide","characterId":"CHAR_MOTHERS_GUIDE","condition":null},
       {"ref":3338,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":3339,"raw":"Inside the vehicle, Adrian sits between the response officers.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_DR_VON_DIM"},
+      {"kind":"sprite","action":"show","characterId":"CHAR_RESPONSE_OFFICER_1","position":"left"},
       {"ref":3340,"raw":"He looks through the window.","kind":"direction","condition":null},
       {"ref":3341,"raw":"He is no longer in control of where he is going.","kind":"direction","condition":null},
       {"ref":3342,"raw":"RESPONSE OFFICERS' GUIDE: The subject has become self aware. Subject is to undergo Lethe.","kind":"dialogue","text":"The subject has become self aware. Subject is to undergo Lethe.","speaker":"Response Officers' Guide","characterId":"CHAR_RESPONSE_OFFICERS_GUIDE","condition":null},
@@ -4142,7 +4280,7 @@ const scenes = [
     "Day": "06",
     "Location": "Civic Medical Centre — Restorative Care Ward"
   },
-  "background": null,
+  "background": "Assets/Backgrounds/Care ward.jpg",
   "audioAsset": null,
   "audioLabel": null,
   "placeholder": false,
@@ -4164,6 +4302,8 @@ const scenes = [
       {"ref":3356,"raw":"Adrian stirs.","kind":"direction","condition":null},
       {"ref":3357,"raw":"His eyes open slowly. He looks at the ceiling, then toward the window. He tries to sit up but stops when he feels a heaviness in his head.","kind":"direction","condition":null},
       {"ref":3358,"raw":"Xyra notices.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"show","characterId":"CHAR_XYRA","position":"center"}
+      {"kind":"sprite","action":"expression","characterId":"CHAR_XYRA","expression":"worried"}
       {"ref":3359,"raw":"XYRA: Hey. Don't get up too quickly.","kind":"dialogue","text":"Hey. Don't get up too quickly.","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":3360,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":3361,"raw":"She puts down her device and leans closer.","kind":"direction","condition":null},
@@ -4196,6 +4336,7 @@ const scenes = [
       {"ref":3388,"raw":"XYRA: I know what you mean. You don't look particularly impressive yourself.","kind":"dialogue","text":"I know what you mean. You don't look particularly impressive yourself.","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":3389,"raw":"ADRIAN: Fair enough.","kind":"dialogue","text":"Fair enough.","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":3390,"raw":"[VISUAL DIRECTION]","kind":"cue"},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_XYRA","expression":"smiling"}
       {"ref":3391,"raw":"She smiles and brushes a stray strand of hair away from his forehead.","kind":"direction","condition":null},
       {"ref":3392,"raw":"XYRA: I went home to get some clothes yesterday, but I came back after. Your mother insisted I eat something before staying the night.","kind":"dialogue","text":"I went home to get some clothes yesterday, but I came back after. Your mother insisted I eat something before staying the night.","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":3393,"raw":"ADRIAN: Did you?","kind":"dialogue","text":"Did you?","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
@@ -4359,6 +4500,9 @@ const scenes = [
       {"ref":3552,"raw":"She notices that he is awake.","kind":"direction","condition":null},
       {"ref":3553,"raw":"MOTHER: Sweetheart?","kind":"dialogue","text":"Sweetheart?","speaker":"Mother","characterId":"CHAR_MOTHER","condition":null},
       {"ref":3554,"raw":"[VISUAL DIRECTION]","kind":"cue"},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_XYRA"}
+      {"kind":"sprite","action":"show","characterId":"CHAR_MOTHER","position":"center"}
+      {"kind":"sprite","action":"expression","characterId":"CHAR_MOTHER","expression":"worried"}
       {"ref":3555,"raw":"She stands immediately.","kind":"direction","condition":null},
       {"ref":3556,"raw":"MOTHER: You're awake.","kind":"dialogue","text":"You're awake.","speaker":"Mother","characterId":"CHAR_MOTHER","condition":null},
       {"ref":3557,"raw":"ADRIAN: Morning, Mama.","kind":"dialogue","text":"Morning, Mama.","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
@@ -4375,6 +4519,9 @@ const scenes = [
       {"ref":3568,"raw":"ADRIAN: It's not very bad.","kind":"dialogue","text":"It's not very bad.","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":3569,"raw":"MOTHER: They can assess it anyway.","kind":"dialogue","text":"They can assess it anyway.","speaker":"Mother","characterId":"CHAR_MOTHER","condition":null},
       {"ref":3570,"raw":"[VISUAL DIRECTION]","kind":"cue"},
+      {"kind":"sprite","action":"show","characterId":"CHAR_MOTHER","position":"left"}
+      {"kind":"sprite","action":"show","characterId":"CHAR_FATHER","position":"right"}
+      {"kind":"sprite","action":"expression","characterId":"CHAR_FATHER","expression":"serious"}
       {"ref":3571,"raw":"His father wakes and joins them.","kind":"direction","condition":null},
       {"ref":3572,"raw":"FATHER: Good morning, son.","kind":"dialogue","text":"Good morning, son.","speaker":"Father","characterId":"CHAR_FATHER","condition":null},
       {"ref":3573,"raw":"ADRIAN: Morning, Dad.","kind":"dialogue","text":"Morning, Dad.","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
@@ -4439,6 +4586,10 @@ const scenes = [
       {"ref":3633,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":3634,"raw":"Later that morning.","kind":"direction","condition":null},
       {"ref":3635,"raw":"The breakfast tray has been placed on the bedside table. Adrian has eaten a little. His mother and father sit nearby, while Xyra remains in her chair.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_MOTHER"}
+      {"kind":"sprite","action":"hide","characterId":"CHAR_FATHER"}
+      {"kind":"sprite","action":"show","characterId":"CHAR_DR_VON_DIM","position":"center"}
+      {"kind":"sprite","action":"expression","characterId":"CHAR_DR_VON_DIM","expression":"serious"}
       {"ref":3636,"raw":"The door opens. Dr. Von Dim enters with a care coordinator carrying a tablet.","kind":"direction","condition":null},
       {"ref":3637,"raw":"DR. VON DIM: Good morning. I see you've woken up.","kind":"dialogue","text":"Good morning. I see you've woken up.","speaker":"Dr. Von Dim","characterId":"CHAR_DR_VON_DIM","condition":null},
       {"ref":3638,"raw":"ADRIAN: Good morning.","kind":"dialogue","text":"Good morning.","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
@@ -4516,6 +4667,9 @@ const scenes = [
       {"ref":3710,"raw":"ADRIAN: I was already expecting something to be wrong.","kind":"dialogue","text":"I was already expecting something to be wrong.","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":3711,"raw":"DR. VON DIM: Which made it more difficult to evaluate the response independently.","kind":"dialogue","text":"Which made it more difficult to evaluate the response independently.","speaker":"Dr. Von Dim","characterId":"CHAR_DR_VON_DIM","condition":null},
       {"ref":3712,"raw":"[VISUAL DIRECTION]","kind":"cue"},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_DR_VON_DIM"}
+      {"kind":"sprite","action":"show","characterId":"CHAR_XYRA","position":"center"}
+      {"kind":"sprite","action":"expression","characterId":"CHAR_XYRA","expression":"worriedsick"}
       {"ref":3713,"raw":"He glances at Xyra.","kind":"direction","condition":null},
       {"ref":3714,"raw":"ADRIAN: I think I made you uncomfortable.","kind":"dialogue","text":"I think I made you uncomfortable.","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":3715,"raw":"XYRA: A little.","kind":"dialogue","text":"A little.","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
@@ -4570,9 +4724,14 @@ const scenes = [
       {"ref":3764,"raw":"ADRIAN: I understand.","kind":"dialogue","text":"I understand.","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":3765,"raw":"DR. VON DIM: Good. We'll review your condition again this afternoon.","kind":"dialogue","text":"Good. We'll review your condition again this afternoon.","speaker":"Dr. Von Dim","characterId":"CHAR_DR_VON_DIM","condition":null},
       {"ref":3766,"raw":"[VISUAL DIRECTION]","kind":"cue"},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_XYRA"}
       {"ref":3767,"raw":"Dr. Von Dim stands and speaks briefly with the care coordinator before leaving.","kind":"direction","condition":null},
       {"ref":3769,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":3770,"raw":"The room settles again.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"show","characterId":"CHAR_MOTHER","position":"left"}
+      {"kind":"sprite","action":"show","characterId":"CHAR_FATHER","position":"right"}
+      {"kind":"sprite","action":"expression","characterId":"CHAR_MOTHER","expression":"worried"}
+      {"kind":"sprite","action":"expression","characterId":"CHAR_FATHER","expression":"serious"}
       {"ref":3771,"raw":"His mother moves closer to the bed.","kind":"direction","condition":null},
       {"ref":3772,"raw":"MOTHER: How did that go?","kind":"dialogue","text":"How did that go?","speaker":"Mother","characterId":"CHAR_MOTHER","condition":null},
       {"ref":3773,"raw":"ADRIAN: Fine. They explained what happened and what they'll be doing next.","kind":"dialogue","text":"Fine. They explained what happened and what they'll be doing next.","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
@@ -4617,6 +4776,10 @@ const scenes = [
       {"ref":3812,"raw":"XYRA: Good.","kind":"dialogue","text":"Good.","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":3813,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":3814,"raw":"She returns to her chair.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_MOTHER"}
+      {"kind":"sprite","action":"hide","characterId":"CHAR_FATHER"}
+      {"kind":"sprite","action":"show","characterId":"CHAR_XYRA","position":"center"}
+      {"kind":"sprite","action":"expression","characterId":"CHAR_XYRA","expression":"smiling"}
       {"ref":3815,"raw":"His mother and father move toward the window to speak quietly with the care coordinator, leaving the two of them some privacy.","kind":"direction","condition":null},
       {"ref":3816,"raw":"XYRA: I should probably go home later and get some proper sleep.","kind":"dialogue","text":"I should probably go home later and get some proper sleep.","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":3817,"raw":"ADRIAN: You should.","kind":"dialogue","text":"You should.","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
@@ -4718,14 +4881,21 @@ const scenes = [
   "next": "ACT04_SCENE03_THE_RETURN"
 ,
     "steps": [
+      {"kind":"sprite","action":"show","characterId":"CHAR_ADRIAN","position":"left"},
+      {"kind":"sprite","action":"show","characterId":"CHAR_XYRA","position":"right"},
       {"ref":3895,"raw":"SCENE 01 — THE COAST","kind":"meta"},
       {"ref":3896,"raw":"ACT 4 · LETHE","kind":"meta"},
       {"ref":3897,"raw":"Day: 09","kind":"meta"},
       {"ref":3898,"raw":"[CONTINUATION]","kind":"cue","condition":null},
       {"ref":3899,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":3900,"raw":"They arrive at the lower path.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_ADRIAN"}
+      {"kind":"sprite","action":"hide","characterId":"CHAR_XYRA"}
       {"ref":3901,"raw":"The water is considerably closer now. Small waves move against the shore, leaving thin lines of foam along the sand.","kind":"direction","condition":null},
       {"ref":3902,"raw":"A few families occupy the nearby seating areas. Children play along the water's edge while their parents watch from a distance.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"show","characterId":"CHAR_ADRIAN","position":"left"}
+      {"kind":"sprite","action":"show","characterId":"CHAR_XYRA","position":"right"}
+      {"kind":"sprite","action":"expression","characterId":"CHAR_XYRA","expression":"playful"}
       {"ref":3903,"raw":"Xyra walks ahead briefly before turning toward him.","kind":"direction","condition":null},
       {"ref":3904,"raw":"XYRA","kind":"speakerLabel","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":3905,"raw":"\"Come on. It's nicer down here.\"","kind":"dialogue","text":"\"Come on. It's nicer down here.\"","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
@@ -4751,8 +4921,13 @@ const scenes = [
       {"ref":3925,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":3926,"raw":"She takes his hand.","kind":"direction","condition":null},
       {"ref":3927,"raw":"For a while, they continue walking without speaking.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_ADRIAN"}
+      {"kind":"sprite","action":"hide","characterId":"CHAR_XYRA"}
       {"ref":3928,"raw":"The afternoon sunlight reflects off the water.","kind":"direction","condition":null},
       {"ref":3929,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
+      {"kind":"sprite","action":"show","characterId":"CHAR_ADRIAN","position":"left"}
+      {"kind":"sprite","action":"show","characterId":"CHAR_XYRA","position":"right"}
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"thoughtful"}
       {"ref":3930,"raw":"\"Can I ask you something?\"","kind":"dialogue","text":"\"Can I ask you something?\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":3931,"raw":"XYRA","kind":"speakerLabel","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":3932,"raw":"\"Of course.\"","kind":"dialogue","text":"\"Of course.\"","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
@@ -4768,6 +4943,7 @@ const scenes = [
       {"ref":3942,"raw":"XYRA","kind":"speakerLabel","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":3943,"raw":"\"I don't know. Little things, I suppose.\"","kind":"dialogue","text":"\"I don't know. Little things, I suppose.\"","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":3944,"raw":"[She smiles faintly.]","kind":"direction","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_XYRA","expression":"smiling"},
       {"ref":3945,"raw":"\"I sometimes wonder what he would've looked like. Whether he would've been anything like me.\"","kind":"dialogue","text":"\"I sometimes wonder what he would've looked like. Whether he would've been anything like me.\"","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":3946,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":3947,"raw":"\"He probably would've been a handful.\"","kind":"dialogue","text":"\"He probably would've been a handful.\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
@@ -4778,6 +4954,7 @@ const scenes = [
       {"ref":3952,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":3953,"raw":"They continue walking.","kind":"direction","condition":null},
       {"ref":3954,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_XYRA","expression":"worried"}
       {"ref":3955,"raw":"\"Do you ever wish things had been different?\"","kind":"dialogue","text":"\"Do you ever wish things had been different?\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":3956,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":3957,"raw":"She slows down.","kind":"direction","condition":null},
@@ -4808,6 +4985,7 @@ const scenes = [
       {"ref":3982,"raw":"For a moment, he thinks about what he might have said during their earlier conversations. All the questions, the explanations, the attempts to establish whether something was right or wrong.","kind":"direction","condition":null},
       {"ref":3983,"raw":"He realizes that he had been asking her to resolve something that neither of them could fully understand.","kind":"direction","condition":null},
       {"ref":3984,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"worried"}
       {"ref":3985,"raw":"\"I'm sorry.\"","kind":"dialogue","text":"\"I'm sorry.\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":3986,"raw":"XYRA","kind":"speakerLabel","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":3987,"raw":"\"For what?\"","kind":"dialogue","text":"\"For what?\"","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
@@ -4823,13 +5001,18 @@ const scenes = [
       {"ref":3997,"raw":"XYRA","kind":"speakerLabel","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":3998,"raw":"\"Well, you're listening now.\"","kind":"dialogue","text":"\"Well, you're listening now.\"","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":3999,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"neutral-speaking"}
       {"ref":4000,"raw":"\"I'm trying.\"","kind":"dialogue","text":"\"I'm trying.\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":4001,"raw":"XYRA","kind":"speakerLabel","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":4002,"raw":"\"I know.\"","kind":"dialogue","text":"\"I know.\"","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":4003,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":4004,"raw":"They stop near the railing.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_ADRIAN"}
+      {"kind":"sprite","action":"hide","characterId":"CHAR_XYRA"}
       {"ref":4005,"raw":"The sea stretches toward the horizon. The waves continue their steady movement against the shore.","kind":"direction","condition":null},
       {"ref":4006,"raw":"XYRA","kind":"speakerLabel","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
+      {"kind":"sprite","action":"show","characterId":"CHAR_ADRIAN","position":"left"}
+      {"kind":"sprite","action":"show","characterId":"CHAR_XYRA","position":"right"}
       {"ref":4007,"raw":"\"Do you remember what you told me you wanted to become?\"","kind":"dialogue","text":"\"Do you remember what you told me you wanted to become?\"","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":4008,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":4009,"raw":"\"A scientist?\"","kind":"dialogue","text":"\"A scientist?\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
@@ -4849,6 +5032,7 @@ const scenes = [
       {"ref":4023,"raw":"\"Maybe.\"","kind":"dialogue","text":"\"Maybe.\"","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":4024,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":4025,"raw":"He laughs.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_XYRA","expression":"playful"}
       {"ref":4026,"raw":"She turns toward him and adjusts the collar of his shirt.","kind":"direction","condition":null},
       {"ref":4027,"raw":"XYRA","kind":"speakerLabel","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":4028,"raw":"\"Just promise me something.\"","kind":"dialogue","text":"\"Just promise me something.\"","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
@@ -4867,8 +5051,12 @@ const scenes = [
       {"ref":4041,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":4042,"raw":"\"All right. I promise.\"","kind":"dialogue","text":"\"All right. I promise.\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":4043,"raw":"[VISUAL DIRECTION]","kind":"cue"},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_XYRA","expression":"smiling"}
       {"ref":4044,"raw":"She smiles and gives him a quick kiss.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_XYRA","expression":"smiling"},
       {"ref":4045,"raw":"They remain beside the railing.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_ADRIAN"}
+      {"kind":"sprite","action":"hide","characterId":"CHAR_XYRA"}
       {"ref":4046,"raw":"A distant public announcement sounds from the promenade speakers.","kind":"direction","condition":null},
       {"ref":4047,"raw":"PUBLIC ANNOUNCEMENT","kind":"speakerLabel","speaker":"Public Announcement","characterId":"CHAR_PUBLIC_ANNOUNCEMENT","condition":null},
       {"ref":4048,"raw":"\"Residents are reminded that scheduled community activities will conclude shortly. We encourage everyone to make use of their available transportation services. Have a pleasant afternoon.\"","kind":"dialogue","text":"\"Residents are reminded that scheduled community activities will conclude shortly. We encourage everyone to make use of their available transportation services. Have a pleasant afternoon.\"","speaker":"Public Announcement","characterId":"CHAR_PUBLIC_ANNOUNCEMENT","condition":null},
@@ -4876,6 +5064,8 @@ const scenes = [
       {"ref":4050,"raw":"Adrian looks toward the speakers.","kind":"direction","condition":null},
       {"ref":4051,"raw":"Then toward the sea.","kind":"direction","condition":null},
       {"ref":4052,"raw":"XYRA","kind":"speakerLabel","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
+      {"kind":"sprite","action":"show","characterId":"CHAR_ADRIAN","position":"left"}
+      {"kind":"sprite","action":"show","characterId":"CHAR_XYRA","position":"right"}
       {"ref":4053,"raw":"\"We should probably head back.\"","kind":"dialogue","text":"\"We should probably head back.\"","speaker":"Xyra","characterId":"CHAR_XYRA","condition":null},
       {"ref":4054,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":4055,"raw":"\"Already?\"","kind":"dialogue","text":"\"Already?\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
@@ -4890,6 +5080,8 @@ const scenes = [
       {"ref":4064,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":4065,"raw":"She takes his hand.","kind":"direction","condition":null},
       {"ref":4066,"raw":"They begin walking back along the promenade.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_ADRIAN"}
+      {"kind":"sprite","action":"hide","characterId":"CHAR_XYRA"}
       {"ref":4067,"raw":"The camera slowly pulls away from them.","kind":"direction","condition":null},
       {"ref":4068,"raw":"For the first time in several days, Adrian does not appear to be searching for anything.","kind":"direction","condition":null},
       {"ref":4069,"raw":"He simply walks beside her.","kind":"direction","condition":null},
@@ -4921,6 +5113,7 @@ const scenes = [
   "next": null
 ,
     "steps": [
+      {"kind":"sprite","action":"show","characterId":"CHAR_ADRIAN","position":"center"},
       {"ref":4072,"raw":"SCENE 01 — THE RETURN","kind":"meta"},
       {"ref":4073,"raw":"ACT 4 · LETHE","kind":"meta"},
       {"ref":4074,"raw":"Day: 10","kind":"meta"},
@@ -4931,6 +5124,9 @@ const scenes = [
       {"ref":4079,"raw":"Audio: Quiet household ambience, faint notifications, evening room tone","kind":"meta"},
       {"ref":4080,"raw":"[VISUAL DIRECTION]","kind":"cue"},
       {"ref":4081,"raw":"The screen fades in from black.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"show","characterId":"CHAR_ADRIAN","position":"right"}
+      {"kind":"sprite","action":"show","characterId":"CHAR_MOTHER","position":"left"}
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"thoughtful"}
       {"ref":4082,"raw":"Adrian enters his bedroom.","kind":"direction","condition":null},
       {"ref":4083,"raw":"Several days have passed since his admission to the Civic Medical Centre.","kind":"direction","condition":null},
       {"ref":4084,"raw":"His recovery programme has progressed, and he has been cleared to resume his regular activities under the recommended follow-up arrangements.","kind":"direction","condition":null},
@@ -4975,6 +5171,10 @@ const scenes = [
       {"ref":4123,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":4124,"raw":"\"Thank you.\"","kind":"dialogue","text":"\"Thank you.\"","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
       {"ref":4125,"raw":"[VISUAL DIRECTION]","kind":"cue"},
+      {"kind":"sprite","action":"hide","characterId":"CHAR_MOTHER"}
+      {"kind":"sprite","action":"show","characterId":"CHAR_ADRIAN","position":"right"}
+      {"kind":"sprite","action":"show","characterId":"CHAR_FATHER","position":"left"}
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"neutral-speaking"}
       {"ref":4126,"raw":"He sits in his chair.","kind":"direction","condition":null},
       {"ref":4127,"raw":"For a moment, he simply looks at the familiar interface.","kind":"direction","condition":null},
       {"ref":4128,"raw":"ADRIAN","kind":"speakerLabel","speaker":"Adrian","characterId":"CHAR_ADRIAN","condition":null},
@@ -5039,6 +5239,7 @@ const scenes = [
       {"ref":4187,"raw":"\"Improve the capacity of civic institutions to anticipate emerging population requirements through the integration of individual, household, and regional indicators.","kind":"narration","condition":null,"text":"\"Improve the capacity of civic institutions to anticipate emerging population requirements through the integration of individual, household, and regional indicators."},
       {"ref":4188,"raw":"The initiative seeks to identify potential discrepancies between projected requirements and observed conditions, allowing appropriate interventions to be implemented before significant deficiencies arise.\"","kind":"narration","condition":null,"text":"The initiative seeks to identify potential discrepancies between projected requirements and observed conditions, allowing appropriate interventions to be implemented before significant deficiencies arise.\""},
       {"ref":4189,"raw":"[VISUAL DIRECTION]","kind":"cue"},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"thoughtful"}
       {"ref":4190,"raw":"He stops scrolling.","kind":"direction","condition":null},
       {"ref":4191,"raw":"He reads the paragraph again.","kind":"direction","condition":null},
       {"ref":4192,"raw":"For a brief moment, the discussion with his adviser returns to him.","kind":"direction","condition":null},
@@ -5082,6 +5283,7 @@ const scenes = [
       {"ref":4230,"raw":"ADRIAN'S GUIDE","kind":"speakerLabel","speaker":"Adrian's Guide","characterId":"CHAR_ADRIANS_GUIDE","condition":null},
       {"ref":4231,"raw":"\"Would you like me to arrange the consultation?\"","kind":"dialogue","text":"\"Would you like me to arrange the consultation?\"","speaker":"Adrian's Guide","characterId":"CHAR_ADRIANS_GUIDE","condition":null},
       {"ref":4232,"raw":"[VISUAL DIRECTION]","kind":"cue"},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"thoughtful"}
       {"ref":4233,"raw":"He considers the question.","kind":"direction","condition":null},
       {"ref":4234,"raw":"He could refuse.","kind":"direction","condition":null},
       {"ref":4235,"raw":"He could return to his previous studies and pursue something else.","kind":"direction","condition":null},
@@ -5102,6 +5304,7 @@ const scenes = [
       {"ref":4250,"raw":"People are returning home.","kind":"direction","condition":null},
       {"ref":4251,"raw":"Household displays update their schedules.","kind":"direction","condition":null},
       {"ref":4252,"raw":"Public services continue operating.","kind":"direction","condition":null},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"neutral-speaking"}
       {"ref":4253,"raw":"Everything is functioning as intended.","kind":"direction","condition":null},
       {"ref":4254,"raw":"[INTERNAL MONOLOGUE — UNRECORDED]","kind":"cue"},
       {"ref":4255,"raw":"I used to think that understanding something meant finding the answer.","kind":"internal","text":"I used to think that understanding something meant finding the answer.","speaker":null,"characterId":"CHAR_ADRIAN","condition":null},
@@ -5130,6 +5333,7 @@ const scenes = [
       {"ref":4278,"raw":"FOLLOW-UP: SCHEDULED","kind":"screen","condition":null,"text":"FOLLOW-UP: SCHEDULED"},
       {"ref":4279,"raw":"REINTEGRATION STATUS: ACTIVE","kind":"screen","condition":null,"text":"REINTEGRATION STATUS: ACTIVE"},
       {"ref":4280,"raw":"[VISUAL DIRECTION]","kind":"cue"},
+      {"kind":"sprite","action":"expression","characterId":"CHAR_ADRIAN","expression":"tired"}
       {"ref":4281,"raw":"Adrian closes the interface.","kind":"direction","condition":null},
       {"ref":4282,"raw":"He turns off his desk lamp.","kind":"direction","condition":null},
       {"ref":4283,"raw":"The room gradually darkens.","kind":"direction","condition":null},

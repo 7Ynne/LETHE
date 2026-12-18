@@ -29,13 +29,14 @@ button:disabled { opacity: 0.4; cursor: default; }
 .background-layer.current { opacity: 1; }
 .background-layer.visible { opacity: 1; }
 #character-layer { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
-.character-sprite { position: absolute; bottom: 0; height: min(88vh, 900px); max-width: 44vw; object-fit: contain; object-position: bottom; transition: opacity 220ms ease, transform 220ms ease; }
+.character-sprite { position: absolute; top: 0; bottom: auto; width: auto; height: 1200px; max-width: none; object-fit: contain; object-position: bottom; transition: opacity 220ms ease, transform 220ms ease; }
 .character-sprite.position-left { left: 4%; }
 .character-sprite.position-center { left: 50%; transform: translateX(-50%); }
 .character-sprite.position-right { right: 4%; }
 .character-sprite.is-entering { animation: sprite-enter 260ms ease-out both; }
 .character-sprite.is-exiting { animation: sprite-exit 240ms ease-in both; }
 .character-sprite.is-expression-changing { animation: expression-change 220ms ease both; }
+#character-layer:has(> .character-sprite.position-left:not(.is-exiting)):has(> .character-sprite.position-right:not(.is-exiting)) > .character-sprite { height: min(75vw, 1200px); }
 @keyframes sprite-enter { from { opacity: 0; translate: 0 1.5rem; } to { opacity: 1; translate: 0 0; } }
 @keyframes sprite-exit { from { opacity: 1; } to { opacity: 0; translate: 0 1rem; } }
 @keyframes expression-change { 0%, 100% { opacity: 1; } 50% { opacity: 0.55; } }
@@ -75,6 +76,5 @@ button:disabled { opacity: 0.4; cursor: default; }
   #topbar button { padding: 0.38rem 0.55rem; font-size: 0.8rem; }
   #textbox { bottom: 0.6rem; width: calc(100% - 1rem); min-height: 8rem; padding: 0.85rem 1rem 1.2rem; }
   #choices { top: 38%; width: calc(100% - 1rem); }
-  .character-sprite { max-width: 65vw; height: 65vh; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 0.01ms !important; scroll-behavior: auto !important; } }

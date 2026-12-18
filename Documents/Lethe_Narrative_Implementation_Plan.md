@@ -1,51 +1,53 @@
 # Lethe - Narrative Implementation Planning Document
 
-**Status:** Planning draft for narrative-architecture review. No game code is changed by this document.
-**Authoritative source:** `Documents/Lethe_Formatted_Final.docx`. Existing `scenes.js` is treated only as a legacy implementation and is not used to establish the narrative.
+**Status:** Updated for the recovered Act 1 implementation. Existing narrative source references and unresolved DOCX issues are retained.
+**Source authority:** `Documents/Lethe_Formatted_Final.docx` remains authoritative for its original scenes. `Documents/Lethe_Act1_Recovered_Scenes_04-06.md` is the source for the recovered Cafeteria body and added Classroom and Last Entry scenes. `scenes.js` is implementation data, not a narrative authority.
 **Reference system:** `p.N` means paragraph N in the Word document, numbered in document order. Source text shown as evidence is read directly from the DOCX; no narrative passage is rewritten.
 
 ## Confirmed source facts and proposed implementation decisions
 
 ### Confirmed from the source
 
-- The Word document contains 17 scene headings distributed across four Acts.
-- Scene order below follows the document exactly.
-- Choice labels, route labels, transition markers, and character labels are taken from the Word document.
-- A single embedded Word image exists, but no approved game asset filename is specified by the narrative source. The `Assets` folder is empty.
+- The Word document contains 17 original scene headings distributed across four Acts.
+- The recovered supplement supplies the body for the existing DOCX Cafeteria scene and two additional Act 1 scenes, Classroom and Last Entry. The implementation inventory now has 19 scenes total: 7 in Act 1, 4 in Act 2, 5 in Act 3, and 3 in Act 4.
+- Original DOCX scene order, choices, and route markers remain as documented below; the three recovered scenes follow Cafeteria in supplement order.
+- A single embedded Word image exists. Background image files and verified/provisional assignments are documented in `Documents/Lethe_Asset_Mapping_Draft.md`.
 - There are no `[NARRATION]` section labels. Visual direction, internal-monologue, dialogue, and production labels are present.
 
-### Proposed decisions (not source facts)
+### Implementation decisions now in use
 
-- Use the globally unique ID convention proposed in section 9; IDs below are planning IDs only and have not been applied to game files.
-- Leave destinations, speakers, assets, and scene bodies marked unresolved until reviewed against the original Google Docs.
+- Keep existing scene IDs where present. The Cafeteria retains `ACT01_SCENE05_CAFETERIA`; the two new supplement scenes use `ACT01_SCENE06_THE_CLASSROOM` and `ACT01_SCENE07_THE_LAST_ENTRY`.
+- Destinations not confirmed by the source remain marked unresolved. Recovered transition markers are mapped only where their numbered targets correspond to these supplied scene headings.
 - Document order alone is not evidence of a conditional branch or explicit scene transition.
 
 ## 1. Complete scene inventory by Act
 
-Scene IDs below use source order within each Act and a title slug. They are proposed, not authoritative. Paragraph spans are source-document anchors.
+Scene IDs use source order within each Act and a title slug; original source headings are preserved. DOCX paragraph spans and supplement line ranges remain distinct anchors.
 
 ### Act 1 - ACT 1 · INTRODUCTION
 
-| Proposed ID | Source scene heading | Source paragraph span | Source location / background labels | Inventory notes |
+| Scene ID | Source scene heading | Source paragraph span | Source location / background labels | Inventory notes |
 |---|---|---:|---|---|
 | `ACT01_SCENE01_THE_RECORDING` | SCENE 01 — THE RECORDING | p.1-p.44 | Location: Adrian's Bedroom; background label: Bedroom interior (asset TBD) | No inventory-specific issue detected. |
 | `ACT01_SCENE02_BREAKFAST` | SCENE 01.B — BREAKFAST | p.45-p.76 | Location: Adrian's Dining room; background label: Dining room (asset TBD) | No inventory-specific issue detected. |
 | `ACT01_SCENE03_THE_TRAIN` | SCENE 02 — THE TRAIN | p.77-p.141 | Location: TRAIN; background label: Train interior (asset TBD) | No inventory-specific issue detected. |
 | `ACT01_SCENE04_SCHOOL_LOBBY` | SCENE 03 — SCHOOL LOBBY | p.142-p.173 | Location: SCHOOL; background label: School hallway (asset TBD) | No inventory-specific issue detected. |
-| `ACT01_SCENE05_CAFETERIA` | SCENE 04 — CAFETERIA | p.174-p.181 | Location: SCHOOL; background label: Cafeteria (asset TBD) | Metadata only; no scene body present. |
+| `ACT01_SCENE05_CAFETERIA` | SCENE 04 — CAFETERIA | DOCX p.174-p.181; supplement L1-L376 | Location: SCHOOL; Cafeteria; `Assets/Backgrounds/Cafeteria_.jpg` | DOCX remains metadata-only; full body recovered from supplement. Existing ID retained. |
+| `ACT01_SCENE06_THE_CLASSROOM` | SCENE 05 — THE CLASSROOM | supplement L384-L578 | Location: School; Classroom; `Assets/Backgrounds/Classroom_.jpg` | Recovered scene; confirmed background match. |
+| `ACT01_SCENE07_THE_LAST_ENTRY` | SCENE 06 — THE LAST ENTRY | supplement L586-L840 | Location: Main Character's Bedroom; Bedroom interior; `Assets/Backgrounds/Bedroom_.jpg` | Recovered scene; Chapter 1 ending. |
 
 ### Act 2 - ACT 2 · DAY 07
 
-| Proposed ID | Source scene heading | Source paragraph span | Source location / background labels | Inventory notes |
+| Scene ID | Source scene heading | Source paragraph span | Source location / background labels | Inventory notes |
 |---|---|---:|---|---|
 | `ACT02_SCENE01_THE_COMMUNITY_COURTYARD` | SCENE 01 — THE COMMUNITY COURTYARD | p.182-p.559 | Location: not specified; background label: not specified (asset TBD) | Characters field absent. Background label absent. Audio label absent. |
 | `ACT02_SCENE02_THE_TRAIN` | SCENE 02 — THE TRAIN | p.560-p.992 | Location: Public Train; background label: Train interior (asset TBD) | No inventory-specific issue detected. |
 | `ACT02_SCENE03_THE_UNANSWERED` | SCENE 03 — THE UNANSWERED | p.993-p.1220 | Location: Adrian's Bedroom; background label: Bedroom interior (asset TBD) | No inventory-specific issue detected. |
-| `ACT02_SCENE01_THE_MONTHLY_ALLOCATION` | SCENE 01 — THE MONTHLY ALLOCATION | p.1221-p.1619 | Location: Adrian's Residence; background label: Dining room, residential interior (asset TBD) | No inventory-specific issue detected. |
+| `ACT02_SCENE04_THE_MONTHLY_ALLOCATION` | SCENE 01 — THE MONTHLY ALLOCATION | p.1221-p.1619 | Location: Adrian's Residence; background label: Dining room, residential interior (asset TBD) | No inventory-specific issue detected. |
 
 ### Act 3 - ACT 3 · TARTARUS
 
-| Proposed ID | Source scene heading | Source paragraph span | Source location / background labels | Inventory notes |
+| Scene ID | Source scene heading | Source paragraph span | Source location / background labels | Inventory notes |
 |---|---|---:|---|---|
 | `ACT03_SCENE01_DR_NAVARRO` | SCENE 01 — DR. NAVARRO | p.1620-p.2344 | Location: School Research Wing; background label: School Research Laboratory (asset TBD) | No inventory-specific issue detected. |
 | `ACT03_SCENE02_THE_SCHOOL_PARK` | SCENE 02 — THE SCHOOL PARK | p.2345-p.2601 | Location: School Park; background label: not specified (asset TBD) | Characters field absent. Background label absent. Audio label absent. |
@@ -55,17 +57,17 @@ Scene IDs below use source order within each Act and a title slug. They are prop
 
 ### Act 4 - ACT 4 · LETHE
 
-| Proposed ID | Source scene heading | Source paragraph span | Source location / background labels | Inventory notes |
+| Scene ID | Source scene heading | Source paragraph span | Source location / background labels | Inventory notes |
 |---|---|---:|---|---|
 | `ACT04_SCENE01_THE_WARD` | SCENE 01 — THE WARD | p.3345-p.3894 | Location: Civic Medical Centre — Restorative Care Ward; background label: not specified (asset TBD) | Characters field absent. Background label absent. Audio label absent. |
 | `ACT04_SCENE02_THE_COAST` | SCENE 01 — THE COAST | p.3895-p.4071 | Location: not specified; background label: not specified (asset TBD) | Characters field absent. Background label absent. Audio label absent. |
 | `ACT04_SCENE03_THE_RETURN` | SCENE 01 — THE RETURN | p.4072-p.4326 | Location: Adrian's Residence — Bedroom; background label: Bedroom interior (asset TBD) | No inventory-specific issue detected. |
 
-Background labels are source metadata only. No background filename is invented here. Audio labels are descriptive metadata, not asset references.
+Background labels are source metadata only. Confirmed background filenames for recovered scenes match the existing asset mapping; audio labels remain descriptive metadata, not asset references.
 
 ## 2. Characters and dialogue occurrences
 
-This combines (a) names/groups explicitly listed in `Characters:` metadata and (b) additional source labels that occur as dialogue/voice prefixes. Counts are **source label anchors**: a standalone speaker-name paragraph or an inline `NAME:` paragraph, not an inferred sentence count. Anchors identify each source occurrence. Metadata-only cast entries with zero anchors are not assumed to speak.
+This section's counts are from the original DOCX only. Recovered supplement speaker mappings and counts are in section 10. This combines (a) names/groups explicitly listed
 
 ### Adrian - 709 dialogue-label anchor(s)
 **Source status:** listed in source Characters metadata.
@@ -76,7 +78,7 @@ This combines (a) names/groups explicitly listed in `Characters:` metadata and (
 - `ACT02_SCENE01_THE_COMMUNITY_COURTYARD`: p.185, p.189, p.193, p.197, p.201, p.205, p.209, p.217, p.221, p.225, p.229, p.240, p.244, p.249, p.255, p.259, p.263, p.268, p.279, p.283, p.287, p.291, p.295, p.299, p.303, p.308, p.311, p.315, p.319, p.326, p.334, p.338, p.342, p.346, p.350, p.353, p.357, p.361, p.365, p.369, p.373, p.377, p.381, p.389, p.394, p.398, p.402, p.405, p.409, p.413, p.417, p.425, p.433, p.441, p.446, p.450, p.454, p.460, p.464, p.467, p.471, p.475, p.479, p.487, p.491, p.494, p.500, p.504, p.513, p.520, p.523, p.534, p.538, p.551
 - `ACT02_SCENE02_THE_TRAIN`: p.579, p.587, p.591, p.595, p.599, p.603, p.607, p.611, p.615, p.619, p.623, p.627, p.631, p.635, p.638, p.642, p.646, p.649, p.653, p.657, p.661, p.672, p.680, p.688, p.693, p.697, p.705, p.709, p.714, p.718, p.722, p.726, p.730, p.734, p.742, p.746, p.749, p.753, p.757, p.760, p.764, p.772, p.778, p.786, p.790, p.803, p.807, p.819, p.823, p.827, p.831, p.850, p.855, p.859, p.866, p.870, p.874, p.878, p.882, p.889, p.893, p.898, p.902, p.906, p.913, p.917, p.923, p.927, p.939, p.943, p.947, p.954, p.958, p.974, p.978
 - `ACT02_SCENE03_THE_UNANSWERED`: p.1010, p.1014, p.1025, p.1029, p.1033, p.1037, p.1041, p.1045, p.1054, p.1058, p.1062, p.1066, p.1070, p.1079, p.1083, p.1087, p.1091, p.1095, p.1099, p.1103, p.1109, p.1113, p.1124, p.1128, p.1134, p.1138, p.1142, p.1146, p.1155, p.1160, p.1164, p.1168, p.1177, p.1181
-- `ACT02_SCENE01_THE_MONTHLY_ALLOCATION`: p.1241, p.1245, p.1249, p.1255, p.1259, p.1266, p.1270, p.1274, p.1278, p.1282, p.1286, p.1292, p.1304, p.1310, p.1314, p.1320, p.1324, p.1336, p.1340, p.1346, p.1356, p.1376, p.1390, p.1401, p.1409, p.1413, p.1417, p.1433, p.1448, p.1452, p.1476, p.1482, p.1490, p.1496, p.1505, p.1513, p.1519, p.1528, p.1534, p.1546, p.1554, p.1558, p.1564, p.1568, p.1572, p.1581, p.1585, p.1589, p.1598, p.1604
+- `ACT02_SCENE04_THE_MONTHLY_ALLOCATION`: p.1241, p.1245, p.1249, p.1255, p.1259, p.1266, p.1270, p.1274, p.1278, p.1282, p.1286, p.1292, p.1304, p.1310, p.1314, p.1320, p.1324, p.1336, p.1340, p.1346, p.1356, p.1376, p.1390, p.1401, p.1409, p.1413, p.1417, p.1433, p.1448, p.1452, p.1476, p.1482, p.1490, p.1496, p.1505, p.1513, p.1519, p.1528, p.1534, p.1546, p.1554, p.1558, p.1564, p.1568, p.1572, p.1581, p.1585, p.1589, p.1598, p.1604
 - `ACT03_SCENE01_DR_NAVARRO`: p.1638, p.1644, p.1651, p.1657, p.1661, p.1675, p.1679, p.1683, p.1689, p.1693, p.1699, p.1717, p.1721, p.1725, p.1729, p.1735, p.1739, p.1743, p.1749, p.1767, p.1771, p.1775, p.1779, p.1785, p.1789, p.1793, p.1797, p.1801, p.1805, p.1809, p.1813, p.1829, p.1833, p.1837, p.1841, p.1845, p.1853, p.1857, p.1861, p.1865, p.1869, p.1873, p.1877, p.1893, p.1897, p.1901, p.1905, p.1909, p.1913, p.1919, p.1925, p.1929, p.1935, p.1939, p.1945, p.1951, p.1959, p.1963, p.1967, p.1971, p.1975, p.1979, p.1983, p.1987, p.1993, p.1997, p.2001, p.2005, p.2009, p.2015, p.2019, p.2023, p.2027, p.2031, p.2038, p.2042, p.2046, p.2057, p.2061, p.2067, p.2071, p.2082, p.2088, p.2094, p.2098, p.2102, p.2106, p.2112, p.2116, p.2120, p.2124, p.2130, p.2137, p.2141, p.2147, p.2151, p.2155, p.2159, p.2163, p.2167, p.2175, p.2179, p.2183, p.2187, p.2191, p.2199, p.2203, p.2207, p.2211, p.2221, p.2231, p.2235, p.2239, p.2245, p.2256, p.2260, p.2268, p.2284, p.2288, p.2294, p.2298, p.2302, p.2325, p.2332
 - `ACT03_SCENE02_THE_SCHOOL_PARK`: p.2354, p.2356, p.2358, p.2363, p.2365, p.2369, p.2371, p.2373, p.2377, p.2382, p.2384, p.2390, p.2392, p.2398, p.2400, p.2402, p.2404, p.2409, p.2411, p.2413, p.2417, p.2419, p.2421, p.2423, p.2427, p.2429, p.2431, p.2433, p.2437, p.2441, p.2443, p.2445, p.2447, p.2452, p.2454, p.2456, p.2460, p.2462, p.2464, p.2466, p.2472, p.2474, p.2478, p.2480, p.2485, p.2487, p.2492, p.2494, p.2499, p.2501, p.2505, p.2507, p.2512, p.2514, p.2519, p.2524, p.2526, p.2543, p.2549, p.2553, p.2555, p.2557, p.2559, p.2561, p.2565, p.2567, p.2572, p.2581, p.2588, p.2590, p.2592
 - `ACT03_SCENE03_THE_GUIDE`: p.2625, p.2629, p.2631, p.2633, p.2635, p.2639, p.2641, p.2648, p.2650, p.2659
@@ -91,7 +93,7 @@ This combines (a) names/groups explicitly listed in `Characters:` metadata and (
 - `ACT01_SCENE01_THE_RECORDING`: p.13, p.17, p.24, p.31, p.35, p.42
 - `ACT02_SCENE02_THE_TRAIN`: p.585, p.589, p.593, p.597, p.601, p.605, p.609, p.613, p.617, p.621, p.625, p.629, p.633, p.640, p.644, p.651, p.655, p.659, p.663, p.670, p.674, p.678, p.682, p.686, p.690, p.695, p.707, p.712, p.716, p.720, p.724, p.728, p.732, p.736, p.744, p.751, p.755, p.762, p.770, p.776, p.784, p.788, p.792, p.795, p.801, p.805, p.809, p.812, p.821, p.825, p.829, p.833, p.970, p.976, p.980
 - `ACT02_SCENE03_THE_UNANSWERED`: p.1008, p.1012, p.1016, p.1023, p.1027, p.1031, p.1035, p.1039, p.1043, p.1047, p.1056, p.1060, p.1064, p.1068, p.1072, p.1081, p.1085, p.1089, p.1093, p.1097, p.1101, p.1111, p.1115, p.1153, p.1157, p.1162, p.1166, p.1170, p.1179, p.1183, p.1216
-- `ACT02_SCENE01_THE_MONTHLY_ALLOCATION`: p.1308, p.1312, p.1316, p.1578, p.1583, p.1587
+- `ACT02_SCENE04_THE_MONTHLY_ALLOCATION`: p.1308, p.1312, p.1316, p.1578, p.1583, p.1587
 - `ACT03_SCENE01_DR_NAVARRO`: p.2219, p.2223, p.2266, p.2270, p.2323, p.2327, p.2330, p.2334
 - `ACT03_SCENE03_THE_GUIDE`: p.2626, p.2630, p.2632, p.2634, p.2638, p.2640, p.2642, p.2649, p.2653, p.2660
 - `ACT04_SCENE03_THE_RETURN`: p.4097, p.4103, p.4107, p.4111, p.4121, p.4130, p.4134, p.4138, p.4145, p.4204, p.4211, p.4230, p.4240, p.4244, p.4288, p.4292, p.4321
@@ -100,7 +102,7 @@ This combines (a) names/groups explicitly listed in `Characters:` metadata and (
 **Source status:** listed in source Characters metadata.
 - `ACT01_SCENE02_BREAKFAST`: p.57, p.62, p.68
 - `ACT02_SCENE03_THE_UNANSWERED`: p.1122, p.1126, p.1130, p.1136, p.1140, p.1144
-- `ACT02_SCENE01_THE_MONTHLY_ALLOCATION`: p.1243, p.1247, p.1257, p.1261, p.1264, p.1268, p.1272, p.1276, p.1280, p.1284, p.1288, p.1294, p.1306, p.1318, p.1322, p.1326, p.1334, p.1338, p.1342, p.1348, p.1358, p.1362, p.1366, p.1370, p.1380, p.1386, p.1405, p.1429, p.1437, p.1441, p.1458, p.1494, p.1509, p.1530, p.1540, p.1550, p.1566, p.1596, p.1600
+- `ACT02_SCENE04_THE_MONTHLY_ALLOCATION`: p.1243, p.1247, p.1257, p.1261, p.1264, p.1268, p.1272, p.1276, p.1280, p.1284, p.1288, p.1294, p.1306, p.1318, p.1322, p.1326, p.1334, p.1338, p.1342, p.1348, p.1358, p.1362, p.1366, p.1370, p.1380, p.1386, p.1405, p.1429, p.1437, p.1441, p.1458, p.1494, p.1509, p.1530, p.1540, p.1550, p.1566, p.1596, p.1600
 - `ACT03_SCENE04_THE_DESCENT`: p.2869
 - `ACT03_SCENE05_THE_HOUSEHOLD`: p.3060, p.3063, p.3068, p.3071, p.3075, p.3077, p.3081, p.3085, p.3087, p.3091, p.3093, p.3095, p.3099, p.3109, p.3111, p.3117, p.3123, p.3126, p.3141, p.3152, p.3165, p.3172, p.3176, p.3185, p.3196, p.3201, p.3203, p.3216, p.3221, p.3238, p.3259, p.3265, p.3271, p.3273, p.3286, p.3288, p.3305, p.3326
 - `ACT04_SCENE01_THE_WARD`: p.3553, p.3556, p.3560, p.3563, p.3565, p.3567, p.3569, p.3579, p.3581, p.3585, p.3588, p.3592, p.3594, p.3603, p.3607, p.3611, p.3614, p.3616, p.3618, p.3772, p.3776, p.3782, p.3788, p.3790, p.3796, p.3798
@@ -108,7 +110,7 @@ This combines (a) names/groups explicitly listed in `Characters:` metadata and (
 ### Father - 80 dialogue-label anchor(s)
 **Source status:** listed in source Characters metadata.
 - `ACT01_SCENE02_BREAKFAST`: p.65
-- `ACT02_SCENE01_THE_MONTHLY_ALLOCATION`: p.1354, p.1360, p.1364, p.1368, p.1372, p.1378, p.1382, p.1388, p.1392, p.1399, p.1403, p.1407, p.1411, p.1415, p.1419, p.1427, p.1431, p.1435, p.1439, p.1444, p.1450, p.1454, p.1461, p.1467, p.1472, p.1480, p.1485, p.1492, p.1498, p.1503, p.1507, p.1511, p.1515, p.1521, p.1526, p.1532, p.1536, p.1542, p.1548, p.1552, p.1556, p.1560, p.1570, p.1602
+- `ACT02_SCENE04_THE_MONTHLY_ALLOCATION`: p.1354, p.1360, p.1364, p.1368, p.1372, p.1378, p.1382, p.1388, p.1392, p.1399, p.1403, p.1407, p.1411, p.1415, p.1419, p.1427, p.1431, p.1435, p.1439, p.1444, p.1450, p.1454, p.1461, p.1467, p.1472, p.1480, p.1485, p.1492, p.1498, p.1503, p.1507, p.1511, p.1515, p.1521, p.1526, p.1532, p.1536, p.1542, p.1548, p.1552, p.1556, p.1560, p.1570, p.1602
 - `ACT03_SCENE05_THE_HOUSEHOLD`: p.3066, p.3083, p.3103, p.3113, p.3143, p.3154, p.3167, p.3174, p.3180, p.3205, p.3210, p.3214, p.3225, p.3227, p.3293, p.3314
 - `ACT04_SCENE01_THE_WARD`: p.3572, p.3574, p.3576, p.3578, p.3580, p.3590, p.3595, p.3597, p.3601, p.3609, p.3623, p.3625, p.3627, p.3631, p.3774, p.3778, p.3784, p.3794, p.3797
 
@@ -187,7 +189,7 @@ This combines (a) names/groups explicitly listed in `Characters:` metadata and (
 
 ### Household Guide - 1 dialogue-label anchor(s)
 **Source status:** additional source speaker/voice label; confirm classification.
-- `ACT02_SCENE01_THE_MONTHLY_ALLOCATION`: p.1332
+- `ACT02_SCENE04_THE_MONTHLY_ALLOCATION`: p.1332
 
 ### Response Officer 1 - 5 dialogue-label anchor(s)
 **Source status:** additional source speaker/voice label; confirm classification.
@@ -229,7 +231,7 @@ Choice wording below is copied from the source paragraphs following each option 
 - **Option marker:** p.684 `OPTION C`; following source text begins: `"So people are expected to trust a process they cannot fully question?"`
 - **Convergence marker:** p.692 `[ALL ROUTES RECONVERGE]`. The source does not give an outgoing scene ID here.
 
-### ACT02_SCENE01_THE_MONTHLY_ALLOCATION
+### ACT02_SCENE04_THE_MONTHLY_ALLOCATION
 - **Choice marker:** p.1463 `[INTERACTIVE CHOICE]`
 - **Option marker:** p.1465 `OPTION A`; following source text begins: `"Of course. I wouldn't want to waste what you've worked for."`
 - **Option marker:** p.1470 `OPTION B`; following source text begins: `"But isn't asking questions part of learning?"`
@@ -246,12 +248,13 @@ Choice wording below is copied from the source paragraphs following each option 
 - Act 1 conditional: p.47 `THIS SCENE ONLY OCCURS IF YOU CHOOSE OPTION 1` explicitly makes the Breakfast scene conditional on Option 1 from the Recording scene. Option 2 has no explicit destination marker.
 - Descent routes: p.2806, p.2894, p.2895, and p.3034 explicitly label Hide/Route A and Escape/Route B sections/endings.
 - Household route continuations: p.3048 and p.3052 explicitly mark route-dependent sections; p.3058 says routes converged. Route callbacks at p.3243 and p.3248 are followed by p.3254 `[BOTH ROUTES CONTINUE]`.
-- All route and continuation markers in the source:
+- Recovered Act 1 transitions: supplement L376 `[TRANSITION TO SCENE 05]` targets Classroom; L578 `[TRANSITION TO SCENE 06]` targets Last Entry; L840 `[END OF CHAPTER 1]` is followed by the task-specified Act 2 Community Courtyard.
+- All route and continuation markers in the original DOCX:
   - p.47 `THIS SCENE ONLY OCCURS IF YOU CHOOSE OPTION 1` - ACT01_SCENE02_BREAKFAST
   - p.445 `[ALL ROUTES RECONVERGE]` - ACT02_SCENE01_THE_COMMUNITY_COURTYARD
   - p.692 `[ALL ROUTES RECONVERGE]` - ACT02_SCENE02_THE_TRAIN
-  - p.1484 `[ALL ROUTES RECONVERGE]` - ACT02_SCENE01_THE_MONTHLY_ALLOCATION
-  - p.1618 `TRANSITION TO SCENE 3` - ACT02_SCENE01_THE_MONTHLY_ALLOCATION
+  - p.1484 `[ALL ROUTES RECONVERGE]` - ACT02_SCENE04_THE_MONTHLY_ALLOCATION
+  - p.1618 `TRANSITION TO SCENE 3` - ACT02_SCENE04_THE_MONTHLY_ALLOCATION
   - p.2344 `[TRANSITION TO SCENE 02]` - ACT03_SCENE01_DR_NAVARRO
   - p.2806 `[ROUTE A — HIDE]` - ACT03_SCENE04_THE_DESCENT
   - p.2894 `**[END ROUTE A]**` - ACT03_SCENE04_THE_DESCENT
@@ -289,11 +292,13 @@ Document order is confirmed; it is not by itself evidence of a branch target. Ad
 - `ACT01_SCENE02_BREAKFAST` to `ACT01_SCENE03_THE_TRAIN`: Sequence only; no explicit transition marker found. Source headings at p.45 and p.77.
 - `ACT01_SCENE03_THE_TRAIN` to `ACT01_SCENE04_SCHOOL_LOBBY`: Sequence only; no explicit transition marker found. Source headings at p.77 and p.142.
 - `ACT01_SCENE04_SCHOOL_LOBBY` to `ACT01_SCENE05_CAFETERIA`: Sequence only; no explicit transition marker found. Source headings at p.142 and p.174.
-- `ACT01_SCENE05_CAFETERIA` to `ACT02_SCENE01_THE_COMMUNITY_COURTYARD`: Sequence only; no explicit transition marker found. Source headings at p.174 and p.182.
+- `ACT01_SCENE05_CAFETERIA` to `ACT01_SCENE06_THE_CLASSROOM`: Explicit `[TRANSITION TO SCENE 05]` in recovered supplement L376.
+- `ACT01_SCENE06_THE_CLASSROOM` to `ACT01_SCENE07_THE_LAST_ENTRY`: Explicit `[TRANSITION TO SCENE 06]` in recovered supplement L578.
+- `ACT01_SCENE07_THE_LAST_ENTRY` to `ACT02_SCENE01_THE_COMMUNITY_COURTYARD`: `[END OF CHAPTER 1]` at supplement L840; implementation follows the requested sequence into the existing Act 2 opening.
 - `ACT02_SCENE01_THE_COMMUNITY_COURTYARD` to `ACT02_SCENE02_THE_TRAIN`: Sequence only; no explicit transition marker found. Source headings at p.182 and p.560.
 - `ACT02_SCENE02_THE_TRAIN` to `ACT02_SCENE03_THE_UNANSWERED`: Sequence only; no explicit transition marker found. Source headings at p.560 and p.993.
-- `ACT02_SCENE03_THE_UNANSWERED` to `ACT02_SCENE01_THE_MONTHLY_ALLOCATION`: Sequence only; no explicit transition marker found. Source headings at p.993 and p.1221.
-- `ACT02_SCENE01_THE_MONTHLY_ALLOCATION` to `ACT03_SCENE01_DR_NAVARRO`: Explicit ?Scene 3? target conflicts with next heading ?Scene 01 - Dr. Navarro.? Source headings at p.1221 and p.1620.
+- `ACT02_SCENE03_THE_UNANSWERED` to `ACT02_SCENE04_THE_MONTHLY_ALLOCATION`: Sequence only; no explicit transition marker found. Source headings at p.993 and p.1221.
+- `ACT02_SCENE04_THE_MONTHLY_ALLOCATION` to `ACT03_SCENE01_DR_NAVARRO`: Explicit ?Scene 3? target conflicts with next heading ?Scene 01 - Dr. Navarro.? Source headings at p.1221 and p.1620.
 - `ACT03_SCENE01_DR_NAVARRO` to `ACT03_SCENE02_THE_SCHOOL_PARK`: Explicit transition to Scene 02 agrees with next heading. Source headings at p.1620 and p.2345.
 - `ACT03_SCENE02_THE_SCHOOL_PARK` to `ACT03_SCENE03_THE_GUIDE`: Sequence only; no explicit transition marker found. Source headings at p.2345 and p.2602.
 - `ACT03_SCENE03_THE_GUIDE` to `ACT03_SCENE04_THE_DESCENT`: Sequence only; no explicit transition marker found. Source headings at p.2602 and p.2670.
@@ -312,7 +317,7 @@ The source distinguishes some types with explicit labels, but has no dedicated n
 - `ACT02_SCENE01_THE_COMMUNITY_COURTYARD`: p.184 `[DIALOGUE]`; p.213 `[VISUAL DIRECTION]`; p.231 `[VISUAL DIRECTION]`; p.237 `[DIALOGUE]`; p.273 `[VISUAL DIRECTION]`; p.276 `[DIALOGUE]`; p.323 `[VISUAL DIRECTION]`; p.330 `[VISUAL DIRECTION]`; p.333 `[DIALOGUE]`; p.383 `[VISUAL DIRECTION]`; p.386 `[DIALOGUE]`; p.456 `[VISUAL DIRECTION]`; p.459 `[DIALOGUE]`; p.481 `[VISUAL DIRECTION]`; p.484 `[DIALOGUE]`; p.506 `[VISUAL DIRECTION]`; p.510 `[DIALOGUE]`; p.530 `[VISUAL DIRECTION]`; p.533 `[DIALOGUE]`; p.542 `[VISUAL DIRECTION]`; p.548 `[DIALOGUE]`; p.555 `[VISUAL DIRECTION]`
 - `ACT02_SCENE02_THE_TRAIN`: p.568 `[VISUAL DIRECTION]`; p.578 `[DIALOGUE]`; p.699 `[VISUAL DIRECTION]`; p.704 `[DIALOGUE]`; p.738 `[VISUAL DIRECTION]`; p.741 `[DIALOGUE]`; p.766 `[VISUAL DIRECTION]`; p.769 `[DIALOGUE]`; p.780 `[VISUAL DIRECTION]`; p.783 `[DIALOGUE]`; p.797 `[VISUAL DIRECTION]`; p.800 `[DIALOGUE]`; p.814 `[VISUAL DIRECTION]`; p.818 `[DIALOGUE]`; p.835 `[VISUAL DIRECTION]`; p.841 `[VISUAL DIRECTION — THE XYRA]`; p.847 `[DIALOGUE]`; p.932 `[VISUAL DIRECTION]`; p.936 `[DIALOGUE]`; p.949 `[VISUAL DIRECTION]`; p.960 `[VISUAL DIRECTION]`; p.969 `[NOTIFICATION]`; p.973 `[DIALOGUE]`; p.982 `[VISUAL DIRECTION]`; p.988 `[VISUAL DIRECTION]`
 - `ACT02_SCENE03_THE_UNANSWERED`: p.1001 `[VISUAL DIRECTION]`; p.1007 `[DIALOGUE]`; p.1018 `[VISUAL DIRECTION]`; p.1022 `[DIALOGUE]`; p.1049 `[VISUAL DIRECTION]`; p.1053 `[DIALOGUE]`; p.1074 `[VISUAL DIRECTION]`; p.1078 `[DIALOGUE]`; p.1105 `[VISUAL DIRECTION]`; p.1108 `[DIALOGUE]`; p.1117 `[VISUAL DIRECTION]`; p.1119 `[KNOCKING ON THE DOOR]`; p.1121 `[DIALOGUE]`; p.1148 `[VISUAL DIRECTION]`; p.1152 `[DIALOGUE]`; p.1172 `[VISUAL DIRECTION]`; p.1176 `[DIALOGUE]`; p.1185 `[VISUAL DIRECTION]`; p.1193 `[VISUAL DIRECTION]`; p.1204 `[INTERNAL MONOLOGUE — UNRECORDED]`; p.1208 `[VISUAL DIRECTION]`; p.1215 `[FINAL AUDIO]`; p.1218 `[FINAL VISUAL]`
-- `ACT02_SCENE01_THE_MONTHLY_ALLOCATION`: p.1230 `[VISUAL DIRECTION]`; p.1240 `[DIALOGUE]`; p.1251 `[VISUAL DIRECTION]`; p.1254 `[DIALOGUE]`; p.1297 `[VISUAL DIRECTION]`; p.1303 `[DIALOGUE]`; p.1328 `[VISUAL DIRECTION]`; p.1350 `[VISUAL DIRECTION]`; p.1353 `[DIALOGUE]`; p.1396 `[VISUAL DIRECTION]`; p.1398 `[DIALOGUE]`; p.1423 `[VISUAL DIRECTION]`; p.1426 `[DIALOGUE]`; p.1487 `[VISUAL DIRECTION]`; p.1489 `[DIALOGUE]`; p.1500 `[VISUAL DIRECTION]`; p.1502 `[DIALOGUE]`; p.1523 `[VISUAL DIRECTION]`; p.1525 `[DIALOGUE]`; p.1574 `[VISUAL DIRECTION]`; p.1580 `[DIALOGUE]`; p.1591 `[VISUAL DIRECTION]`; p.1595 `[DIALOGUE]`; p.1606 `[VISUAL DIRECTION]`
+- `ACT02_SCENE04_THE_MONTHLY_ALLOCATION`: p.1230 `[VISUAL DIRECTION]`; p.1240 `[DIALOGUE]`; p.1251 `[VISUAL DIRECTION]`; p.1254 `[DIALOGUE]`; p.1297 `[VISUAL DIRECTION]`; p.1303 `[DIALOGUE]`; p.1328 `[VISUAL DIRECTION]`; p.1350 `[VISUAL DIRECTION]`; p.1353 `[DIALOGUE]`; p.1396 `[VISUAL DIRECTION]`; p.1398 `[DIALOGUE]`; p.1423 `[VISUAL DIRECTION]`; p.1426 `[DIALOGUE]`; p.1487 `[VISUAL DIRECTION]`; p.1489 `[DIALOGUE]`; p.1500 `[VISUAL DIRECTION]`; p.1502 `[DIALOGUE]`; p.1523 `[VISUAL DIRECTION]`; p.1525 `[DIALOGUE]`; p.1574 `[VISUAL DIRECTION]`; p.1580 `[DIALOGUE]`; p.1591 `[VISUAL DIRECTION]`; p.1595 `[DIALOGUE]`; p.1606 `[VISUAL DIRECTION]`
 - `ACT03_SCENE01_DR_NAVARRO`: p.1628 `[VISUAL DIRECTION]`; p.1635 `[DIALOGUE]`; p.1666 `[VISUAL DIRECTION]`; p.1672 `[DIALOGUE]`; p.1706 `[VISUAL DIRECTION — THE RESEARCH MODEL]`; p.1714 `[DIALOGUE]`; p.1754 `[VISUAL DIRECTION — THE ELECTRICITY DISTRIBUTION REPORT]`; p.1764 `[DIALOGUE]`; p.1817 `[VISUAL DIRECTION]`; p.1826 `[DIALOGUE]`; p.1849 `[VISUAL DIRECTION]`; p.1852 `[DIALOGUE]`; p.1881 `[VISUAL DIRECTION]`; p.1892 `[DIALOGUE]`; p.1921 `[VISUAL DIRECTION]`; p.1924 `[DIALOGUE]`; p.1954 `[VISUAL DIRECTION — THE CONVERSATION SHIFTS]`; p.1958 `[DIALOGUE]`; p.1989 `[VISUAL DIRECTION]`; p.1992 `[DIALOGUE]`; p.2011 `[VISUAL DIRECTION]`; p.2014 `[DIALOGUE]`; p.2035 `[VISUAL DIRECTION]`; p.2050 `[VISUAL DIRECTION]`; p.2054 `[DIALOGUE]`; p.2073 `[VISUAL DIRECTION]`; p.2078 `[VISUAL DIRECTION]`; p.2081 `[DIALOGUE]`; p.2118 `[VISUAL DIRECTION]`; p.2132 `[VISUAL DIRECTION]`; p.2134 `[DIALOGUE]`; p.2171 `[VISUAL DIRECTION]`; p.2174 `[DIALOGUE]`; p.2193 `[VISUAL DIRECTION]`; p.2196 `[DIALOGUE]`; p.2215 `[VISUAL DIRECTION]`; p.2218 `[DIALOGUE]`; p.2225 `[VISUAL DIRECTION]`; p.2228 `[DIALOGUE]`; p.2251 `[VISUAL DIRECTION]`; p.2253 `[DIALOGUE]`; p.2272 `[VISUAL DIRECTION]`; p.2281 `[DIALOGUE]`; p.2305 `[VISUAL DIRECTION — DEPARTURE]`; p.2322 `[DIALOGUE]`; p.2336 `[VISUAL DIRECTION]`
 - `ACT03_SCENE02_THE_SCHOOL_PARK`: p.2349 `[VISUAL DIRECTION]`; p.2360 `[VISUAL DIRECTION]`; p.2367 `[VISUAL DIRECTION]`; p.2375 `[VISUAL DIRECTION]`; p.2379 `[VISUAL DIRECTION]`; p.2386 `[VISUAL DIRECTION]`; p.2394 `[VISUAL DIRECTION]`; p.2406 `[VISUAL DIRECTION]`; p.2414 `[VISUAL DIRECTION]`; p.2425 `[VISUAL DIRECTION]`; p.2434 `[VISUAL DIRECTION]`; p.2439 `[VISUAL DIRECTION]`; p.2448 `[VISUAL DIRECTION]`; p.2458 `[VISUAL DIRECTION]`; p.2468 `[VISUAL DIRECTION]`; p.2475 `[VISUAL DIRECTION]`; p.2482 `[VISUAL DIRECTION]`; p.2489 `[VISUAL DIRECTION]`; p.2496 `[VISUAL DIRECTION]`; p.2502 `[VISUAL DIRECTION]`; p.2509 `[VISUAL DIRECTION]`; p.2516 `[VISUAL DIRECTION]`; p.2521 `[VISUAL DIRECTION]`; p.2527 `[VISUAL DIRECTION]`; p.2530 `[VISUAL DIRECTION]`; p.2533 `[VISUAL DIRECTION]`; p.2541 `[VISUAL DIRECTION]`; p.2545 `[VISUAL DIRECTION]`; p.2551 `[VISUAL DIRECTION]`; p.2563 `[VISUAL DIRECTION]`; p.2569 `[VISUAL DIRECTION]`; p.2574 `[VISUAL DIRECTION]`; p.2578 `[VISUAL DIRECTION]`; p.2583 `[VISUAL DIRECTION]`; p.2594 `[VISUAL DIRECTION]`; p.2597 `[VISUAL DIRECTION]`
 - `ACT03_SCENE03_THE_GUIDE`: p.2606 `[VISUAL DIRECTION]`; p.2614 `[VISUAL DIRECTION]`; p.2617 `[VISUAL DIRECTION]`; p.2622 `[VISUAL DIRECTION]`; p.2627 `[VISUAL DIRECTION]`; p.2636 `[VISUAL DIRECTION]`; p.2643 `[VISUAL DIRECTION]`; p.2651 `[VISUAL DIRECTION]`; p.2654 `[VISUAL DIRECTION]`; p.2661 `[VISUAL DIRECTION]`; p.2667 `[VISUAL DIRECTION]`
@@ -458,7 +463,8 @@ The source distinguishes some types with explicit labels, but has no dedicated n
 
 ## 7. Missing or potentially incomplete scenes / metadata
 
-- **Confirmed metadata-only scene:** Act 1 `SCENE 04 - THE CAFETERIA` (`ACT01_SCENE05_CAFETERIA`, p.174-p.181) contains scene metadata but no scene body or dialogue before the next heading. Confirm whether intentionally reserved.
+- **Cafeteria provenance:** the original DOCX (`p.174-p.181`) remains metadata-only. Its complete scene body is supplied by the recovered supplement (`L1-L376`).
+- **Classroom and Last Entry provenance:** their bodies and headings are present in the recovered supplement (`L384-L578` and `L586-L840`) but are not among the DOCX's 17 original headings. They add two scenes; Cafeteria is not counted twice.
 - **Scene numbering anomalies:** Act 2 labels the Monthly Allocation scene `SCENE 01` after Scenes 01-03; Act 3 restarts with `SCENE 01 - THE DESCENT` and labels the next `SCENE 00 - THE HOUSEHOLD`; all three Act 4 headings print `SCENE 01`. Preserved, not renumbered.
 - **Potential placeholder:** Act 3 Household metadata says `Day: 0X` at p.3041. Confirm against the original Google Docs.
 - **Missing metadata:** scene inventory flags absent Characters, Background, or Audio fields. Do not infer values.
@@ -471,21 +477,23 @@ The source distinguishes some types with explicit labels, but has no dedicated n
 - **Not established as corruption:** the Guide dialogue at p.25 ends with a dash; it may be a deliberate interruption. No restoration is proposed.
 - No connected Google Docs session was available, so the original online document could not be compared. Restore text only after human verification.
 
-## 9. Proposed globally unique scene ID convention
+## 9. Globally unique scene ID convention
 
-**Proposed rule:** `ACT{two-digit act}_SCENE{two-digit source-order-within-act}_{TITLE_SLUG}`. The ordinal follows source order within the Act, not the printed scene number. Use uppercase ASCII letters and underscores; freeze IDs after approval.
+**Convention in use:** `ACT{two-digit act}_SCENE{two-digit source-order-within-act}_{TITLE_SLUG}`. The ordinal follows source order within the Act, not the printed heading number. IDs are uppercase ASCII letters and underscores; existing IDs are retained where possible.
 
-| Act | Source order | Printed heading | Proposed ID |
+| Act | Source order | Printed heading | Implemented ID |
 |---:|---:|---|---|
 | 1 | 01 | SCENE 01 — THE RECORDING | `ACT01_SCENE01_THE_RECORDING` |
 | 1 | 02 | SCENE 01.B — BREAKFAST | `ACT01_SCENE02_BREAKFAST` |
 | 1 | 03 | SCENE 02 — THE TRAIN | `ACT01_SCENE03_THE_TRAIN` |
 | 1 | 04 | SCENE 03 — SCHOOL LOBBY | `ACT01_SCENE04_SCHOOL_LOBBY` |
 | 1 | 05 | SCENE 04 — CAFETERIA | `ACT01_SCENE05_CAFETERIA` |
+| 1 | 06 | SCENE 05 — THE CLASSROOM | `ACT01_SCENE06_THE_CLASSROOM` |
+| 1 | 07 | SCENE 06 — THE LAST ENTRY | `ACT01_SCENE07_THE_LAST_ENTRY` |
 | 2 | 01 | SCENE 01 — THE COMMUNITY COURTYARD | `ACT02_SCENE01_THE_COMMUNITY_COURTYARD` |
 | 2 | 02 | SCENE 02 — THE TRAIN | `ACT02_SCENE02_THE_TRAIN` |
 | 2 | 03 | SCENE 03 — THE UNANSWERED | `ACT02_SCENE03_THE_UNANSWERED` |
-| 2 | 01 | SCENE 01 — THE MONTHLY ALLOCATION | `ACT02_SCENE01_THE_MONTHLY_ALLOCATION` |
+| 2 | 01 | SCENE 01 — THE MONTHLY ALLOCATION | `ACT02_SCENE04_THE_MONTHLY_ALLOCATION` |
 | 3 | 01 | SCENE 01 — DR. NAVARRO | `ACT03_SCENE01_DR_NAVARRO` |
 | 3 | 02 | SCENE 02 — THE SCHOOL PARK | `ACT03_SCENE02_THE_SCHOOL_PARK` |
 | 3 | 03 | SCENE 03 — THE GUIDE | `ACT03_SCENE03_THE_GUIDE` |
@@ -495,14 +503,30 @@ The source distinguishes some types with explicit labels, but has no dedicated n
 | 4 | 02 | SCENE 01 — THE COAST | `ACT04_SCENE02_THE_COAST` |
 | 4 | 03 | SCENE 01 — THE RETURN | `ACT04_SCENE03_THE_RETURN` |
 
-These are planning proposals only. They do not resolve route targets, missing scene content, or printed numbering anomalies. Do not apply them to `scenes.js` before architecture approval.
+The Act 1 IDs above are used in `scenes.js`. Act 2, Act 3, and Act 4 IDs remain unchanged. Printed source numbering anomalies are retained in titles; implementation ordinals remain unique.
 
-## Review decisions before implementation
+## Remaining source and architecture review items
 
 1. Verify the missing name and ellipsis in p.12 against Google Docs.
-2. Confirm whether the Cafeteria scene body is intentionally absent.
+2. The DOCX's Cafeteria metadata-only span is supplemented by the recovered scene body; the distinction is retained in the source references.
 3. Resolve the `TRANSITION TO SCENE 3` target at p.1618 against the next Act 3 heading.
 4. Confirm the Recording Option 2 destination and whether Breakfast is the only Option 1 branch destination.
 5. Approve destination IDs for source-confirmed convergence points; convergence is stated, but implementation IDs are not.
-6. Approve the proposed globally unique scene ID convention.
+6. The current implementation uses the globally unique ID convention in section 9; the pre-existing Cafeteria ID was preserved.
 7. Review speaker anchors and classifications where source formatting is inconsistent.
+
+## 10. Recovered Act 1 scenes - implementation addendum
+
+**Source:** `Documents/Lethe_Act1_Recovered_Scenes_04-06.md`. Markdown line references are independent of DOCX paragraph references. The original DOCX remains unchanged and has 17 headings; the recovered material yields 19 implementation scene IDs total (7 Act 1; 12 Acts 2-4).
+
+| Scene ID | Supplement heading | Lines | Dialogue entries | Screen-text entries | Next |
+|---|---|---:|---:|---:|---|
+| `ACT01_SCENE05_CAFETERIA` | SCENE 04 — CAFETERIA | L1-L376 | 64 | 1 | `ACT01_SCENE06_THE_CLASSROOM` |
+| `ACT01_SCENE06_THE_CLASSROOM` | SCENE 05 — THE CLASSROOM | L384-L578 | 28 | 2 | `ACT01_SCENE07_THE_LAST_ENTRY` |
+| `ACT01_SCENE07_THE_LAST_ENTRY` | SCENE 06 — THE LAST ENTRY | L586-L840 | 27 | 14 | `ACT02_SCENE01_THE_COMMUNITY_COURTYARD` |
+
+**Total recovered dialogue entries:** 119. Explicit `[MESSAGE INTERFACE]` text and device notifications are represented as screen entries, separate from spoken dialogue. No narration is added where the source provides dialogue, directions, or production cues instead. Visual directions remain `direction` steps and are not player-facing text. No player choices are present in these three scenes.
+
+**Speaker mapping:** Main Character -> Adrian (`CHAR_ADRIAN`); Girlfriend -> Xyra (`CHAR_XYRA`); Friend 2 -> Raph (`CHAR_RAPH`); AI Companion and Guide -> Adrian's Guide (`CHAR_ADRIANS_GUIDE`); Teacher -> Teacher (`CHAR_TEACHER`); Student 1-4 and Students -> existing group ID `CHAR_STUDENTS`. The Classroom AI Companion passage following the device-light cue is represented as screen text; the source does not label a message-interface section there.
+
+**Backgrounds:** Cafeteria -> `Assets/Backgrounds/Cafeteria_.jpg`; Classroom -> `Assets/Backgrounds/Classroom_.jpg`; Last Entry -> `Assets/Backgrounds/Bedroom_.jpg`. All three are marked CONFIRMED from source background labels and existing preview inventory. Audio labels are metadata; no audio files are added.

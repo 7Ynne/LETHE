@@ -3,62 +3,85 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>My Visual Novel</title>
+  <meta name="theme-color" content="#10141d">
+  <title>LETHE</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-  <!-- Title screen -->
   <main id="title-screen">
     <h1>LETHE</h1>
-    <div class="menu">
+    <div class="menu" aria-label="Main menu">
       <button id="btn-continue" hidden>Continue</button>
       <button id="btn-new">New game</button>
       <button id="btn-load">Load game</button>
     </div>
   </main>
 
-  <!-- Game screen -->
-  <div id="game" hidden>
-    <div id="stage"></div>
-
-    <div id="topbar">
-      <button id="btn-back">Back</button>
-      <button id="btn-save">Save / Load</button>
-      <button id="btn-menu">Menu</button>
+  <main id="game" hidden>
+    <div id="stage" aria-hidden="true">
+      <div id="background-current" class="background-layer current"></div>
+      <div id="background-next" class="background-layer"></div>
+      <div id="character-layer"></div>
     </div>
 
-    <div id="choices"></div>
+    <div id="topbar" aria-label="Game controls">
+      <button id="btn-back" type="button">Back</button>
+      <button id="btn-save" type="button">Save / Load</button>
+      <button id="btn-menu" type="button">Menu</button>
+    </div>
 
-    <div id="textbox" aria-live="polite">
-      <div id="speaker"></div>
+    <section id="screen-message" hidden aria-live="polite" aria-label="On-screen message">
+      <p id="screen-label"></p>
+      <div id="screen-text"></div>
+      <span class="screen-hint">Click or press Space to continue</span>
+    </section>
+
+    <div id="choices" role="group" aria-label="Player choices"></div>
+
+    <section id="textbox" data-kind="narration" aria-live="polite">
+      <div id="speaker" hidden aria-live="polite"></div>
       <p id="text"></p>
-      <span id="hint" aria-hidden="true">▸</span>
-    </div>
-  </div>
+      <span id="hint" aria-hidden="true"></span>
+    </section>
 
-  <!-- Save / load panel -->
-  <div id="panel" hidden>
+    <section id="issue-panel" class="modal-layer" hidden role="alertdialog" aria-modal="true" aria-labelledby="issue-title">
+      <div class="dialog">
+        <h2 id="issue-title">Script review note</h2>
+        <p id="issue-message"></p>
+        <div class="dialog-actions">
+          <button id="btn-issue-continue" type="button" hidden>Continue in source order</button>
+          <button id="btn-issue-action" type="button">Back to choices</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="ending-panel" class="modal-layer" hidden role="dialog" aria-modal="true" aria-labelledby="ending-title">
+      <div class="dialog">
+        <h2 id="ending-title">Story complete</h2>
+        <button id="btn-return-title" type="button">Return to title</button>
+      </div>
+    </section>
+  </main>
+
+  <section id="panel" class="modal-layer" hidden>
     <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="panel-title">
       <h2 id="panel-title">Save / Load</h2>
-
       <section id="save-section">
         <label for="save-code">Your save code</label>
         <textarea id="save-code" readonly rows="4"></textarea>
-        <button id="btn-copy">Copy code</button>
+        <button id="btn-copy" type="button">Copy code</button>
       </section>
-
       <section>
         <label for="load-code">Load a save code</label>
         <textarea id="load-code" rows="4" placeholder="Paste a save code here"></textarea>
-        <button id="btn-do-load">Load</button>
+        <button id="btn-do-load" type="button">Load</button>
       </section>
-
       <p id="panel-msg" role="status"></p>
-      <button id="btn-close">Close</button>
+      <button id="btn-close" type="button">Close</button>
     </div>
-  </div>
+  </section>
 
+  <script src="characters.js"></script>
   <script src="scenes.js"></script>
   <script src="game.js"></script>
 </body>

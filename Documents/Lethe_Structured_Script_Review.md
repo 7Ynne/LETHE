@@ -1,6 +1,6 @@
 # Lethe ? Structured Script Review Draft
 
-> Source: `Lethe_Formatted_Final.docx`. This review retains every nonempty source paragraph verbatim and in source order. Editorial labels are added only as metadata. Speaker or content-role ambiguity is flagged rather than resolved by rewriting.
+> Source: `Lethe_Formatted_Final.docx`. This review retains every nonempty DOCX paragraph verbatim and in source order. Recovery addendum: `Documents/Lethe_Act1_Recovered_Scenes_04-06.md` supplies three Act 1 scene bodies; it does not alter the DOCX record below. Editorial labels are metadata. Speaker or content-role ambiguity is flagged rather than resolved by rewriting.
 
 ## Structural audit
 
@@ -11,6 +11,23 @@
 - The current `scenes.js` has 2,217 entries but represents different character names/content (for example, Percy and AI) and has only one choice node, while this source includes several route/choice markers. It is not a faithful implementation of this document.
 - The source includes replacement characters (?) in some text, which require comparison with the authoritative original before encoding repair.
 
+## Recovered Act 1 scene implementation addendum
+
+The DOCX audit below remains a record of the original 17 headings. Its Cafeteria section at p.174-p.181 is metadata-only in that DOCX. The separate recovered supplement supplies the Cafeteria body and the Classroom and Last Entry scenes. The implementation inventory is 19 unique scenes total (7 Act 1; 12 Acts 2-4).
+
+| Existing/added scene ID | Recovered source heading | Supplement lines | Dialogue entries | Screen-text entries | Destination |
+|---|---|---:|---:|---:|---|
+| `ACT01_SCENE05_CAFETERIA` (existing ID retained) | SCENE 04 — CAFETERIA | L1-L376 | 64 | 1 | `ACT01_SCENE06_THE_CLASSROOM` |
+| `ACT01_SCENE06_THE_CLASSROOM` | SCENE 05 — THE CLASSROOM | L384-L578 | 28 | 2 | `ACT01_SCENE07_THE_LAST_ENTRY` |
+| `ACT01_SCENE07_THE_LAST_ENTRY` | SCENE 06 — THE LAST ENTRY | L586-L840 | 27 | 14 | `ACT02_SCENE01_THE_COMMUNITY_COURTYARD` after `[END OF CHAPTER 1]` |
+
+**Total:** 119 dialogue entries and 17 screen-text entries. Dialogue, screen text, speaker labels, visual directions, metadata, and transitions remain separate step kinds. There are no player choices in the recovered scenes.
+
+**Character IDs:** Main Character -> Adrian (`CHAR_ADRIAN`); Girlfriend -> Xyra (`CHAR_XYRA`); Friend 2 -> Raph (`CHAR_RAPH`); AI Companion/Guide -> Adrian's Guide (`CHAR_ADRIANS_GUIDE`); Teacher -> `CHAR_TEACHER`; Students and Student 1-4 -> existing `CHAR_STUDENTS`. Friend 1 appears in Classroom cast metadata but has no labeled dialogue in the recovered source. No expression is inferred.
+
+**Transitions:** supplement L376 `[TRANSITION TO SCENE 05]` and L578 `[TRANSITION TO SCENE 06]` target Classroom and Last Entry. Supplement L840 `[END OF CHAPTER 1]` is followed by the existing Act 2 opening as requested.
+
+**Background assignments:** `Cafeteria_.jpg`, `Classroom_.jpg`, and `Bedroom_.jpg` are used from `Assets/Backgrounds/` based on recovered background labels and the existing preview inventory.
 ## Formatting key
 
 - **Dialogue ? [speaker]**: source paragraph follows a source speaker label; text remains verbatim.
@@ -231,7 +248,8 @@
 
 ### SCENE 04 — CAFETERIA
 
-**Scene ID:** TBD (source numbering is not globally unique)
+**DOCX scene ID:** `ACT01_SCENE05_CAFETERIA` (existing implementation ID retained; recovered body documented above)
+
 **Original scene title:** SCENE 04 — CAFETERIA
 **Location:** TBD unless stated below
 **Background asset reference:** TBD (metadata only)

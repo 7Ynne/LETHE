@@ -1,217 +1,383 @@
 (function () {
   "use strict";
 
-  const AUTOSAVE_KEY = "vn-autosave";
-  const SAVE_VERSION = 1;
-  const MAX_SAVED_HISTORY = 100;
+  const SAVE_KEY = "lethe-autosave-v2";
+  const SAVE_VERSION = 2;
+  const MAX_HISTORY = 100;
+  const sceneIndex = Object.create(null);
+  const characterIndex = Object.create(null);
+  const hiddenKinds = new Set(["meta", "cue", "direction", "speakerLabel", "optionMarker", "optionLabel", "choicePrompt", "routeMarker"]);
 
-  /* ---------- Scene lookup ---------- */
-
-  const sceneIndex = {};
-  scenes.forEach((scene, i) => {
-    if (sceneIndex[scene.id] !== undefined) {
-      console.warn("Duplicate scene id:", scene.id);
-    }
-    sceneIndex[scene.id] = i;
+  scenes.forEach((scene, index) => {
+    if (sceneIndex[scene.id] !== undefined) console.error("Duplicate scene id:", scene.id);
+    sceneIndex[scene.id] = index;
   });
-  const START_SCENE = scenes[0].id;
-
-  /* ---------- DOM ---------- */
-
+  characters.forEach((character) => { characterIndex[character.id] = character; });
+  const startSceneId = scenes[0] && scenes[0].id;
   const $ = (id) => document.getElementById(id);
   const el = {
-    title: $("title-screen"),
-    game: $("game"),
-    stage: $("stage"),
-    speaker: $("speaker"),
-    text: $("text"),
-    hint: $("hint"),
-    choices: $("choices"),
-    textbox: $("textbox"),
-    btnContinue: $("btn-continue"),
-    btnNew: $("btn-new"),
-    btnLoad: $("btn-load"),
-    btnBack: $("btn-back"),
-    btnSave: $("btn-save"),
-    btnMenu: $("btn-menu"),
-    panel: $("panel"),
-    saveSection: $("save-section"),
-    saveCode: $("save-code"),
-    loadCode: $("load-code"),
-    panelMsg: $("panel-msg"),
-    btnCopy: $("btn-copy"),
-    btnDoLoad: $("btn-do-load"),
-    btnClose: $("btn-close")
+    title: $("title-screen"), game: $("game"), stage: $("stage"), bgCurrent: $("background-current"), bgNext: $("background-next"),
+    characterLayer: $("character-layer"), screen: $("screen-message"), screenLabel: $("screen-label"), screenText: $("screen-text"),
+    speaker: $("speaker"), text: $("text"), hint: $("hint"), choices: $("choices"), textbox: $("textbox"),
+    btnContinue: $("btn-continue"), btnNew: $("btn-new"), btnLoad: $("btn-load"), btnBack: $("btn-back"), btnSave: $("btn-save"), btnMenu: $("btn-menu"),
+    panel: $("panel"), saveSection: $("save-section"), saveCode: $("save-code"), loadCode: $("load-code"), panelMsg: $("panel-msg"), btnCopy: $("btn-copy"), btnDoLoad: $("btn-do-load"), btnClose: $("btn-close"),
+    issue: $("issue-panel"), issueTitle: $("issue-title"), issueMessage: $("issue-message"), issueContinue: $("btn-issue-continue"), issueAction: $("btn-issue-action"),
+    ending: $("ending-panel"), btnReturnTitle: $("btn-return-title")
   };
 
-  /* ---------- State ---------- */
-
-  // state = { scene: "id", flags: {}, bg: "", history: [{ scene, flags, bg }] }
   let state = null;
   let lastFocus = null;
+  let lastSceneId = null;
+  let lastBackground = null;
+  let transitionTimer = null;
 
+  function clone(value) { return JSON.parse(JSON.stringify(value)); }
+  function currentScene() { return scenes[sceneIndex[state.scene]]; }
+  function speakerNameFor(step) {
+    if (step.speaker && step.speaker.trim()) return step.speaker;
+    const character = step.characterId && characterIndex[step.characterId];
+    return character ? character.name : "";
+  }
   function newState() {
-    return { scene: START_SCENE, flags: {}, bg: "", history: [] };
+    return { scene: startSceneId, step: 0, flags: {}, branchRun: null, sprites: {}, history: [], issue: null, ending: false };
   }
-
-  function clone(obj) {
-    return JSON.parse(JSON.stringify(obj));
+  function snapshot() {
+    return { scene: state.scene, step: state.step, flags: clone(state.flags), branchRun: clone(state.branchRun), sprites: clone(state.sprites), issue: clone(state.issue), ending: state.ending };
   }
-
-  function currentScene() {
-    return scenes[sceneIndex[state.scene]];
+  function pushHistory() {
+    state.history.push(snapshot());
+    if (state.history.length > MAX_HISTORY) state.history.shift();
   }
-
-  /* ---------- Moving through the story ---------- */
-
-  function nextTarget(scene) {
-    let target = scene.goto;
-    if (typeof target === "function") target = target(state.flags);
-    if (target) return target;
-    const i = sceneIndex[scene.id] + 1;
-    return i < scenes.length ? scenes[i].id : null;
+  function indexAtRef(scene, ref) {
+    const found = scene.steps.findIndex((step) => step.ref >= ref);
+    return found < 0 ? scene.steps.length : found;
   }
-
-  function applyChanges(change) {
-    if (!change) return;
-    if (change.set) Object.assign(state.flags, change.set);
-    if (change.add) {
-      for (const key in change.add) {
-        state.flags[key] = (Number(state.flags[key]) || 0) + change.add[key];
-      }
-    }
-  }
-
-  function goTo(id, change) {
-    if (sceneIndex[id] === undefined) {
-      console.error("No scene with id:", id);
+  function enterScene(id) {
+    if (!id || sceneIndex[id] === undefined) {
+      state.issue = { title: "Unresolved scene target", message: "The source or save data points to a scene that is not available.", continueTo: null };
       return;
     }
-    // Snapshot BEFORE the change so Back also undoes a choice's flags.
-    state.history.push({
-      scene: state.scene,
-      flags: clone(state.flags),
-      bg: state.bg
-    });
-    applyChanges(change);
     state.scene = id;
-    render();
+    state.step = 0;
+    state.branchRun = null;
+    state.sprites = {};
+    state.issue = null;
+    state.ending = false;
   }
-
-  function next() {
-    if (!state || el.game.hidden) return;
-    const scene = currentScene();
-    if (scene.choices && scene.choices.length) return;
-    const target = nextTarget(scene);
-    if (target) goTo(target);
-  }
-
-  function back() {
-    if (!state || el.game.hidden || state.history.length === 0) return;
-    const prev = state.history.pop();
-    state.scene = prev.scene;
-    state.flags = prev.flags;
-    state.bg = prev.bg;
-    render();
-  }
-
-  /* ---------- Dialogue displayer ---------- */
-
-  function applyBackground(bg) {
-    if (/\.(png|jpe?g|webp|gif|svg)$/i.test(bg)) {
-      el.stage.style.backgroundImage = "url('" + bg + "')";
-    } else {
-      el.stage.style.backgroundImage = "none";
-      el.stage.style.backgroundColor = bg || "";
+  function issueForStep(step) {
+    if (step.issueId === "monthly-transition") {
+      return {
+        title: "Unresolved transition",
+        message: "The source marks a transition to Scene 3, but the next heading is Scene 01 - DR. NAVARRO. Choose whether to continue in document order.",
+        continueTo: step.continueTo || null
+      };
     }
+    return { title: "Script review note", message: "This source transition is unresolved.", continueTo: null };
   }
-
-  function render() {
-    const scene = currentScene();
-    if (scene.bg) state.bg = scene.bg;
-    applyBackground(state.bg);
-
-    const text = typeof scene.text === "function" ? scene.text(state.flags) : scene.text;
-    el.speaker.textContent = scene.speaker || "";
-    el.text.textContent = text || "";
-
-    el.choices.innerHTML = "";
-    const hasChoices = scene.choices && scene.choices.length > 0;
-    if (hasChoices) {
-      scene.choices.forEach((choice) => {
-        const button = document.createElement("button");
-        button.className = "choice";
-        button.textContent = choice.label;
-        button.addEventListener("click", () => goTo(choice.goto, choice));
-        el.choices.appendChild(button);
-      });
-      el.hint.textContent = "";
-    } else {
-      el.hint.textContent = nextTarget(scene) ? "▸" : "The end";
-    }
-
-    el.btnBack.disabled = state.history.length === 0;
-    autosave();
-  }
-
-  /* ---------- Save codes ---------- */
-
-  function toBase64(str) {
-    const bytes = new TextEncoder().encode(str);
-    let binary = "";
-    bytes.forEach((b) => { binary += String.fromCharCode(b); });
-    return btoa(binary);
-  }
-
-  function fromBase64(b64) {
-    const binary = atob(b64);
-    const bytes = Uint8Array.from(binary, (c) => c.charCodeAt(0));
-    return new TextDecoder().decode(bytes);
-  }
-
-  function encodeState(s) {
-    return toBase64(JSON.stringify({
-      v: SAVE_VERSION,
-      scene: s.scene,
-      flags: s.flags,
-      bg: s.bg,
-      history: s.history.slice(-MAX_SAVED_HISTORY)
-    }));
-  }
-
-  function decodeState(code) {
-    const data = JSON.parse(fromBase64(code.trim()));
-    const valid =
-      data &&
-      data.v === SAVE_VERSION &&
-      sceneIndex[data.scene] !== undefined &&
-      data.flags && typeof data.flags === "object" &&
-      Array.isArray(data.history);
-    if (!valid) throw new Error("Invalid save code");
+  function placeholderIssue(scene) {
     return {
-      scene: data.scene,
-      flags: data.flags,
-      bg: typeof data.bg === "string" ? data.bg : "",
-      history: data.history.filter((h) => h && sceneIndex[h.scene] !== undefined)
+      title: "Incomplete source scene",
+      message: (scene.title || "This scene") + " has metadata but no scene body in the DOCX. No dialogue or narration has been added.",
+      continueTo: scene.next || null
     };
   }
-
-  function autosave() {
-    try {
-      localStorage.setItem(AUTOSAVE_KEY, encodeState(state));
-    } catch (e) { /* storage unavailable: ignore */ }
+  function completeBranch() {
+    const branch = state.branchRun;
+    state.branchRun = null;
+    if (!branch) return false;
+    if (branch.destination) { enterScene(branch.destination); return true; }
+    if (branch.unresolved) {
+      state.issue = {
+        title: "Unresolved choice destination",
+        message: "The source does not confirm a destination for the second opening choice. This route is preserved without an invented continuation.",
+        continueTo: null,
+        backToChoice: true
+      };
+      return true;
+    }
+    if (branch.resumeRef) {
+      state.step = indexAtRef(currentScene(), branch.resumeRef);
+      return false;
+    }
+    state.issue = { title: "Unresolved branch", message: "The source does not specify where this branch continues.", continueTo: null };
+    return true;
+  }
+  function applySpriteInstruction(step) {
+    const id = step.characterId || step.character;
+    if (!id || !characterIndex[id]) return;
+    const entry = state.sprites[id] || { visible: false, position: "center", expression: "neutral" };
+    const action = step.action || "show";
+    if (action === "show" || action === "enter") entry.visible = true;
+    else if (action === "hide" || action === "exit") entry.visible = false;
+    else if (action === "expression") entry.expression = step.expression || "neutral";
+    if (step.position) entry.position = step.position;
+    state.sprites[id] = entry;
+  }
+  function normalizeFlow() {
+    if (!state || state.issue || state.ending) return;
+    for (let guard = 0; guard < 10000; guard++) {
+      const scene = currentScene();
+      if (!scene) { state.issue = { title: "Missing scene", message: "The current scene ID is not present in scenes.js.", continueTo: null }; return; }
+      if (scene.placeholder) { state.issue = placeholderIssue(scene); return; }
+      if (state.branchRun) {
+        const pending = scene.steps[state.step];
+        if (!pending || pending.ref >= state.branchRun.stopRef) {
+          const changedScene = completeBranch();
+          if (state.issue) return;
+          if (changedScene) continue;
+        }
+      }
+      if (state.step >= scene.steps.length) {
+        if (scene.next) { enterScene(scene.next); continue; }
+        state.ending = true;
+        return;
+      }
+      const step = scene.steps[state.step];
+      if (step.condition && state.flags.descentRoute !== step.condition) { state.step++; continue; }
+      if (step.kind === "issue") { state.issue = issueForStep(step); return; }
+      if ((step.kind === "transition" || step.kind === "routeEnd") && step.target) { enterScene(step.target); continue; }
+      if (step.kind === "sprite" || step.kind === "character") { applySpriteInstruction(step); state.step++; continue; }
+      if (step.kind === "audio") {
+        if (step.action === "music") AudioSupport.playMusic(step.source, step.loop);
+        else if (step.action === "effect") AudioSupport.playEffect(step.source);
+        else if (step.action === "stop") AudioSupport.stop();
+        state.step++; continue;
+      }
+      if (hiddenKinds.has(step.kind)) { state.step++; continue; }
+      return;
+    }
+    state.issue = { title: "Story flow stopped", message: "A progression loop was detected and paused.", continueTo: null };
   }
 
+  function updateBackground(scene, force) {
+    if (!force && lastSceneId === scene.id) return;
+    lastSceneId = scene.id;
+    const path = scene.background || null;
+    if (path === lastBackground) return;
+    lastBackground = path;
+    if (transitionTimer) clearTimeout(transitionTimer);
+    el.bgNext.classList.remove("visible");
+    el.bgNext.style.backgroundImage = path ? "url(\"" + path + "\")" : "none";
+    if (path) {
+      const preload = new Image();
+      preload.onerror = () => console.warn("Background unavailable:", path);
+      preload.src = path;
+    }
+    requestAnimationFrame(() => el.bgNext.classList.add("visible"));
+    transitionTimer = setTimeout(() => {
+      el.bgCurrent.style.backgroundImage = path ? "url(\"" + path + "\")" : "none";
+      el.bgNext.classList.remove("visible");
+    }, 700);
+  }
+
+  function renderSprites() {
+    const existing = new Map(Array.from(el.characterLayer.children).map((img) => [img.dataset.characterId, img]));
+    Object.entries(state.sprites || {}).forEach(([id, presentation]) => {
+      const character = characterIndex[id];
+      if (!character) return;
+      let img = existing.get(id);
+      existing.delete(id);
+      const source = (character.expressions && character.expressions[presentation.expression]) || character.sprite;
+      if (!presentation.visible || !source) {
+        if (img && img.dataset.exiting !== "true") {
+          img.dataset.exiting = "true";
+          img.classList.add("is-exiting");
+          setTimeout(() => { if (img.isConnected && img.dataset.exiting === "true") img.remove(); }, 260);
+        }
+        return;
+      }
+      if (!img) {
+        img = document.createElement("img");
+        img.dataset.characterId = id;
+        img.alt = character.name;
+        img.src = source;
+        img.onerror = () => { img.remove(); console.warn("Character artwork unavailable:", source); };
+        el.characterLayer.appendChild(img);
+        img.classList.add("is-entering");
+        setTimeout(() => { if (img.isConnected) img.classList.remove("is-entering"); }, 280);
+      } else {
+        img.dataset.exiting = "false";
+        img.classList.remove("is-exiting");
+        if (img.getAttribute("src") !== source) {
+          img.src = source;
+          img.classList.remove("is-expression-changing");
+          void img.offsetWidth;
+          img.classList.add("is-expression-changing");
+          setTimeout(() => { if (img.isConnected) img.classList.remove("is-expression-changing"); }, 220);
+        }
+      }
+      img.className = "character-sprite position-" + (presentation.position || "center") + (img.classList.contains("is-entering") ? " is-entering" : "") + (img.classList.contains("is-expression-changing") ? " is-expression-changing" : "");
+    });
+    existing.forEach((img) => {
+      if (img.dataset.exiting === "true") return;
+      img.dataset.exiting = "true";
+      img.classList.add("is-exiting");
+      setTimeout(() => { if (img.isConnected && img.dataset.exiting === "true") img.remove(); }, 260);
+    });
+  }
+
+  const AudioSupport = {
+    music: null,
+    playMusic(source, loop) {
+      if (!source) return;
+      try {
+        if (this.music) { this.music.pause(); this.music = null; }
+        this.music = new Audio(source);
+        this.music.loop = Boolean(loop);
+        this.music.play().catch(() => {});
+      } catch (_) { /* Audio remains optional until assets are supplied. */ }
+    },
+    playEffect(source) {
+      if (!source) return;
+      try { const audio = new Audio(source); audio.play().catch(() => {}); } catch (_) { /* Optional audio. */ }
+    },
+    stop() { if (this.music) { this.music.pause(); this.music = null; } }
+  };
+
+  function clearPresentation() {
+    el.choices.replaceChildren();
+    el.screen.hidden = true;
+    el.issue.hidden = true;
+    el.ending.hidden = true;
+    el.textbox.hidden = false;
+    el.speaker.textContent = "";
+    el.speaker.hidden = true;
+    el.text.textContent = "";
+    el.hint.textContent = "";
+  }
+  function render() {
+    if (!state) return;
+    const scene = currentScene();
+    if (!scene) return;
+    updateBackground(scene, false);
+    renderSprites();
+    clearPresentation();
+    el.btnBack.disabled = !state.history.length;
+    if (state.issue) {
+      el.textbox.hidden = true;
+      el.screen.hidden = true;
+      el.issueTitle.textContent = state.issue.title || "Script review note";
+      el.issueMessage.textContent = state.issue.message || "This section needs source review.";
+      el.issueContinue.hidden = !state.issue.continueTo;
+      el.issueAction.textContent = state.issue.backToChoice ? "Back to choices" : "Return to title";
+      el.issue.hidden = false;
+    } else if (state.ending) {
+      el.textbox.hidden = true;
+      el.ending.hidden = false;
+    } else {
+      const step = scene.steps[state.step];
+      if (!step) {
+        el.textbox.dataset.kind = "narration";
+        el.text.textContent = "";
+        el.hint.textContent = "Click or press Space to continue";
+      } else if (step.kind === "choice") {
+        el.textbox.dataset.kind = "choice";
+        el.text.textContent = step.prompt || "";
+        el.hint.textContent = "";
+        (step.options || []).forEach((option, index) => {
+          const button = document.createElement("button");
+          button.type = "button";
+          button.className = "choice";
+          button.textContent = option.label;
+          button.addEventListener("click", () => selectChoice(step, option, index));
+          el.choices.appendChild(button);
+        });
+      } else if (step.kind === "screen") {
+        el.textbox.hidden = true;
+        el.screenLabel.textContent = step.label || "";
+        el.screenText.textContent = step.text || "";
+        el.screen.hidden = false;
+      } else if (step.kind === "dialogue" || step.kind === "narration" || step.kind === "internal") {
+        el.textbox.dataset.kind = step.kind;
+        const speakerName = step.kind === "dialogue" ? speakerNameFor(step) : "";
+        el.speaker.textContent = speakerName;
+        el.speaker.hidden = !speakerName;
+        el.text.textContent = step.text || "";
+        el.hint.textContent = "Click or press Space to continue";
+      }
+    }
+    autosave();
+  }
+  function selectChoice(choiceStep, option, optionIndex) {
+    if (!state || state.issue) return;
+    pushHistory();
+    Object.assign(state.flags, option.setFlags || {});
+    state.flags.lastChoice = { stepRef: choiceStep.ref, option: optionIndex };
+    const scene = currentScene();
+    state.branchRun = {
+      stopRef: option.stopRef,
+      resumeRef: option.resumeRef || null,
+      destination: option.destination || null,
+      unresolved: option.unresolved || null
+    };
+    state.step = indexAtRef(scene, option.startRef);
+    normalizeFlow();
+    render();
+  }
+  function advance() {
+    if (!state || el.game.hidden || state.issue || state.ending) return;
+    const scene = currentScene();
+    const step = scene && scene.steps[state.step];
+    if (step && step.kind === "choice") return;
+    pushHistory();
+    if (step && step.kind === "screen") {
+      // Screen cards advance on the same click as dialogue without changing their source text.
+    }
+    state.step++;
+    normalizeFlow();
+    render();
+  }
+  function back() {
+    if (!state || el.game.hidden || !state.history.length) return;
+    const previous = state.history.pop();
+    state.scene = previous.scene;
+    state.step = previous.step;
+    state.flags = previous.flags || {};
+    state.branchRun = previous.branchRun || null;
+    state.sprites = previous.sprites || {};
+    state.issue = previous.issue || null;
+    state.ending = Boolean(previous.ending);
+    lastSceneId = null;
+    normalizeFlow();
+    render();
+  }
+
+  function toBase64(value) {
+    const bytes = new TextEncoder().encode(value);
+    let binary = "";
+    bytes.forEach((byte) => { binary += String.fromCharCode(byte); });
+    return btoa(binary);
+  }
+  function fromBase64(value) {
+    const binary = atob(value);
+    const bytes = Uint8Array.from(binary, (character) => character.charCodeAt(0));
+    return new TextDecoder().decode(bytes);
+  }
+  function stateForSave(source) {
+    return { scene: source.scene, step: source.step, flags: source.flags, branchRun: source.branchRun, sprites: source.sprites, history: (source.history || []).slice(-MAX_HISTORY), issue: source.issue, ending: source.ending };
+  }
+  function encodeState(source) { return toBase64(JSON.stringify({ v: SAVE_VERSION, state: stateForSave(source) })); }
+  function validateSnapshot(value) {
+    return value && sceneIndex[value.scene] !== undefined && Number.isInteger(value.step) && value.step >= 0 && value.step <= currentSceneSteps(value.scene).length;
+  }
+  function currentSceneSteps(id) { return scenes[sceneIndex[id]].steps; }
+  function decodeState(code) {
+    const envelope = JSON.parse(fromBase64(code.trim()));
+    if (!envelope || envelope.v !== SAVE_VERSION || !validateSnapshot(envelope.state)) throw new Error("This save code is not compatible with the current LETHE build.");
+    const loaded = envelope.state;
+    if (!loaded.flags || typeof loaded.flags !== "object" || Array.isArray(loaded.flags)) throw new Error("Invalid story flags.");
+    const history = Array.isArray(loaded.history) ? loaded.history.filter(validateSnapshot).slice(-MAX_HISTORY) : [];
+    return { ...newState(), ...loaded, flags: loaded.flags, history, sprites: loaded.sprites && typeof loaded.sprites === "object" ? loaded.sprites : {} };
+  }
+  function autosave() {
+    try { localStorage.setItem(SAVE_KEY, encodeState(state)); } catch (_) { /* Storage may be unavailable. */ }
+  }
   function readAutosave() {
     try {
-      const code = localStorage.getItem(AUTOSAVE_KEY);
+      const code = localStorage.getItem(SAVE_KEY);
       return code ? decodeState(code) : null;
-    } catch (e) {
-      return null;
-    }
+    } catch (_) { return null; }
   }
-
-  /* ---------- Screens ---------- */
 
   function showTitle() {
     closePanel();
@@ -219,16 +385,14 @@
     el.title.hidden = false;
     el.btnContinue.hidden = !readAutosave();
   }
-
-  function startGame(newGameState) {
-    state = newGameState;
+  function startGame(newStateValue) {
+    state = newStateValue;
+    lastSceneId = null;
     el.title.hidden = true;
     el.game.hidden = false;
+    normalizeFlow();
     render();
   }
-
-  /* ---------- Save / load panel ---------- */
-
   function openPanel() {
     lastFocus = document.activeElement;
     el.panelMsg.textContent = "";
@@ -239,76 +403,69 @@
     el.panel.hidden = false;
     (inGame ? el.btnCopy : el.loadCode).focus();
   }
-
   function closePanel() {
     if (el.panel.hidden) return;
     el.panel.hidden = true;
-    if (lastFocus && lastFocus.focus) lastFocus.focus();
+    if (lastFocus && typeof lastFocus.focus === "function") lastFocus.focus();
   }
-
   function loadFromInput() {
     const code = el.loadCode.value.trim();
-    if (!code) {
-      el.panelMsg.textContent = "Paste a save code first.";
-      return;
-    }
+    if (!code) { el.panelMsg.textContent = "Paste a save code first."; return; }
     try {
       const loaded = decodeState(code);
       el.panel.hidden = true;
       lastFocus = null;
       startGame(loaded);
-    } catch (e) {
-      el.panelMsg.textContent = "That code isn't valid. Check that you copied all of it.";
-    }
+    } catch (error) { el.panelMsg.textContent = error.message || "That code is not valid."; }
   }
-
   async function copyCode() {
     try {
       await navigator.clipboard.writeText(el.saveCode.value);
       el.panelMsg.textContent = "Copied.";
-    } catch (e) {
+    } catch (_) {
       el.saveCode.select();
       el.panelMsg.textContent = "Press Ctrl+C (or Cmd+C) to copy the selected code.";
     }
   }
-
-  /* ---------- Events ---------- */
+  function continueFromIssue() {
+    if (!state || !state.issue || !state.issue.continueTo) return;
+    pushHistory();
+    const target = state.issue.continueTo;
+    enterScene(target);
+    normalizeFlow();
+    render();
+  }
+  function handleIssueAction() {
+    if (state && state.issue && state.issue.backToChoice) {
+      back();
+      return;
+    }
+    showTitle();
+  }
+  function returnToTitle() { state = null; lastSceneId = null; AudioSupport.stop(); showTitle(); }
 
   el.btnNew.addEventListener("click", () => startGame(newState()));
-  el.btnContinue.addEventListener("click", () => {
-    const saved = readAutosave();
-    if (saved) startGame(saved);
-  });
+  el.btnContinue.addEventListener("click", () => { const saved = readAutosave(); if (saved) startGame(saved); });
   el.btnLoad.addEventListener("click", openPanel);
-
   el.btnBack.addEventListener("click", back);
   el.btnSave.addEventListener("click", openPanel);
   el.btnMenu.addEventListener("click", showTitle);
-
-  el.stage.addEventListener("click", next);
-  el.textbox.addEventListener("click", next);
-
+  el.stage.addEventListener("click", advance);
+  el.textbox.addEventListener("click", advance);
+  el.screen.addEventListener("click", advance);
   el.btnCopy.addEventListener("click", copyCode);
   el.btnDoLoad.addEventListener("click", loadFromInput);
   el.btnClose.addEventListener("click", closePanel);
-  el.panel.addEventListener("click", (e) => {
-    if (e.target === el.panel) closePanel();
-  });
-
-  document.addEventListener("keydown", (e) => {
-    if (!el.panel.hidden) {
-      if (e.key === "Escape") closePanel();
-      return;
-    }
+  el.panel.addEventListener("click", (event) => { if (event.target === el.panel) closePanel(); });
+  el.btnIssueContinue.addEventListener("click", continueFromIssue);
+  el.btnIssueAction.addEventListener("click", handleIssueAction);
+  el.btnReturnTitle.addEventListener("click", returnToTitle);
+  document.addEventListener("keydown", (event) => {
+    if (!el.panel.hidden) { if (event.key === "Escape") closePanel(); return; }
     if (el.game.hidden) return;
-    const onButton = e.target instanceof HTMLElement && e.target.tagName === "BUTTON";
-    if ((e.key === " " || e.key === "Enter") && !onButton) {
-      e.preventDefault();
-      next();
-    } else if (e.key === "ArrowLeft" || e.key === "Backspace") {
-      e.preventDefault();
-      back();
-    }
+    const isButton = event.target instanceof HTMLElement && event.target.tagName === "BUTTON";
+    if ((event.key === " " || event.key === "Enter") && !isButton) { event.preventDefault(); advance(); }
+    else if (event.key === "ArrowLeft" || event.key === "Backspace") { event.preventDefault(); back(); }
   });
 
   showTitle();

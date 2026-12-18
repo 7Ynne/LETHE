@@ -1,7 +1,7 @@
 # LETHE - Preliminary Asset Mapping Draft
 
-**Status:** Preliminary documentation for human review. No assets or game code were modified.
-**Narrative authority:** `Documents/Lethe_Formatted_Final.docx`. The existing scene inventory is used as an organizational aid; scene details below are checked against the DOCX. Character artwork is not ready and remains unavailable.
+**Status:** Updated to reflect recovered Act 1 scenes and their implementation assignments. Character artwork and audio files remain unavailable.
+**Source authority:** `Documents/Lethe_Formatted_Final.docx` remains authoritative for its original scenes. `Documents/Lethe_Act1_Recovered_Scenes_04-06.md` supplies the three recovered Act 1 bodies. The structured review and implementation plan are supporting inventories. Character artwork remains unavailable.
 **Path note:** The filesystem reports the folder as `Assets/Backgrounds/` (capital B). Filename spelling/capitalization below is exact. All scene and character IDs in this draft are proposed documentation keys, not implemented IDs.
 
 ## 1. Background inventory
@@ -27,13 +27,15 @@ No files in this inventory were renamed, converted, compressed, or modified. The
 
 Status meanings: **CONFIRMED** means source metadata and previewed content align; **PROVISIONAL** means a plausible existing match with a visual or metadata uncertainty; **TBD** means no appropriate existing file was found. IDs use source order within the numeric Act, avoiding duplicate printed scene numbers.
 
-| Scene ID | DOCX scene title | Source location / background metadata | Proposed background | Status and basis |
+| Scene ID | Source scene title | Source location / background metadata | Proposed background | Status and basis |
 |---|---|---|---|---|
 | `ACT01_SCENE01_THE_RECORDING` | SCENE 01 — THE RECORDING | Location: Adrian's Bedroom; background: Bedroom interior | `Assets/Backgrounds/Bedroom_.jpg` | **CONFIRMED.** DOCX background label is Bedroom interior; preview is a bedroom. |
 | `ACT01_SCENE02_BREAKFAST` | SCENE 01.B — BREAKFAST | Location: Adrian's Dining room; background: Dining room | `Assets/Backgrounds/Dining area.jpg` | **PROVISIONAL.** DOCX says Dining room. Preview shows a domestic kitchen and dining table; the kitchen dominates the image. |
 | `ACT01_SCENE03_THE_TRAIN` | SCENE 02 — THE TRAIN | Location: TRAIN; background: Train interior | `Assets/Backgrounds/Train.jpg` | **CONFIRMED.** DOCX background label is Train interior; preview is a train carriage. |
 | `ACT01_SCENE04_SCHOOL_LOBBY` | SCENE 03 — SCHOOL LOBBY | Location: SCHOOL; background: School hallway | `Assets/Backgrounds/Hallway_.jpg` | **PROVISIONAL.** DOCX says School hallway. Preview is an ornate stair/gallery interior; a school setting is not evident. |
-| `ACT01_SCENE05_CAFETERIA` | SCENE 04 — CAFETERIA | Location: SCHOOL; background: Cafeteria | `Assets/Backgrounds/Cafeteria_.jpg` | **CONFIRMED.** DOCX background label is Cafeteria and the image is visibly a cafeteria. Scene body is metadata-only in the source. |
+| `ACT01_SCENE05_CAFETERIA` | SCENE 04 — CAFETERIA | Location: SCHOOL; background: Cafeteria (recovered supplement L1-L376) | `Assets/Backgrounds/Cafeteria_.jpg` | **CONFIRMED.** Recovered source label and preview match. The original DOCX p.174-p.181 remains metadata-only. |
+| `ACT01_SCENE06_THE_CLASSROOM` | SCENE 05 — THE CLASSROOM | Location: School; background: Classroom (supplement L384-L578) | `Assets/Backgrounds/Classroom_.jpg` | **CONFIRMED.** Recovered source names Classroom and the preview shows a classroom. |
+| `ACT01_SCENE07_THE_LAST_ENTRY` | SCENE 06 — THE LAST ENTRY | Location: Main Character's Bedroom; background: Bedroom interior (supplement L586-L840) | `Assets/Backgrounds/Bedroom_.jpg` | **CONFIRMED.** Recovered source names a bedroom interior and the preview shows a bedroom. |
 | `ACT02_SCENE01_THE_COMMUNITY_COURTYARD` | SCENE 01 — THE COMMUNITY COURTYARD | Location: not specified; background: not specified | `Assets/Backgrounds/Park.jpg` | **PROVISIONAL.** Scene title is Community Courtyard; image is a grassy urban open area with a covered stage, not clearly a paved courtyard. |
 | `ACT02_SCENE02_THE_TRAIN` | SCENE 02 — THE TRAIN | Location: Public Train; background: Train interior | `Assets/Backgrounds/Train.jpg` | **CONFIRMED.** DOCX background label is Train interior; preview is a train carriage. |
 | `ACT02_SCENE03_THE_UNANSWERED` | SCENE 03 — THE UNANSWERED | Location: Adrian's Bedroom; background: Bedroom interior | `Assets/Backgrounds/Bedroom_.jpg` | **CONFIRMED.** DOCX background label is Bedroom interior; preview is a bedroom. |
@@ -47,11 +49,11 @@ Status meanings: **CONFIRMED** means source metadata and previewed content align
 | `ACT04_SCENE02_THE_COAST` | SCENE 01 — THE COAST | Location: not specified; background: not specified | TBD | **TBD.** No asset clearly matches the coast scene. Deck.jpg shows a night city overlook with no visible coast or water. |
 | `ACT04_SCENE03_THE_RETURN` | SCENE 01 — THE RETURN | Location: Adrian's Residence — Bedroom; background: Bedroom interior | `Assets/Backgrounds/Bedroom_.jpg` | **CONFIRMED.** DOCX background label is Bedroom interior; preview is a bedroom. |
 
-The `Classroom_.jpg` image is currently unassigned because no scene has a classroom background label or a sufficiently clear classroom-location match in the inventory. `Deck.jpg` is also unassigned; its preview does not clearly match the coast scene. A background choice supplies no new narration or environmental text.
+`Classroom_.jpg` is now assigned to the recovered Classroom scene from its explicit source label and matching preview. `Deck.jpg` remains unassigned; its preview does not clearly match the coast scene. A background choice supplies no new narration or environmental text.
 
 ## 3. Character registry
 
-Character appearances combine explicit `Characters:` metadata and literal dialogue/voice labels in the DOCX. "Dialogue speaker: No explicit label" means no matching source speaker label was found; it does not prove the character never speaks under an unresolved label. Character IDs are proposed. All asset and expression references remain TBD.
+Character appearances in the original table combine DOCX metadata and labels. Recovered supplement appearances and normalization are documented in the addendum below. Sprite and expression references remain TBD.
 
 | Character ID | Source character / role name | Source scene appearances | Dialogue speaker status | Sprite availability | Expression availability |
 |---|---|---|---|---|---|
@@ -74,6 +76,7 @@ Character appearances combine explicit `Characters:` metadata and literal dialog
 | `CHAR_DR_NAVARRO` | Dr. Navarro | `ACT03_SCENE01_DR_NAVARRO` (cast metadata); `ACT04_SCENE03_THE_RETURN` (message author only; not depicted) | Yes (123 source label anchor(s)) | **Unavailable** - artwork not supplied; filename TBD | TBD - no expression artwork/references supplied |
 | `CHAR_DR_NAVARROS_GUIDE` | Dr. Navarro's Guide | `ACT03_SCENE01_DR_NAVARRO` (cast metadata) | Yes (1 source label anchor(s)) | **Unavailable** - artwork not supplied; filename TBD | TBD - no expression artwork/references supplied |
 | `CHAR_STUDENTS` | Students | `ACT03_SCENE01_DR_NAVARRO` (cast metadata) | No explicit speaker label found | **Unavailable** - artwork not supplied; filename TBD | TBD - no expression artwork/references supplied |
+| `CHAR_TEACHER` | Teacher | `ACT01_SCENE06_THE_CLASSROOM` (recovered supplement speaker label) | Yes (recovered supplement) | **Unavailable** - artwork not supplied; filename TBD | TBD - no expression artwork/references supplied |
 | `CHAR_PUBLIC_ANNOUNCEMENT` | Public Announcement | `ACT02_SCENE01_THE_COMMUNITY_COURTYARD` (speaker label); `ACT03_SCENE04_THE_DESCENT` (speaker label); `ACT04_SCENE02_THE_COAST` (speaker label) | Yes (3 source label anchor(s)) | **Unavailable** - artwork not supplied; filename TBD | TBD - no expression artwork/references supplied |
 | `CHAR_HOUSEHOLD_GUIDE` | Household Guide | `ACT02_SCENE04_THE_MONTHLY_ALLOCATION` (speaker label) | Yes (1 source label anchor(s)) | **Unavailable** - artwork not supplied; filename TBD | TBD - no expression artwork/references supplied |
 | `CHAR_RESPONSE_OFFICER_1` | Response Officer 1 | `ACT03_SCENE05_THE_HOUSEHOLD` (speaker label) | Yes (5 source label anchor(s)) | **Unavailable** - artwork not supplied; filename TBD | TBD - no expression artwork/references supplied |
@@ -81,6 +84,21 @@ Character appearances combine explicit `Characters:` metadata and literal dialog
 | `CHAR_RESPONSE_OFFICERS_GUIDE` | Response Officers' Guide | `ACT03_SCENE05_THE_HOUSEHOLD` (speaker label) | Yes (1 source label anchor(s)) | **Unavailable** - artwork not supplied; filename TBD | TBD - no expression artwork/references supplied |
 | `CHAR_DR_VON_DIM` | Dr. Von Dim | `ACT03_SCENE05_THE_HOUSEHOLD` (speaker label); `ACT04_SCENE01_THE_WARD` (speaker label) | Yes (49 source label anchor(s)) | **Unavailable** - artwork not supplied; filename TBD | TBD - no expression artwork/references supplied |
 
+## Recovered supplement character mapping
+
+**Source:** `Documents/Lethe_Act1_Recovered_Scenes_04-06.md`. The original DOCX remains unchanged at 17 scene headings. Cafeteria is completed from the supplement; Classroom and Last Entry add two scene IDs, for 19 implementation scenes total (7 in Act 1).
+
+| Supplement speaker/role | Normalized character | Character ID | Recovered appearance/status |
+|---|---|---|---|
+| Main Character | Adrian | `CHAR_ADRIAN` | Cafeteria, Classroom, Last Entry; dialogue |
+| Girlfriend | Xyra | `CHAR_XYRA` | Cafeteria and Classroom dialogue; Last Entry message interface |
+| Friend 2 | Raph | `CHAR_RAPH` | Cafeteria dialogue; Classroom cast metadata only |
+| AI Companion / Guide / Main Character's Guide | Adrian's Guide | `CHAR_ADRIANS_GUIDE` | Cafeteria and Classroom device text; Last Entry dialogue and notifications |
+| Teacher | Teacher | `CHAR_TEACHER` | Classroom dialogue; unique role ID, portrait unavailable |
+| Students / Student 1-4 | Students / Student 1-4 | `CHAR_STUDENTS` | Individual/group labels use existing group ID; no duplicate identities added |
+| Friend 1 | TBD | TBD | Classroom cast metadata only; no dialogue label in recovered material |
+
+All sprite and expression references remain TBD. The Classroom AI Companion passage after the device-light cue is represented as screen text; the source does not use a `[MESSAGE INTERFACE]` marker for that line. No expression is inferred from direction text.
 ## 4. Unavailable character assets
 
 - No character sprite or expression artwork was found under `Assets/`; the supplied files are backgrounds only.
@@ -114,11 +132,11 @@ The following are future engine requirements only. This document does not implem
 3. **Community Courtyard and School Park:** `Park.jpg` is provisional for both; it shows grass and a stage/pavilion but does not establish either specific location.
 4. **Residence dining settings:** `Dining area.jpg` is a plausible kitchen/dining match, but final placement should be reviewed against the intended framing.
 5. **Ward and bedroom scenes without explicit Background metadata:** assignments are provisional until approved.
-6. **Cafeteria scene:** the background label and image match, but the DOCX contains no scene body beyond metadata; confirm the scene is intended to remain.
-7. **Unassigned images:** `Classroom_.jpg` and `Deck.jpg` have no sufficiently supported scene assignment.
+6. **Cafeteria scene:** body recovered in supplement L1-L376; original DOCX p.174-p.181 remains metadata-only.
+7. **Unassigned images:** `Deck.jpg` remains without a sufficiently supported scene assignment.
 8. **Character sprites, expressions, music, and sound effects:** unavailable; filenames and references remain TBD.
-9. **Scene ID alignment:** this draft numbers scenes in source order within each numeric Act. The prior planning draft's Act headings split Act 2 into Day 07 and Day 08 subsections, which resets its provisional scene ordinal; review IDs before implementation.
+9. **Scene ID alignment:** implementation retains existing IDs, including Act 2 IDs, and adds the two recovered scenes after the existing Cafeteria ID.
 
-## Approval boundary
+## Implementation status
 
-This is a preliminary asset map only. No asset has been integrated, no character image or placeholder was created, and no game file was changed. Human review is required before implementation.
+The three recovered backgrounds are assigned from existing files. No image, audio asset, or character artwork was created or modified. Character sprites and expressions remain unavailable.
